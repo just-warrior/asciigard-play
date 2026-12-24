@@ -60,7 +60,7 @@ function readActLink(text        )          {
   const carried = load === undefined ? null : readCarried(load);
   return typeof carried === 'string' ? { ok: false, why: carried } : { ok: true, act: +act, key, carried };
 }
-const NAMES = {"bif":{"ko":"꼬마 비프","en":"Little Bif"},"jorn":{"ko":"요른","en":"Jorn"},"marta":{"ko":"마르타","en":"Marta"},"nora":{"ko":"노라","en":"Nora"},"tine":{"ko":"티네","en":"Tine"}};
+const NAMES = {"bif":{"ko":"꼬마 비프","en":"Little Bif"},"jorn":{"ko":"요른","en":"Jorn"},"judit":{"ko":"유디트","en":"Judit"},"marta":{"ko":"마르타","en":"Marta"},"nora":{"ko":"노라","en":"Nora"},"tine":{"ko":"티네","en":"Tine"}};
 const RECORDS = {"grumbach":{"king":{"ko":"하르겐의 마지막 왕 그룸바크","en":"Grumbach, last king of Hargen"},"gatekeeper":{"ko":"하르겐의 문지기 그룸바크","en":"Grumbach, gatekeeper of Hargen"}}};
 // ───────── 문 (site-src/door-page.js) ─────────
 // 덩어리(door-<막>.bin)의 꼴: 새로 뽑은 iv 12바이트, 그 뒤에 AES-256-GCM(gzip(그 막의 html)). 확인 16바이트는 끝에 붙는다
