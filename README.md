@@ -8,11 +8,11 @@
 
 ### ▶ [바로 하기](https://just-warrior.github.io/asciigard-play/asciigard.html)  ·  ⬇ [내려받기 (zip)](https://github.com/just-warrior/asciigard-play/archive/refs/heads/main.zip)
 
-PC에서만 할 수 있습니다. Chrome이나 Edge로 [바로 하기]를 누르면 설치 없이 시작합니다.
+PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바로 하기]를 누르면 설치 없이 시작합니다. 휴대폰은 가로로 눕혀 하세요. 휴대폰은 처음 올리는 것이라 실제 기기에서는 아직 넉넉히 해 보지 못했습니다.
 
 파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. 바로 하기로 하던 캐릭터는 내려받은 파일에 나오지 않습니다.
 
-지금 버전: `0.0.0-7f5cb446` (2026-12-24 13:27)
+지금 버전: `0.0.0-7f5cb446` (2026-12-24 14:19)
 
 ### 게임 진행 방법
 
@@ -50,13 +50,27 @@ PC에서만 할 수 있습니다. Chrome이나 Edge로 [바로 하기]를 누르
 
 `K`를 누르면 마우스로 이동할 수 있습니다. 이때 스킬은 `Q W E R`로 씁니다.
 
+휴대폰(가로)에서는 이렇게 합니다.
+
+| 할 일 | 손가락 |
+|---|---|
+| 이동 | 왼쪽 아래를 누른 채 밀기 |
+| 공격, 스킬, 구르기 | 오른쪽 아래의 단추 |
+| 겨누기 | 스킬 단추를 누른 채 끌기 |
+
+- PC와 휴대폰의 캐릭터는 따로입니다. 이어서 하지 않습니다.
+- 가방, 특성처럼 글자가 많은 화면은 아직 PC가 편합니다.
+- 메신저 안에서 열려 이상하면 Chrome이나 Safari로 다시 여세요.
+
 ### 친구와 같이 하는 법
 
 1. 방을 만드는 사람: [친구와 함께], [방 만들기]를 차례로 누르고 캐릭터 카드를 고릅니다. 마을 오른쪽 위의 작은 방 상자에서 [펼치기], [링크 복사]를 눌러 친구에게 보냅니다.
-2. 들어가는 사람: PC의 Chrome이나 Edge로 링크를 열고, 이름을 적고 [들어가기]를 누릅니다. 처음이면 캐릭터 카드도 고릅니다.
+2. 들어가는 사람: PC나 휴대폰의 브라우저로 링크를 열고, 이름을 적고 [들어가기]를 누릅니다. 처음이면 캐릭터 카드도 고릅니다.
 3. 친구가 들어오면 바로 같이 움직일 수 있습니다. 방을 만든 사람이 창을 닫으면 방이 없어지니 끝날 때까지 열어 두세요.
 
 내려받은 파일로 할 때는 링크 대신 [코드 복사]로 코드를 보내고, 친구는 [친구와 함께], [코드로 들어가기]에 코드를 넣습니다. 두 사람의 게임 버전이 같아야 합니다.
+
+휴대폰으로 친구와 함께 하기는 아직 넉넉히 해 보지 못했습니다. PC가 있으면 PC에서 방을 만드세요. 휴대폰이 방장이면 화면을 끄거나 다른 앱으로 갈 때 친구의 게임도 멈춥니다.
 
 같이 하면 서로의 인터넷 주소(IP)를 알 수 있으니 아는 사람과만 하세요. 연결이 안 되면 [자세한 안내](https://just-warrior.github.io/asciigard-play/play-together.html)를 보세요.
 
@@ -68,11 +82,12 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### 이번에 바뀐 것
 
-- **가방에서 지금 낀 장비와 새 장비를 나란히 견줄 수 있습니다.** `I`로 가방을 열고 물건을 고르면 지금 값과 끼었을 때의 값이 줄마다 나옵니다. 좋아지는 줄에는 ▲, 나빠지는 줄에는 ▼가 붙습니다. 한쪽에만 있는 옵션은 다른 쪽에 '없음'으로 적습니다
-- 가방의 목록과 장비를 주웠을 때의 알림에도 표시가 붙습니다. ▲는 모두 좋아지는 것, ▼는 모두 나빠지는 것, ±는 얻는 것과 잃는 것이 함께 있는 것입니다. 종류가 다른 무기는 언제나 ±입니다
-- 무기를 둘 가졌으면 첫 손과 둘째 손 가운데 어느 쪽과 견줄지 고를 수 있습니다
+- **휴대폰에서도 할 수 있습니다.** PC와 같은 주소를 휴대폰의 Chrome이나 Safari로 열고 가로로 눕힙니다
+- 왼쪽 아래를 밀면 걷고, 오른쪽 단추로 공격, 스킬, 구르기를 씁니다. 스킬 단추를 누른 채 끌면 겨눕니다
+- 실제 휴대폰에서는 아직 넉넉히 해 보지 못했습니다. 가방과 특성 화면은 아직 PC가 편합니다
+- PC와 휴대폰의 캐릭터는 따로입니다. 메신저 안에서 열려 이상하면 Chrome이나 Safari로 다시 여세요
 
-화면만 바뀌어서 **서른째 파일과도 이어집니다.** 스물아홉째까지와는 이어지지 않습니다. 저장은 그대로 이어집니다.
+**서른째, 서른한째 파일과 그대로 이어지고** 저장도 이어집니다.
 
 ## English
 
@@ -80,11 +95,11 @@ In this world the ground, the trees and the people are all letters. The letters 
 
 ### ▶ [Play now](https://just-warrior.github.io/asciigard-play/asciigard.html)  ·  ⬇ [Download (zip)](https://github.com/just-warrior/asciigard-play/archive/refs/heads/main.zip)
 
-PC only. Open Play now in Chrome or Edge and it starts with no install. **The text in the game is in Korean only for now.**
+Play on a PC in Chrome or Edge, or on a phone in Chrome or Safari. Open Play now and it starts with no install. Hold the phone sideways. Phone support is new and has not had much testing on real devices yet. **The text in the game is in Korean only for now.**
 
 If you want the game as a file, download it, unzip it and double-click `asciigard.html`. Characters from the browser version do not appear in the downloaded file.
 
-Current version: `0.0.0-7f5cb446` (2026-12-24 13:27)
+Current version: `0.0.0-7f5cb446` (2026-12-24 14:19)
 
 ### How the game goes
 
@@ -122,13 +137,27 @@ It is a free action RPG seen from above. You pick a character, enter dungeons, f
 
 Press `K` to move with the mouse instead. Skills are then on `Q W E R`.
 
+On a phone, held sideways:
+
+| Action | Touch |
+|---|---|
+| Move | Press the lower left and push |
+| Attack, skills, dodge roll | Buttons at the lower right |
+| Aim | Hold a skill button and drag |
+
+- Your characters on the PC and on the phone are separate. They do not carry over to each other.
+- Screens with a lot of text, such as the bag and traits, are still easier on a PC.
+- If the game was opened inside a messenger app and behaves oddly, open it again in Chrome or Safari.
+
 ### Playing with a friend
 
 1. The person who creates the room: press [친구와 함께] (with a friend), then [방 만들기] (create room), and pick a character card. In the small room box at the top right of the village, press [펼치기] (expand) and [링크 복사] (copy link), then send the link to your friend.
-2. The person who joins: open the link in Chrome or Edge on a PC, type a name and press [들어가기] (join). If it is your first time, you also pick a character card.
+2. The person who joins: open the link in a browser on a PC or a phone, type a name and press [들어가기] (join). If it is your first time, you also pick a character card.
 3. You can play together as soon as your friend joins. The room closes when the person who created it closes the window, so keep it open until you finish.
 
 With the downloaded file, send the code ([코드 복사], copy code) instead of a link. Your friend enters it under [친구와 함께] → [코드로 들어가기] (join with a code). You both need the same version of the game.
+
+Playing with a friend on a phone has not had much testing yet. If you have a PC, create the room there. If a phone hosts, your friend's game stops when you turn the screen off or switch apps.
 
 When you play together you can find out each other's IP address, so only play with people you know.
 
@@ -140,8 +169,9 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### What's new
 
-- **The bag now shows what you wear and the new item side by side.** Press `I` to open the bag and pick an item. Each line shows your value now and your value after you equip it, with ▲ when it gets better and ▼ when it gets worse. If only one of the two has an option, the other side says so
-- The bag list and the pickup message have a mark too. ▲ means everything gets better, ▼ means everything gets worse, and ± means you gain some and lose some. A different kind of weapon always shows ±
-- If you carry two weapons, you can choose which hand to compare with
+- **You can now play on a phone.** Open the same address as on a PC in Chrome or Safari, and hold the phone sideways
+- Push the lower left to walk. Use the buttons on the right to attack, use skills and dodge roll. Hold a skill button and drag to aim
+- It has not had much testing on real phones yet. The bag and trait screens are still easier on a PC
+- Characters on the PC and on the phone are separate. If it behaves oddly inside a messenger app, open it in Chrome or Safari
 
-Only the screen changed, so **this file also connects to the 30th.** It does not connect to the 29th or earlier. Your saves carry over.
+**This file connects to the 30th and 31st**, and your saves carry over.
