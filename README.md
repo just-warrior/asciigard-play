@@ -12,7 +12,7 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 
 파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. [바로 하기]와 파일은 저장이 따로라서, 하던 캐릭터가 서로 이어지지 않습니다.
 
-지금 버전: 1막 `0.0.0-463d4af6` (2026-12-25 04:26) · 2막 `0.0.0-a2-98796899` · 3막 `0.0.0-a3-a58e1dc3`
+지금 버전: 1막 `0.0.0-463d4af6` (2026-12-25 04:26) · 2막 `0.0.0-a2-26c17b34` · 3막 `0.0.0-a3-37aa8ad3`
 
 ### 게임 진행 방법
 
@@ -106,11 +106,11 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### 이번에 바뀐 것
 
-**1막, 2막, 3막이 모두 새 파일입니다.** 규칙은 바뀌지 않아서, 43판을 받은 친구와 그대로 같이 할 수 있습니다. 하던 캐릭터는 그대로 이어집니다.
+**2막과 3막이 새 파일입니다.** 규칙이 바뀌었습니다. 2막이나 3막을 함께 할 친구도 새 파일을 받거나 페이지를 새로 고쳐야 합니다. 1막은 그대로입니다. 하던 캐릭터는 그대로 이어집니다.
 
-- 휴대폰: 마을의 [갈 곳] 단추가 다른 단추와 겹치지 않습니다
-- 휴대폰: 마을에서 [갈 곳]을 누르면 종탑까지 걸어가 던전을 고르는 창이 열립니다. 전에는 가는 길에 사람이나 비석에 막혀 창이 안 열릴 때가 있었습니다
-- 쉼터의 선반에서 스킬 설명이 끝까지 나옵니다. 작은 화면에서 글이 겹치던 것도 고쳤습니다
+- 3막 볼마르: 수레를 쓰던 싸움을 빼고 새 공격을 넣었습니다. 전보다 어렵습니다
+- 3막 한드릭: 공격 네 가지가 늘었습니다. 집게, 쇳물, 쇠막대, 세 손으로 돌기입니다. 전보다 어렵습니다
+- 2막 오토르: 달려와 부딪히는 피해가 290에서 330으로 올랐습니다
 
 ## English
 
@@ -122,7 +122,7 @@ Play on a PC in Chrome or Edge, or on a phone in Chrome or Safari. Open Play now
 
 If you want the game as a file, download it, unzip it and double-click `asciigard.html`. The browser version and the file save separately, so characters do not move between them.
 
-Current version: Act 1 `0.0.0-463d4af6` (2026-12-25 04:26) · Act 2 `0.0.0-a2-98796899` · Act 3 `0.0.0-a3-a58e1dc3`
+Current version: Act 1 `0.0.0-463d4af6` (2026-12-25 04:26) · Act 2 `0.0.0-a2-26c17b34` · Act 3 `0.0.0-a3-37aa8ad3`
 
 ### How the game goes
 
@@ -216,8 +216,8 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### What's new
 
-**Act 1, Act 2 and Act 3 are all new files.** The rules did not change, so you can still play with friends who have the previous version. Your characters carry over.
+**Act 2 and Act 3 are new files.** The rules changed, so friends who play Act 2 or Act 3 with you need the new file too, or need to reload the page. Act 1 is the same as before. Your characters carry over.
 
-- Phone: the [갈 곳] (where to go) button in the village no longer overlaps other buttons
-- Phone: pressing [갈 곳] walks you to the bell tower and opens the window where you pick a dungeon. Before, people or stones could block the way and the window did not open
-- The shelf in rest rooms now shows the full skill text, and its words no longer overlap on small screens
+- Act 3, Volmar: the mine cart part of the fight is gone and he has new attacks. He is harder than before
+- Act 3, Handrik: he has four more attacks: tongs, molten metal, an iron bar, and a spin with three hands. He is harder than before
+- Act 2, Ottor: his charge now deals 330 damage instead of 290
