@@ -83,11 +83,13 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### 이번에 바뀐 것
 
-**하던 캐릭터는 그대로 이어지고, 바로 앞의 파일을 가진 친구와도 함께 할 수 있습니다.** 아래의 바뀐 것은 새 파일에서만 보입니다.
+**2막이 새 파일입니다.** 2막의 규칙이 바뀌어 앞의 2막 파일과는 함께 할 수 없습니다. 2막을 친구와 할 때는 둘 다 새로 받으세요. 1막 파일은 앞의 것과 같습니다. 하던 캐릭터는 그대로 이어집니다.
 
-- 1막의 보스 둘을 모두 이기면 마을에서 1막이 끝났다고 알려 줍니다. 1막의 보스는 브람과 그룸바크 둘입니다
-- 그때부터 마을 화면 아래에 [2막 받기] 단추가 서 있습니다. 이름비에 가지 않아도 누르면 2막의 주소가 나옵니다
-- 둘 다 이긴 뒤에 던전으로 다시 떠날 때는 던전 이름 뒤에 "(이긴 곳, 다시 하기)"라고 적습니다. 2막에도 똑같이 적습니다
+- 2막 직업의 둘째 무기 셋의 세기를 고쳤습니다. 등불지기의 손등불과 매듭꾼의 갈고리 밧줄은 세지고, 울타리지기의 창은 조금 약해졌습니다. 이제 첫 무기와 비슷하게 싸울 수 있습니다
+- 둘째 무기를 들면 특성 여덟 가지가 그 무기에 맞는 효과로 바뀝니다
+- 2막의 보스 오토르와 이젤이, 둘째 무기를 든 사람에게는 그 종류의 무기를 줍니다
+- 매듭꾼의 발밑 매듭은 묶는 순간 둘레의 적을 칩니다. 밧줄이 한 바퀴 도는 그림과 소리도 넣었습니다
+- 보스 오토르가 화났을 때 나오지도 않는 낙석이 쏟아진다고 적던 글을 지웠습니다
 
 ## English
 
@@ -170,8 +172,10 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### What's new
 
-**Your characters carry on as they were, and you can still play with a friend who has the previous file.** The changes below show only in the new file.
+**Act 2 is a new file.** Its rules have changed, so it does not work together with the earlier Act 2 file. To play Act 2 with a friend, both of you need the new one. The Act 1 file is the same as before. Your characters carry on as they were.
 
-- Once you have beaten both Act 1 bosses, the village tells you that Act 1 is finished. The two bosses are Bram and Grumbach
-- From then on a [2막 받기] (get Act 2) button stays at the bottom of the village screen. Press it to get the address of Act 2, without going to the name stone
-- After you have beaten both, a dungeon you set out for again has "(이긴 곳, 다시 하기)" (already beaten, play again) after its name. Act 2 does the same
+- Three of the second weapons in Act 2 have new strength. The Lamplighter's hand lamp and the Knotter's hook rope are stronger, and the Fencewarden's spear is a little weaker. They now fight about as well as the first weapons
+- With a second weapon in hand, eight traits change to an effect that fits that weapon
+- The Act 2 bosses Ottor and Isel give a weapon of that kind to anyone who carries a second weapon
+- The Knotter's foot knot now hits the enemies around you as you tie it. You can see and hear the rope swing in a full circle
+- When the boss Ottor got angry, the game warned of falling rocks that never came. That line is gone
