@@ -24,7 +24,8 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 4. **성장**: 적을 잡으면 경험치를 얻고, 던전을 진행하면 장비도 나옵니다. 레벨이 오르면 카드 세 장 중 하나를 골라 새 스킬이나 능력을 얻습니다.
 5. **보스**: 던전 끝에는 보스가 있습니다. 1막에는 던전이 두 곳이고, 두 번째 보스를 잡으면 마을에서 2막으로 가는 링크를 받습니다.
 6. **2막**: 링크를 열면 PC나 휴대폰의 브라우저에서 바로 하거나, PC에서 파일로 받습니다. 되찾은 이름과 기록과 금화는 따라가고, 캐릭터는 새로 고릅니다. 2막은 1막과 직업, 스킬, 적, 장비, 음악이 다르고 더 어렵습니다. 링크를 잃어버리면 마을의 이름비에서 다시 받습니다.
-7. **죽으면**: 그 캐릭터는 레벨, 장비, 스킬과 함께 사라집니다. 새 캐릭터를 골라 첫 던전부터 다시 합니다. 혼자 할 때는 던전마다 한 번 자동으로 되살아납니다.
+7. **3막**: 2막의 마지막 보스를 잡으면 3막으로 가는 링크를 받습니다. 3막은 설산 아래의 폐광이고, 던전 둘과 보스 둘입니다. 1막과 2막의 직업 일곱을 모두 고를 수 있습니다. 되찾은 이름과 기록과 금화는 따라가고, 캐릭터는 새로 고릅니다.
+8. **죽으면**: 그 캐릭터는 레벨, 장비, 스킬과 함께 사라집니다. 새 캐릭터를 골라 첫 던전부터 다시 합니다. 혼자 할 때는 던전마다 한 번 자동으로 되살아납니다.
 
 ### 직업 (1막)
 
@@ -83,13 +84,12 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### 이번에 바뀐 것
 
-**2막이 새 파일입니다.** 2막의 규칙이 바뀌어 앞의 2막 파일과는 함께 할 수 없습니다. 2막을 친구와 할 때는 둘 다 새로 받으세요. 1막 파일은 앞의 것과 같습니다. 하던 캐릭터는 그대로 이어집니다.
+**3막이 나왔습니다.** 3막은 설산 아래의 폐광이고, 던전 둘과 보스 둘입니다. 1막과 2막의 직업 일곱을 모두 고를 수 있습니다. 되찾은 이름, 기록, 금화는 따라가고 캐릭터는 새로 고릅니다.
 
-- 2막 직업의 둘째 무기 셋의 세기를 고쳤습니다. 등불지기의 손등불과 매듭꾼의 갈고리 밧줄은 세지고, 울타리지기의 창은 조금 약해졌습니다. 이제 첫 무기와 비슷하게 싸울 수 있습니다
-- 둘째 무기를 들면 특성 여덟 가지가 그 무기에 맞는 효과로 바뀝니다
-- 2막의 보스 오토르와 이젤이, 둘째 무기를 든 사람에게는 그 종류의 무기를 줍니다
-- 매듭꾼의 발밑 매듭은 묶는 순간 둘레의 적을 칩니다. 밧줄이 한 바퀴 도는 그림과 소리도 넣었습니다
-- 보스 오토르가 화났을 때 나오지도 않는 낙석이 쏟아진다고 적던 글을 지웠습니다
+- 2막의 마지막 보스를 잡으면 3막으로 가는 링크를 받습니다
+- 이미 잡은 사람은 2막을 열고 마을의 이름비에서 [내려가는 길 한 줄 받기]를 누르면 링크를 받습니다
+- 1막과 2막 파일은 그대로라 새로 받지 않아도 됩니다
+- 링크를 열면 PC나 휴대폰의 브라우저에서 [여기서 바로 하기]로 하거나, PC에서 [파일로 받기]로 받습니다. 게임 안의 글은 한국어입니다
 
 ## English
 
@@ -113,7 +113,8 @@ It is a free action RPG seen from above. You pick a character, enter dungeons, f
 4. **Growth**: enemies give you experience, and you find gear as you go through the dungeon. When you level up, you pick one of three cards to get a new skill or ability.
 5. **Boss**: there is a boss at the end of each dungeon. Act 1 has two dungeons, and when you beat the second boss you get a link to Act 2 in the village.
 6. **Act 2**: Open the link to play right away in a browser on a PC or a phone, or to download it as a file on a PC. The names you took back, your records and your gold go with you, and you pick a new character. Act 2 has different classes, skills, enemies, gear and music from Act 1, and it is harder. If you lose the link, you can get it again at the name stone in the village.
-7. **Death**: that character is gone, along with its levels, gear and skills. You pick a new character and start again from the first dungeon. When you play alone, you are revived automatically once per dungeon.
+7. **Act 3**: When you beat the last boss of Act 2 you get a link to Act 3. Act 3 is an abandoned mine under the snow mountain, with two dungeons and two bosses. You can pick any of the seven classes from Acts 1 and 2. The names you took back, your records and your gold go with you, and you pick a new character.
+8. **Death**: that character is gone, along with its levels, gear and skills. You pick a new character and start again from the first dungeon. When you play alone, you are revived automatically once per dungeon.
 
 ### Classes (Act 1)
 
@@ -172,10 +173,9 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### What's new
 
-**Act 2 is a new file.** Its rules have changed, so it does not work together with the earlier Act 2 file. To play Act 2 with a friend, both of you need the new one. The Act 1 file is the same as before. Your characters carry on as they were.
+**Act 3 is out.** It is an abandoned mine under the snow mountain, with two dungeons and two bosses. You can pick any of the seven classes from Acts 1 and 2. The names you took back, your records and your gold go with you, and you pick a new character.
 
-- Three of the second weapons in Act 2 have new strength. The Lamplighter's hand lamp and the Knotter's hook rope are stronger, and the Fencewarden's spear is a little weaker. They now fight about as well as the first weapons
-- With a second weapon in hand, eight traits change to an effect that fits that weapon
-- The Act 2 bosses Ottor and Isel give a weapon of that kind to anyone who carries a second weapon
-- The Knotter's foot knot now hits the enemies around you as you tie it. You can see and hear the rope swing in a full circle
-- When the boss Ottor got angry, the game warned of falling rocks that never came. That line is gone
+- Beat the last boss of Act 2 to get a link to Act 3
+- If you already beat it, open Act 2 and press [내려가는 길 한 줄 받기] (get the way down) at the name stone in the village
+- The Act 1 and Act 2 files have not changed, so you do not need to download them again
+- Open the link and press [Play here] to play in a browser on a PC or a phone, or [Download the file] on a PC
