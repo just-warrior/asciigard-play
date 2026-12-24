@@ -12,20 +12,21 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 
 파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. 바로 하기로 하던 캐릭터는 내려받은 파일에 나오지 않습니다.
 
-지금 버전: `0.0.0-7f5cb446` (2026-12-24 17:52)
+지금 버전: `0.0.0-7f5cb446` (2026-12-24 19:39)
 
 ### 게임 진행 방법
 
 위에서 내려다보는 화면으로 하는 무료 액션 RPG입니다. 캐릭터를 골라 던전에 들어가고, 적을 잡아 레벨과 장비를 올리고, 보스를 잡습니다. 혼자 하거나 친구와 둘이 합니다. 캐릭터와 배경은 그림 파일 없이 모두 글자로 그렸습니다.
 
-1. **시작**: [클릭하여 시작하기]를 누르면 캐릭터 카드가 세 장 나옵니다. 하나를 고르면 마을에서 시작합니다. 새 캐릭터는 먼저 이름비 앞의 오딜에게 말을 걸어 종을 받아야 던전으로 출발할 수 있습니다. 종을 받은 뒤 종루 옆 빈자리에 서면 출발합니다.
+1. **시작**: [클릭하여 시작하기]를 누르면 캐릭터 카드가 세 장 나옵니다. 하나를 고르면 마을에서 시작합니다. 1막의 새 캐릭터는 먼저 이름비 앞의 오딜에게 말을 걸어 종을 받아야 던전으로 출발할 수 있습니다. 종을 받은 뒤 종루 옆 빈자리에 서면 출발합니다.
 2. **던전**: 방에 있는 적을 모두 잡으면 다음 방으로 가는 문이 열립니다. 방은 던전에 들어갈 때마다 바뀝니다.
 3. **전투**: 적이 공격할 자리는 바닥에 빨갛게 표시됩니다. 그 자리를 피하고, 공격이 끝난 틈에 스킬을 쓰면 됩니다.
 4. **성장**: 적을 잡으면 경험치를 얻고, 던전을 진행하면 장비도 나옵니다. 레벨이 오르면 카드 세 장 중 하나를 골라 새 스킬이나 능력을 얻습니다.
-5. **보스**: 던전 끝에는 보스가 있습니다. 지금은 던전이 두 곳이고, 두 번째 보스를 잡으면 지금 만들어진 내용은 끝입니다.
-6. **죽으면**: 그 캐릭터는 레벨, 장비, 스킬과 함께 사라집니다. 새 캐릭터를 골라 첫 던전부터 다시 합니다. 혼자 할 때는 던전마다 한 번 자동으로 되살아납니다.
+5. **보스**: 던전 끝에는 보스가 있습니다. 1막에는 던전이 두 곳이고, 두 번째 보스를 잡으면 마을에서 2막으로 가는 링크를 받습니다.
+6. **2막**: 링크를 열면 PC나 휴대폰의 브라우저에서 바로 하거나, PC에서 파일로 받습니다. 되찾은 이름과 기록과 금화는 따라가고, 캐릭터는 새로 고릅니다. 2막은 1막과 직업, 스킬, 적, 장비, 음악이 다르고 더 어렵습니다. 링크를 잃어버리면 마을의 이름비에서 다시 받습니다.
+7. **죽으면**: 그 캐릭터는 레벨, 장비, 스킬과 함께 사라집니다. 새 캐릭터를 골라 첫 던전부터 다시 합니다. 혼자 할 때는 던전마다 한 번 자동으로 되살아납니다.
 
-### 직업
+### 직업 (1막)
 
 | 직업 | 이런 사람에게 맞습니다 | 무기 |
 |---|---|---|
@@ -82,11 +83,16 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### 이번에 바뀐 것
 
-- 방을 만들 때와 코드를 넣고 들어갈 때 "연결된 사람끼리는 인터넷 주소가 보입니다. 아는 사람에게만 보내세요"라는 안내가 먼저 보입니다. 카드로 바로 시작한 방장과 코드를 넣는 친구에게는 이 안내가 안 보였습니다
-- 휴대폰에서 문을 지나 방이 바뀌어도, 왼쪽을 누르고 있으면 멈추지 않고 이어서 걷습니다
-- 낮은 휴대폰 화면의 카드 고르기에서 제작참여자 글이 설명을 덮지 않습니다
+**2막이 열렸습니다.** 1막의 두 번째 보스를 잡으면 마을에서 2막으로 가는 링크를 받습니다.
 
-PC의 조작과 규칙은 그대로입니다. **서른째부터 서른셋째까지의 파일과 이어지고** 저장도 이어집니다.
+- 이미 1막을 깬 사람은 마을의 이름비에서 링크를 받습니다. 링크를 잃어버려도 이름비에서 다시 받습니다
+- 링크를 열면 PC나 휴대폰의 브라우저에서 2막을 바로 하거나, PC에서 파일로 받습니다
+- 되찾은 이름, 기록, 금화는 따라갑니다. 캐릭터는 새로 고릅니다
+- 2막은 1막과 직업, 스킬, 적, 장비, 음악이 다르고 더 어렵습니다
+- 2막도 친구와 둘이 할 수 있습니다. 친구는 1막을 안 했어도 방장이 보낸 방 링크 하나로 들어옵니다
+- 실제 휴대폰에서는 아직 넉넉히 해 보지 못했습니다
+
+**1막도 새 파일입니다.** 휴대폰으로 방 링크를 연 친구가 직업 카드를 누르면 방에서 나가지던 문제를 고쳤습니다. 휴대폰으로 들어오는 친구는 [바로 하기]를 새로 고침하면 됩니다. 규칙은 그대로라 서른째부터 서른넷째까지의 파일과 이어지고 저장도 이어집니다.
 
 ## English
 
@@ -98,20 +104,21 @@ Play on a PC in Chrome or Edge, or on a phone in Chrome or Safari. Open Play now
 
 If you want the game as a file, download it, unzip it and double-click `asciigard.html`. Characters from the browser version do not appear in the downloaded file.
 
-Current version: `0.0.0-7f5cb446` (2026-12-24 17:52)
+Current version: `0.0.0-7f5cb446` (2026-12-24 19:39)
 
 ### How the game goes
 
 It is a free action RPG seen from above. You pick a character, enter dungeons, fight enemies to gain levels and gear, and beat bosses. You can play alone or with one friend. All the characters and places are drawn with text characters, with no image files.
 
-1. **Start**: press [클릭하여 시작하기] (click to start) and you see three character cards. Pick one and you start in a village. A new character must first talk to Odil by the name stone and get a bell. Then stand on the empty spot next to the bell tower to set out for the dungeon.
+1. **Start**: press [클릭하여 시작하기] (click to start) and you see three character cards. Pick one and you start in a village. In Act 1, a new character must first talk to Odil by the name stone and get a bell. Then stand on the empty spot next to the bell tower to set out for the dungeon.
 2. **Dungeon**: beat every enemy in a room to open the door to the next one. The rooms change each time you enter a dungeon.
 3. **Combat**: the ground turns red where an enemy is about to attack. Move out of the red area, then use your skills when the attack is over.
 4. **Growth**: enemies give you experience, and you find gear as you go through the dungeon. When you level up, you pick one of three cards to get a new skill or ability.
-5. **Boss**: there is a boss at the end of each dungeon. There are two dungeons for now, and beating the second boss finishes everything made so far.
-6. **Death**: that character is gone, along with its levels, gear and skills. You pick a new character and start again from the first dungeon. When you play alone, you are revived automatically once per dungeon.
+5. **Boss**: there is a boss at the end of each dungeon. Act 1 has two dungeons, and when you beat the second boss you get a link to Act 2 in the village.
+6. **Act 2**: Open the link to play right away in a browser on a PC or a phone, or to download it as a file on a PC. The names you took back, your records and your gold go with you, and you pick a new character. Act 2 has different classes, skills, enemies, gear and music from Act 1, and it is harder. If you lose the link, you can get it again at the name stone in the village.
+7. **Death**: that character is gone, along with its levels, gear and skills. You pick a new character and start again from the first dungeon. When you play alone, you are revived automatically once per dungeon.
 
-### Classes
+### Classes (Act 1)
 
 | Class | Good for players who | Weapons |
 |---|---|---|
@@ -168,8 +175,13 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### What's new
 
-- When you create a room or enter a code, you now first see the notice that connected people can see each other's internet address, so share it only with people you know. Hosts who started straight from a card, and friends entering a code, did not see it before
-- On a phone, if you keep holding the left side while you go through a door, you keep walking in the new room
-- On low phone screens, the credits no longer cover the text on the card screen
+**Act 2 is open.** When you beat the second boss of Act 1, you get a link to Act 2 in the village.
 
-PC controls and rules are unchanged. **This file connects to the 30th through the 33rd**, and your saves carry over.
+- If you have already finished Act 1, get the link at the name stone in the village. If you lose it, you can get it there again
+- Open the link to play Act 2 right away in a browser on a PC or a phone, or to download it as a file on a PC
+- The names you took back, your records and your gold go with you. You pick a new character
+- Act 2 has different classes, skills, enemies, gear and music from Act 1, and it is harder
+- You can play Act 2 with a friend too. Your friend can join with the one room link you send, even without having played Act 1
+- It has not had much testing on real phones yet
+
+**Act 1 is a new file too.** A friend who opened a room link on a phone and tapped a class card was dropped from the room. That is fixed. If you join on a phone, just refresh the "Play now" page. The rules are unchanged, so this file connects to the 30th through the 34th, and your saves carry over.

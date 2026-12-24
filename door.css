@@ -10,3 +10,6 @@ button.lang{cursor:pointer}
 .door .load .note{margin:0 auto}
 .door dl{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;margin:0}
 .door dt{color:var(--dim)}.door dd{margin:0}
+.door .btn.small{font-size:15px;padding:6px 14px;min-width:0}
+.door #filenote{font-size:14px;margin:0 auto}
+.door #play{white-space:nowrap;max-width:none;flex:none}
