@@ -4,36 +4,48 @@
 
 ## 한국어
 
-이 세상에서는 땅도 나무도 사람도 글자입니다. 그 글자가 지워지고 있고, 마을 비석에 새긴 이름에서도 밤마다 글자가 떨어집니다. 당신은 아무것도 없는 빈자리에서 걸어 나온 사람입니다. 이름지기 오딜의 부탁을 받고, 글자를 다시 찍어 낼 거푸집을 찾아 숲 너머의 폐성으로 갑니다.
+이 세상은 땅도 나무도 사람도 글자로 되어 있습니다. 그런데 글자가 지워지고 있습니다. 마을 비석에 새긴 이름에서도 밤마다 글자가 떨어집니다. 비석을 지키는 할머니 오딜이 글자를 다시 찍는 거푸집을 찾아 달라고 부탁합니다. 1막에서는 숲을 지나 폐성으로 갑니다. 2막에서는 눈 덮인 산을 오릅니다. 3막에서는 문 닫은 광산으로 내려갑니다.
 
 ### ▶ [바로 하기](https://just-warrior.github.io/asciigard-play/asciigard.html)  ·  ⬇ [내려받기 (zip)](https://github.com/just-warrior/asciigard-play/archive/refs/heads/main.zip)
 
-PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바로 하기]를 누르면 설치 없이 시작합니다. 휴대폰은 가로로 눕혀 하세요. 실제 휴대폰에서는 아직 넉넉히 해 보지 못했습니다.
+PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바로 하기]를 누르면 설치 없이 시작합니다. 휴대폰은 가로로 돌려서 하세요. 휴대폰에서는 시험을 많이 하지 못해서 문제가 생길 수 있습니다.
 
-파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. 바로 하기로 하던 캐릭터는 내려받은 파일에 나오지 않습니다.
+파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. [바로 하기]와 파일은 저장이 따로라서, 하던 캐릭터가 서로 이어지지 않습니다.
 
-지금 버전: `0.0.0-9f044712` (2026-12-25 00:21)
+지금 버전: 1막 `0.0.0-9f044712` (2026-12-25 00:21) · 2막 `0.0.0-a2-a4d7e565` · 3막 `0.0.0-a3-b9a90d67`
 
 ### 게임 진행 방법
 
-위에서 내려다보는 화면으로 하는 무료 액션 RPG입니다. 캐릭터를 골라 던전에 들어가고, 적을 잡아 레벨과 장비를 올리고, 보스를 잡습니다. 혼자 하거나 친구와 둘이 합니다. 캐릭터와 배경은 그림 파일 없이 모두 글자로 그렸습니다.
+위에서 내려다보는 무료 액션 RPG입니다. 캐릭터를 골라 던전에 들어가고, 적을 잡아 레벨과 장비를 올리고, 보스를 잡습니다. 혼자 하거나 친구와 둘이 합니다. 캐릭터와 배경은 그림 파일 없이 모두 글자로 그렸습니다.
 
-1. **시작**: [클릭하여 시작하기]를 누르면 캐릭터 카드가 세 장 나옵니다. 하나를 고르면 마을에서 시작합니다. 1막의 새 캐릭터는 먼저 이름비 앞의 오딜에게 말을 걸어 종을 받아야 던전으로 출발할 수 있습니다. 종을 받은 뒤 종루 옆 빈자리에 서면 출발합니다.
+1. **시작**: [클릭하여 시작하기]를 누르면 캐릭터 카드가 세 장 나옵니다. 하나를 고르면 마을에서 시작합니다. 1막을 처음 하면 마을 비석 앞의 오딜에게 말을 걸어 종을 받으세요. 종이 있어야 던전으로 출발할 수 있습니다. 종은 한 번만 받으면 됩니다. 종탑 옆 빈자리에 서면 출발합니다.
 2. **던전**: 방에 있는 적을 모두 잡으면 다음 방으로 가는 문이 열립니다. 방은 던전에 들어갈 때마다 바뀝니다.
-3. **전투**: 적이 공격할 자리는 바닥에 빨갛게 표시됩니다. 그 자리를 피하고, 공격이 끝난 틈에 스킬을 쓰면 됩니다.
-4. **성장**: 적을 잡으면 경험치를 얻고, 던전을 진행하면 장비도 나옵니다. 레벨이 오르면 카드 세 장 중 하나를 골라 새 스킬이나 능력을 얻습니다.
-5. **보스**: 던전 끝에는 보스가 있습니다. 1막에는 던전이 두 곳이고, 두 번째 보스를 잡으면 마을에서 2막으로 가는 링크를 받습니다.
-6. **2막**: 링크를 열면 PC나 휴대폰의 브라우저에서 바로 하거나, PC에서 파일로 받습니다. 되찾은 이름과 기록과 금화는 따라가고, 캐릭터는 새로 고릅니다. 2막은 1막과 직업, 스킬, 적, 장비, 음악이 다르고 더 어렵습니다. 링크를 잃어버리면 마을의 이름비에서 다시 받습니다.
-7. **3막**: 2막의 마지막 보스를 잡으면 3막으로 가는 링크를 받습니다. 3막은 설산 아래의 폐광이고, 던전 둘과 보스 둘입니다. 1막과 2막의 직업 일곱을 모두 고를 수 있습니다. 되찾은 이름과 기록과 금화는 따라가고, 캐릭터는 새로 고릅니다.
-8. **죽으면**: 그 캐릭터는 레벨, 장비, 스킬과 함께 사라집니다. 새 캐릭터를 골라 첫 던전부터 다시 합니다. 혼자 할 때는 던전마다 한 번 자동으로 되살아납니다.
+3. **전투**: 적이 공격할 자리는 바닥에 빨갛게 표시됩니다. 빨간 자리에서 벗어나세요. 적의 공격이 끝나면 스킬로 공격하세요.
+4. **성장**: 적을 잡으면 경험치를 얻습니다. 던전에서는 장비도 나옵니다. 레벨이 오르면 카드가 세 장 나옵니다. 하나를 골라 새 스킬이나 능력을 얻습니다.
+5. **보스**: 던전 끝에는 보스가 있습니다. 막마다 던전이 둘, 보스가 둘입니다. 첫 번째 보스를 잡으면 두 번째 던전이 열립니다. 1막의 두 번째 보스를 잡으면 마을에서 2막으로 가는 링크를 받습니다.
+6. **2막**: 눈 덮인 산입니다. 1막에 없던 직업 넷 가운데 셋이 카드로 나옵니다. 스킬, 적, 장비, 음악도 1막과 다르고 더 어렵습니다. 링크를 열면 PC나 휴대폰의 브라우저에서 바로 할 수 있습니다. PC에서는 파일로 받아도 됩니다. 링크를 잃어버리면 마을의 비석에서 다시 받습니다.
+7. **3막**: 문 닫은 광산입니다. 2막의 두 번째 보스를 잡으면 링크를 받습니다. 1막과 2막의 직업 일곱 가운데 셋이 카드로 나옵니다.
+8. **막을 넘어갈 때**: 던전에서 찾은 이름(캐릭터에 붙이는 추가 능력), 비석에 고른 기록, 금화는 다음 막으로 가져갑니다. 기록은 막의 두 번째 보스를 잡은 뒤 마을 비석에서 그 보스를 무엇이라고 적을지 고르는 것입니다. 한 번 고르면 바꿀 수 없고, 비석의 글과 마을 사람의 말이 달라집니다. 이름과 달리 능력은 붙지 않습니다. 캐릭터는 새로 고릅니다. 레벨, 장비, 스킬은 가져가지 않습니다.
+9. **쓰러짐과 죽음**: 체력이 다하면 쓰러집니다. 혼자 할 때는 던전마다 한 번 자동으로 되살아납니다. 그 뒤에 또 쓰러지면 죽습니다. 둘이 할 때는 친구가 곁에서 일으켜 줍니다. 둘 다 쓰러지면 둘 다 죽습니다. 죽으면 그 캐릭터의 레벨, 장비, 스킬이 사라집니다. 새 캐릭터를 골라 그 막의 첫 던전부터 다시 합니다. 던전에서 찾은 이름과 금화는 남습니다.
 
-### 직업 (1막)
+### 직업
 
-| 직업 | 이런 사람에게 맞습니다 | 무기 |
+무기는 직업마다 두 가지입니다. 카드에 적힌 무기로 시작합니다. 레벨 6에 둘째 무기 카드를 고르면 둘을 바꿔 가며 쓸 수 있습니다.
+
+| 1막의 직업 | 어떻게 싸우나 | 무기 |
 |---|---|---|
-| **대검사** | 적에게 붙어서 크게 한 방씩 때리고 싶은 사람. 처음이라면 이 직업을 권합니다 | 대검, 큰도끼 |
-| **종지기** | 아군을 회복시키면서 싸우고 싶은 사람. 공격도 할 수 있어서 혼자 해도 됩니다 | 손종, 종망치 |
-| **활자술사** | 멀리서 싸우고 싶은 사람. 바닥에 글자를 깔아 두고, 적이 모이면 한꺼번에 터뜨립니다 | 활자 지팡이, 활자첩 |
+| **대검사** | 적에게 붙어서 느리지만 큰 피해를 줍니다. 처음이면 이 직업이 쉽습니다 | 대검, 큰도끼 |
+| **종지기** | 종을 쳐서 적에게 피해를 주고 아군의 체력을 회복합니다. 혼자 해도 됩니다 | 손종, 종망치 |
+| **활자술사** | 멀리서 싸웁니다. 바닥에 글자를 깔고, 적이 모이면 한꺼번에 터뜨립니다 | 활자 지팡이, 활자첩 |
+
+| 2막의 직업 | 어떻게 싸우나 | 무기 |
+|---|---|---|
+| **울타리지기** | 방패로 공격을 막습니다. 막거나 기본 공격의 두 번째 타를 맞히면 힘이 쌓입니다. Q를 쓰면 쌓인 만큼 세게 공격합니다 | 방패와 망치, 방패와 창 |
+| **틈새꾼** | 적 하나를 집중해서 공격합니다. Q를 쓰면 다음 스킬이 달라집니다. 쌍단검은 한 번 더 때리고, 석궁은 적의 발을 묶습니다 | 쌍단검, 석궁 |
+| **매듭꾼** | Q로 바닥에 매듭을 묶습니다. Q를 다시 누르면 매듭으로 돌아가면서 길에 있는 적을 끌어옵니다 | 작살, 갈고리 밧줄 |
+| **등불지기** | Q로 바닥에 불을 놓습니다. 적이 밟으면 불이 붙습니다. 아군이 들어가면 체력이 회복됩니다 | 긴 등대, 손등불 |
+
+3막에는 일곱 직업 가운데 셋이 카드로 나옵니다.
 
 ### 조작
 
@@ -49,80 +61,102 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 | 유물 쓰기 (던전에서 얻는 일회용 아이템) | `F` |
 | 무기 바꾸기 (레벨 6에 둘째 무기를 골랐을 때) | `Tab` |
 | 가방, 지도 | `I`, `N` |
+| 장비 바로 입기 | 가방에서 장비를 두 번 누르기 |
+| 글자 크기와 촘촘함 (글자 밀도) | `1` ~ `6`. 숫자가 클수록 글자가 작고 그림이 또렷합니다. 게임이 느려지면 숫자를 낮추세요 |
+| 소리 끄기, 일시정지 | `M`, `P` |
 
 `K`를 누르면 마우스로 이동할 수 있습니다. 이때 스킬은 `Q W E R`로 씁니다.
 
 휴대폰(가로)에서는 이렇게 합니다.
 
-| 할 일 | 손가락 |
+| 할 일 | 터치 |
 |---|---|
 | 이동 | 왼쪽 아래를 누른 채 밀기 |
-| 공격, 스킬, 구르기 | 오른쪽 아래의 단추 |
-| 겨누기 | 스킬 단추를 누른 채 끌기 |
+| 공격, 스킬, 구르기 | 오른쪽 아래의 버튼 |
+| 스킬 조준 | 스킬 버튼을 누른 채 끌기 |
+| 장비 바로 입기 | 가방에서 장비를 두 번 누르기 |
+| 글자 밀도 | 왼쪽 위 `{*}` 버튼의 설정 |
+| 마을 사람에게 말 걸기 | 그 사람을 누르기. 멀리 있으면 걸어가서 말을 겁니다 |
+| 쓰러진 친구 일으키기 | 친구 곁에서 [이름 부르기] 버튼을 누르고 있기 |
+| 유물 쓰기 | 오른쪽 아래의 유물 버튼(유물 그림이 있는 버튼) |
+| 가방 열기 | 오른쪽 위의 [가방] 버튼. 싸우는 중에는 못 엽니다 |
+| 무기 바꾸기 (둘째 무기를 골랐을 때) | [바꾸기] 버튼 |
 
-- PC와 휴대폰의 캐릭터는 따로입니다. 이어서 하지 않습니다.
-- 가방, 특성처럼 글자가 많은 화면은 아직 PC가 편합니다.
-- 메신저 안에서 열려 이상하면 Chrome이나 Safari로 다시 여세요.
+- PC에서 하던 캐릭터는 휴대폰에 나오지 않습니다. 휴대폰에서 하던 캐릭터도 PC에 나오지 않습니다.
+- 가방이나 특성처럼 글자가 많은 화면은 PC에서 보기가 더 편합니다.
+- 메신저 안에서 열었을 때 게임이 이상하면 Chrome이나 Safari로 다시 여세요.
 
 ### 친구와 같이 하는 법
 
-1. 방을 만드는 사람: [친구와 함께], [방 만들기]를 차례로 누르고 캐릭터 카드를 고릅니다. 마을 오른쪽 위의 작은 방 상자에서 [펼치기], [링크 복사]를 눌러 친구에게 보냅니다. 휴대폰에서 만든 방에는 [링크 복사] 자리에 [링크 보내기]가 있고, 누르면 공유 창이 열립니다.
+1. 방을 만드는 사람: [친구와 함께]를 누르고 [방 만들기]를 누릅니다. 캐릭터 카드를 고르면 마을로 들어갑니다. 화면 오른쪽 위의 방 상자에서 [펼치기]를 누르고 [링크 복사]를 누릅니다. 복사한 링크를 친구에게 보냅니다. 휴대폰에서는 [링크 복사] 대신 [링크 보내기]를 누릅니다.
 2. 들어가는 사람: PC나 휴대폰의 브라우저로 링크를 열고, 이름을 적고 [들어가기]를 누릅니다. 처음이면 캐릭터 카드도 고릅니다.
-3. 친구가 들어오면 바로 같이 움직일 수 있습니다. 방을 만든 사람이 창을 닫으면 방이 없어지니 끝날 때까지 열어 두세요.
+3. 친구가 들어오면 바로 같이 할 수 있습니다. 방을 만든 사람이 게임 창을 닫으면 방이 없어집니다. 끝날 때까지 열어 두세요.
 
-내려받은 파일로 할 때는 링크 대신 [코드 복사]로 코드를 보내고, 친구는 [친구와 함께], [코드로 들어가기]에 코드를 넣습니다. 두 사람의 게임 버전이 같아야 합니다.
+내려받은 파일로 할 때는 링크 대신 [코드 복사]로 코드를 보내고, 친구는 [친구와 함께], [코드로 들어가기]에 코드를 넣습니다. 두 사람이 같은 막, 같은 버전의 게임을 해야 합니다. 버전이 다르면 들어갈 때 "게임 버전이 다릅니다"라고 나오고 두 사람의 버전이 보입니다. 위의 "지금 버전"과 다른 쪽이 파일을 새로 받거나 페이지를 새로 고치면 됩니다.
 
-휴대폰으로 친구와 함께 하기는 아직 넉넉히 해 보지 못했습니다. PC가 있으면 PC에서 방을 만드세요. 휴대폰이 방장이면 화면을 끄거나 다른 앱으로 갈 때 친구의 게임도 멈출 수 있습니다.
+한 사람이라도 PC가 있으면 PC에서 방을 만드세요. 휴대폰에서 방을 만들면, 화면을 끄거나 다른 앱을 열 때 친구의 게임도 멈출 수 있습니다. 휴대폰으로 같이 하는 것은 시험을 많이 하지 못했습니다.
 
-같이 하면 서로의 인터넷 주소(IP)를 알 수 있으니 아는 사람과만 하세요. 연결이 안 되면 [자세한 안내](https://just-warrior.github.io/asciigard-play/play-together.html)를 보세요.
+같이 하면 서로의 인터넷 주소(IP)를 알 수 있습니다. 아는 사람과만 하세요. 연결이 안 되면 [자세한 안내](https://just-warrior.github.io/asciigard-play/play-together.html)를 보세요.
 
 ### 라이선스
 
-친구에게 보내도 되고, 고쳐서 나눠도 됩니다. 나눌 때는 만든 곳(Asciigard contributors)과 이 주소(https://just-warrior.github.io/asciigard-play/)를 적고, 고쳤으면 고쳤다고 적어 주세요. 팔거나 돈을 버는 데 쓰지는 마세요.
+친구에게 보내도 됩니다. 고쳐서 나눠도 됩니다. 나눌 때는 만든 곳(Asciigard contributors)과 이 주소(https://just-warrior.github.io/asciigard-play/)를 적고, 고쳤으면 고쳤다고 적어 주세요. 팔거나 돈을 버는 데 쓰지는 마세요.
 
 Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### 이번에 바뀐 것
 
-**1막, 2막, 3막이 모두 새 파일입니다.** 화면과 조작만 바뀌어서 버전은 그대로입니다. 앞의 파일을 가진 친구와도 함께 할 수 있습니다. 하던 캐릭터는 그대로 이어집니다.
+**1막, 2막, 3막이 모두 새 파일입니다.** 화면과 조작이 바뀌었습니다. 파일로 하는 분은 다시 받으세요. 예전 파일을 가진 친구와도 함께 할 수 있습니다. 하던 캐릭터는 그대로 이어집니다.
 
-- 글자 밀도가 6단계까지 늘었습니다. 숫자가 클수록 글자가 작고 촘촘해서 그림이 또렷합니다. PC의 기본값은 4입니다. 키 1~6이나 설정 창에서 바꿉니다. 느려지면 숫자를 낮추세요
-- 가방에서 장비를 두 번 누르면 바로 착용합니다. 휴대폰에서도 두 번 톡톡 누르면 됩니다
-- 첫 화면의 [지우기] 단추가 커졌습니다. 지울 캐릭터가 없으면 보이지 않습니다
-- 3막: 보스가 화났을 때 뜨는 큰 글자가 바닥의 붉은 표시를 가리지 않습니다. 쇠병사가 창으로 찌를 자리가 더 잘 보입니다. 보스 한드릭의 비어 있는 넷째 팔목이 또렷합니다
+- 글자 밀도가 6단계까지 늘었습니다. 숫자가 클수록 글자가 작고 그림이 또렷합니다. PC의 기본값은 4입니다. 키 1~6이나 설정 창에서 바꿉니다. 느려지면 숫자를 낮추세요
+- 가방에서 장비를 두 번 누르면 바로 입습니다. 휴대폰에서도 두 번 누르면 됩니다
+- 첫 화면의 [지우기] 버튼이 커졌습니다. 지울 캐릭터가 없으면 보이지 않습니다
+- 3막: 보스가 화났을 때 뜨는 큰 글자가 바닥의 빨간 공격 표시를 가리지 않습니다. 쇠병사가 창으로 찌를 자리가 더 잘 보입니다
 
 ## English
 
-In this world the ground, the trees and the people are all letters. The letters are being erased, and every night more of them fall from the names carved on the village stone. You are someone who walked out of an empty place where there was nothing. Odil, the keeper of names, asks you to go past the forest to a ruined castle and find the mold that can cast the letters again.
+In this world the ground, the trees and the people are all made of letters. The letters are being erased. Every night more of them fall from the names carved on the village stone. Odil, the old woman who looks after the stone, asks you to find the molds that can make the letters again. In Act 1 you go through a forest to a ruined castle. In Act 2 you climb a snowy mountain. In Act 3 you go down into a closed mine.
 
 ### ▶ [Play now](https://just-warrior.github.io/asciigard-play/asciigard.html)  ·  ⬇ [Download (zip)](https://github.com/just-warrior/asciigard-play/archive/refs/heads/main.zip)
 
-Play on a PC in Chrome or Edge, or on a phone in Chrome or Safari. Open Play now and it starts with no install. Hold the phone sideways. It has not had much testing on real phones yet. **The text in the game is in Korean only for now.**
+Play on a PC in Chrome or Edge, or on a phone in Chrome or Safari. Open Play now and it starts with no install. Turn the phone sideways. We have not tested it much on phones, so you may run into problems. **The text in the game is in Korean only for now.**
 
-If you want the game as a file, download it, unzip it and double-click `asciigard.html`. Characters from the browser version do not appear in the downloaded file.
+If you want the game as a file, download it, unzip it and double-click `asciigard.html`. The browser version and the file save separately, so characters do not move between them.
 
-Current version: `0.0.0-9f044712` (2026-12-25 00:21)
+Current version: Act 1 `0.0.0-9f044712` (2026-12-25 00:21) · Act 2 `0.0.0-a2-a4d7e565` · Act 3 `0.0.0-a3-b9a90d67`
 
 ### How the game goes
 
 It is a free action RPG seen from above. You pick a character, enter dungeons, fight enemies to gain levels and gear, and beat bosses. You can play alone or with one friend. All the characters and places are drawn with text characters, with no image files.
 
-1. **Start**: press [클릭하여 시작하기] (click to start) and you see three character cards. Pick one and you start in a village. In Act 1, a new character must first talk to Odil by the name stone and get a bell. Then stand on the empty spot next to the bell tower to set out for the dungeon.
+1. **Start**: press [클릭하여 시작하기] (click to start) and you see three character cards. Pick one and you start in a village. The first time you play Act 1, talk to Odil by the village stone and get a bell. You need it to leave for the dungeon, and you only have to get it once. Then stand on the empty spot next to the bell tower to leave.
 2. **Dungeon**: beat every enemy in a room to open the door to the next one. The rooms change each time you enter a dungeon.
-3. **Combat**: the ground turns red where an enemy is about to attack. Move out of the red area, then use your skills when the attack is over.
+3. **Combat**: the ground turns red where an enemy is about to attack. Move out of the red area. When the attack is over, hit back with your skills.
 4. **Growth**: enemies give you experience, and you find gear as you go through the dungeon. When you level up, you pick one of three cards to get a new skill or ability.
-5. **Boss**: there is a boss at the end of each dungeon. Act 1 has two dungeons, and when you beat the second boss you get a link to Act 2 in the village.
-6. **Act 2**: Open the link to play right away in a browser on a PC or a phone, or to download it as a file on a PC. The names you took back, your records and your gold go with you, and you pick a new character. Act 2 has different classes, skills, enemies, gear and music from Act 1, and it is harder. If you lose the link, you can get it again at the name stone in the village.
-7. **Act 3**: When you beat the last boss of Act 2 you get a link to Act 3. Act 3 is an abandoned mine under the snow mountain, with two dungeons and two bosses. You can pick any of the seven classes from Acts 1 and 2. The names you took back, your records and your gold go with you, and you pick a new character.
-8. **Death**: that character is gone, along with its levels, gear and skills. You pick a new character and start again from the first dungeon. When you play alone, you are revived automatically once per dungeon.
+5. **Boss**: there is a boss at the end of each dungeon. Every act has two dungeons and two bosses. Beat the first boss to open the second dungeon. When you beat the second boss of Act 1, you get a link to Act 2 in the village.
+6. **Act 2**: a snowy mountain with four new classes, three of which come up as cards. The skills, enemies, gear and music are also new, and it is harder than Act 1. Open the link to play right away in a browser on a PC or a phone. On a PC you can also download it as a file. If you lose the link, you can get it again at the village stone.
+7. **Act 3**: a closed mine. You get the link when you beat the second boss of Act 2. Three of the seven classes from Acts 1 and 2 come up as cards.
+8. **Moving to the next act**: you keep the names you found in dungeons (extra abilities for your character), the records you chose at the stone, and your gold. A record is what you choose to write about an act's second boss at the village stone after you beat it. You cannot change it later, and it changes the words on the stone and what villagers say. Unlike a name, it gives no ability. You pick a new character. Levels, gear and skills do not carry over.
+9. **Falling and death**: When your health runs out, you fall. Playing alone, you get up again on your own once per dungeon, and if you fall again after that, you die. Playing with a friend, your friend can get you up. If you both fall, you both die. When you die, you lose that character's levels, gear and skills. You pick a new character and start again from the first dungeon of that act. You keep your gold and the names you found.
 
-### Classes (Act 1)
+### Classes
 
-| Class | Good for players who | Weapons |
+Each class has two weapons. You start with the one on your card. If you pick the second weapon card at level 6, you can swap between the two.
+
+| Act 1 class | How it fights | Weapons |
 |---|---|---|
-| **Greatblade** | like to fight up close and land big hits. Pick this one if you are new | Greatsword, greataxe |
-| **Bellringer** | like to heal allies while fighting. It can also deal damage, so it works solo | Handbell, bell hammer |
-| **Typemage** | like to fight from a distance. You place letters on the ground, wait for enemies to gather, and explode them all at once | Type staff, type folio |
+| **Greatblade** | Fights up close with slow, heavy hits. The easiest class if you are new | Greatsword, greataxe |
+| **Bellringer** | Rings a bell to damage enemies and heal allies. Works solo too | Handbell, bell hammer |
+| **Typemage** | Fights from a distance. Places letters on the ground and explodes them all at once when enemies gather | Type staff, type folio |
+
+| Act 2 class | How it fights | Weapons |
+|---|---|---|
+| **Fencewarden** | Blocks attacks with a shield. Blocking, or landing the second hit of your basic attack, builds up power. Q uses all of it for a stronger attack | Shield and hammer, shield and spear |
+| **Gapwalker** | Focuses on one enemy at a time. Q changes your next skill: with twin daggers it hits one more time, with the crossbow it pins enemies in place | Twin daggers, crossbow |
+| **Knotter** | Q ties a knot on the ground. Press Q again to go back to the knot and pull the enemies on the way with you | Harpoon, hook and rope |
+| **Lamplighter** | Q puts a fire on the ground. Enemies that step on it burn. Allies that step in are healed | Long lamp, hand lamp |
+
+In Act 3, three of the seven classes come up as cards.
 
 ### Controls
 
@@ -138,6 +172,9 @@ It is a free action RPG seen from above. You pick a character, enter dungeons, f
 | Use a relic (single-use item from dungeons) | `F` |
 | Swap weapon (once you pick a second one at level 6) | `Tab` |
 | Bag, map | `I`, `N` |
+| Put on gear quickly | Double-click it in the bag |
+| Text density | `1` to `6`. A higher number means smaller letters and a sharper picture. Lower it if the game runs slowly |
+| Mute, pause | `M`, `P` |
 
 Press `K` to move with the mouse instead. Skills are then on `Q W E R`.
 
@@ -148,22 +185,29 @@ On a phone, held sideways:
 | Move | Press the lower left and push |
 | Attack, skills, dodge roll | Buttons at the lower right |
 | Aim | Hold a skill button and drag |
+| Put on gear quickly | Double-tap it in the bag |
+| Text density | Settings, under the `{*}` button at the top left |
+| Talk to a villager | Tap them. If they are far, you walk over first |
+| Get a fallen friend up | Stand next to them and hold the [이름 부르기] (call their name) button |
+| Use a relic | The relic button (with the relic's picture) at the lower right |
+| Open the bag | The [가방] (bag) button at the top right. Not during a fight |
+| Swap weapon (once you pick a second one) | The [바꾸기] (swap) button |
 
-- Your characters on the PC and on the phone are separate. They do not carry over to each other.
-- Screens with a lot of text, such as the bag and traits, are still easier on a PC.
+- A character you play on the PC does not appear on the phone, and the other way around.
+- Screens with a lot of text, such as the bag and traits, are easier to read on a PC.
 - If the game was opened inside a messenger app and behaves oddly, open it again in Chrome or Safari.
 
 ### Playing with a friend
 
-1. The person who creates the room: press [친구와 함께] (with a friend), then [방 만들기] (create room), and pick a character card. In the small room box at the top right of the village, press [펼치기] (expand) and [링크 복사] (copy link), then send the link to your friend. In a room created on a phone, [링크 보내기] (send link) takes the place of [링크 복사], and it opens the share sheet.
+1. The person who creates the room: press [친구와 함께] (with a friend), then [방 만들기] (create room), and pick a character card. In the small room box at the top right of the village, press [펼치기] (expand) and [링크 복사] (copy link), then send the link to your friend. On a phone, press [링크 보내기] (send link) instead of [링크 복사].
 2. The person who joins: open the link in a browser on a PC or a phone, type a name and press [들어가기] (join). If it is your first time, you also pick a character card.
-3. You can play together as soon as your friend joins. The room closes when the person who created it closes the window, so keep it open until you finish.
+3. You can play together as soon as your friend joins. If the person who created the room closes the game window, the room is gone. Keep it open until you finish.
 
-With the downloaded file, send the code ([코드 복사], copy code) instead of a link. Your friend enters it under [친구와 함께] → [코드로 들어가기] (join with a code). You both need the same version of the game.
+With the downloaded file, send the code ([코드 복사], copy code) instead of a link. Your friend enters it under [친구와 함께] → [코드로 들어가기] (join with a code). You both need to be in the same act and have the same version of the game. If the versions differ, joining shows "게임 버전이 다릅니다" (the game versions differ) with both version numbers. Whoever differs from "Current version" above should download the file again or reload the page.
 
-Playing with a friend on a phone has not had much testing yet. If you have a PC, create the room there. If a phone hosts, your friend's game may stop when you turn the screen off or switch apps.
+If either of you has a PC, create the room there. If you create it on a phone, your friend's game may stop when you turn the screen off or open another app. We have not tested playing together on phones much.
 
-When you play together you can find out each other's IP address, so only play with people you know.
+When you play together you can find out each other's IP address. Only play with people you know.
 
 ### License
 
@@ -173,9 +217,9 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### What's new
 
-**Acts 1, 2 and 3 are all new files.** Only the screen and controls changed, so the version is the same. You can still play with a friend who has the earlier files. Your characters carry on as they were.
+**Acts 1, 2 and 3 are all new files.** The screen and controls changed. If you play from the file, download it again. You can still play with a friend who has the earlier files. Your characters carry on as they were.
 
-- Text density now goes up to 6. A higher number means smaller, denser letters and a sharper picture. The default on a PC is 4. Change it with keys 1 to 6 or in the settings window. If the game slows down, pick a lower number
+- Text density now goes up to 6. A higher number means smaller letters and a sharper picture. The default on a PC is 4. Change it with keys 1 to 6 or in the settings window. If the game slows down, pick a lower number
 - Double-click a piece of gear in the bag to put it on right away. On a phone, tap it twice
 - The [지우기] (delete) button on the first screen is bigger. It is hidden when there is no character to delete
-- Act 3: the large text that appears when a boss gets angry no longer covers the red areas on the ground. It is easier to see where the iron soldiers will thrust their spears. The empty fourth wrist of the boss Handrik is clearer
+- Act 3: the large text that appears when a boss gets angry no longer covers the red attack areas on the ground. It is easier to see where the iron soldiers will thrust their spears

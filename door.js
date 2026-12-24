@@ -108,64 +108,64 @@ function engrave(html, load) {
 // 말은 막마다 다르다. act가 null이면 링크를 읽지 못해 막을 모른다. 공개 페이지라 뒤의 막의 이름, 사람, 보스는 적지 않는다
 const WORDS = {
   ko: act => {
-    const from = act === 3 ? '2막 산자락의 이름비' : '1막 마을의 이름비', stone = '링크를 받은 마을의 이름비';
+    const from = `${act === 3 ? 2 : 1}막 마을의 비석(이름비)`, stone = '링크를 받은 마을의 비석(이름비)';
     const again = `새로 고쳐 보세요. 그래도 안 되면 링크를 보낸 사람에게 다시 받으세요. 직접 ${act === 3 ? 2 : 1}막을 했으면 ${from}에서 다시 받아도 됩니다.`;
     return {
-      tab: `${act === 3 ? '다음 길의 문' : '산길의 문'} | Asciigard (아스키가르드)`, other: 'English', home: '← 처음으로',
-      loading: ['문을 살피는 중', '잠시만 기다리세요.'],
-      wait: act === 3 ? ['아직 길을 내는 중이다', '3막은 아직 만드는 중입니다. 다 되면 같은 링크로 받습니다. 이 주소를 간직해 두세요.']
-        : ['아직 길이 눈에 덮였다', '산길 너머의 2막은 아직 만드는 중입니다. 2막이 나오면 같은 링크가 열립니다. 이 주소를 간직해 두세요.'],
-      open: ['길이 열렸다', `내려받은 asciigard-${act}.html을 더블클릭해 여세요. PC의 Chrome이나 Edge에서 합니다.`],
-      none: ['링크 없이 문 앞에 섰습니다', '이 문은 한 막을 끝까지 한 사람의 링크로 열립니다. 그 막을 끝낸 마을의 이름비에서 링크를 받아 그 주소를 여세요.'],
+      tab: `${act ? `${act}막` : '다음 막'} 시작하기 | Asciigard (아스키가르드)`, other: 'English', home: '← 처음으로',
+      loading: ['링크를 확인하는 중', '잠시만 기다리세요.'],
+      wait: act === 3 ? ['3막은 아직 없습니다', '3막은 아직 만드는 중입니다. 다 만들면 같은 링크로 할 수 있습니다. 이 주소를 저장해 두세요.']
+        : ['2막은 아직 없습니다', '2막은 아직 만드는 중입니다. 다 만들면 같은 링크로 할 수 있습니다. 이 주소를 저장해 두세요.'],
+      open: [`${act}막을 할 수 있습니다`, `내려받은 asciigard-${act}.html을 더블클릭해 여세요. PC의 Chrome이나 Edge에서 합니다.`],
+      none: ['링크가 필요합니다', '한 막의 마지막 보스를 잡으면 다음 막으로 가는 링크를 받습니다. 그 막의 마을에 있는 비석(이름비)에서 링크를 받아 여세요.'],
       broken: ['링크가 잘렸습니다', `주소의 일부가 빠지거나 바뀌었습니다. 링크를 준 사람에게 다시 받거나 ${stone}에서 다시 받아, 처음부터 끝까지 붙여 넣으세요.`],
-      long: ['링크가 너무 깁니다', `게임이 만든 링크가 이렇게 길 수는 없습니다. 다른 글이 함께 붙었는지 보고, ${stone}에서 다시 받으세요.`],
-      newer: ['더 새 버전의 링크입니다', `이 문은 아직 읽지 못합니다. 잠시 뒤 새로 고치고, 그래도 안 되면 ${stone}에서 다시 받으세요.`],
-      wrong: ['열쇠가 맞지 않습니다', `이 링크로는 길이 열리지 않습니다. ${again}`],
-      failed: ['길을 불러오지 못했습니다', '인터넷 연결을 확인하고 새로 고치세요. 링크는 그대로 쓸 수 있습니다.'],
-      carried: '실려 온 것', bare: `실려 온 것이 없는 링크입니다. ${act}막을 빈손으로 시작합니다.`,
+      long: ['링크가 너무 깁니다', `주소 뒤에 다른 글이 붙었는지 확인하세요. 그래도 안 되면 ${stone}에서 다시 받으세요.`],
+      newer: ['더 새 버전의 링크입니다', `잠시 뒤에 이 페이지를 새로 고치세요. 그래도 안 되면 ${stone}에서 다시 받으세요.`],
+      wrong: ['이 링크로는 열 수 없습니다', again],
+      failed: ['게임을 불러오지 못했습니다', '인터넷 연결을 확인하고 새로 고치세요. 링크는 그대로 쓸 수 있습니다.'],
+      carried: '가져온 것', bare: `이 링크에는 이름, 기록, 금화가 없습니다. ${act}막을 처음부터 시작합니다.`,
       names: '되찾은 이름', records: '기록', gold: '금화', nothing: '아직 없음', get: `${act}막 내려받기`,
       more: n => `그 밖에 ${n}개`, count: n => `${n}개`,
       old: ['브라우저가 오래됐습니다', '아이폰은 iOS 16.4부터 됩니다. 브라우저를 새 것으로 바꾼 뒤 이 주소를 다시 여세요.'],
-      openWeb: '단추를 누르면 이 브라우저에서 바로 켜집니다.', play: '여기서 바로 하기', file: '파일로 받기',
+      openWeb: '버튼을 누르면 이 브라우저에서 바로 시작합니다.', play: '여기서 바로 하기', file: '파일로 받기',
       filenote: `파일은 내려받은 asciigard-${act}.html을 더블클릭해 여세요. PC의 Chrome이나 Edge에서 합니다. 파일과 웹은 저장이 따로입니다.`,
       run: {
-        opening: '여는 중', door: '문으로', none: '링크가 없습니다. 문에서 받은 링크로 여세요.',
+        opening: '게임을 여는 중', door: '링크 확인하는 페이지로', none: '링크가 없습니다. 마을의 비석(이름비)에서 받은 링크로 여세요.',
         broken: '링크가 잘렸습니다. 보낸 사람에게 다시 받으세요.', long: '링크가 너무 깁니다. 보낸 사람에게 다시 받으세요.',
-        newer: '더 새 버전의 링크입니다. 잠시 뒤 새로 고치세요.', wait: `${act}막은 아직 만드는 중입니다. 이 주소를 간직해 두세요.`,
+        newer: '더 새 버전의 링크입니다. 잠시 뒤 새로 고치세요.', wait: `${act}막은 아직 만드는 중입니다. 이 주소를 저장해 두세요.`,
         failed: '불러오지 못했습니다. 인터넷 연결을 확인하고 새로 고치세요.',
-        wrong: `열쇠가 맞지 않습니다. ${again}`,
+        wrong: `이 링크로는 열 수 없습니다. ${again}`,
         room: '방 링크가 잘렸습니다. 방을 연 친구에게 전체 링크를 다시 받으세요.',
         old: '브라우저가 오래됐습니다. 아이폰은 iOS 16.4부터 됩니다.',
       },
     };
   },
   en: act => {
-    const from = act === 3 ? 'stone at the foot of the mountain in Act 2' : 'stone in the Act 1 village', stone = 'stone in the village where you got the link';
+    const from = `stone in the Act ${act === 3 ? 2 : 1} village`, stone = 'stone in the village where you got the link';
     const again = `Reload the page. If that fails, ask the person who sent the link to send it again. If you played Act ${act === 3 ? 2 : 1} yourself, you can also get it again at the ${from}.`;
     return {
-      tab: `${act === 3 ? 'The next door' : 'The mountain door'} | Asciigard`, other: '한국어', home: '← Home',
-      loading: ['Looking at the door', 'One moment.'],
-      wait: act === 3 ? ['The path is still being made', 'Act 3 is still being made. When it is ready, you get it with this same link. Keep this address.']
-        : ['The path is still under snow', 'Act 2, beyond the mountain path, is still being made. When it is out, this same link will open it. Keep this address.'],
-      open: ['The path is open', `Double-click the downloaded asciigard-${act}.html. It runs in desktop Chrome or Edge. In-game text is Korean only for now.`],
-      none: ['You came to the door without a link', 'This door opens with the link of someone who finished an act. Get the link at the stone in the village where you finished it and open that address.'],
+      tab: `Start ${act ? `Act ${act}` : 'the next act'} | Asciigard`, other: '한국어', home: '← Home',
+      loading: ['Checking your link', 'One moment.'],
+      wait: act === 3 ? ['Act 3 is not out yet', 'Act 3 is still being made. When it is out, you can play it with this same link. Save this address.']
+        : ['Act 2 is not out yet', 'Act 2 is still being made. When it is out, you can play it with this same link. Save this address.'],
+      open: [`Act ${act} is ready to play`, `Double-click the downloaded asciigard-${act}.html. It runs in desktop Chrome or Edge. In-game text is Korean only for now.`],
+      none: ['You need a link', 'When you beat the last boss of an act, you get a link to the next one. Get it at the stone in the village of that act and open it.'],
       broken: ['The link is cut off', `Part of the address is missing or changed. Ask the person who sent it, or get it again at the ${stone}. Then paste all of it.`],
-      long: ['The link is too long', `The game never makes a link this long. Check that no other text came along, and get it again at the ${stone}.`],
-      newer: ['This link is from a newer version', `This door cannot read it yet. Reload in a little while, and if that fails, get it again at the ${stone}.`],
-      wrong: ['The key does not fit', `This link does not open the path. ${again}`],
-      failed: ['Could not load the path', 'Check your connection and reload. Your link still works.'],
-      carried: 'What you carry', bare: `This link carries nothing. You start Act ${act} empty-handed.`,
-      names: 'Names won back', records: 'Records', gold: 'Gold', nothing: 'none yet', get: `Download Act ${act}`,
+      long: ['The link is too long', `Check that no other text is attached to the address. If that is not it, get the link again at the ${stone}.`],
+      newer: ['This link is from a newer version', `Reload this page in a little while. If that fails, get the link again at the ${stone}.`],
+      wrong: ['This link does not work', again],
+      failed: ['Could not load the game', 'Check your connection and reload. Your link still works.'],
+      carried: 'What you bring', bare: `This link has no names, records or gold. You start Act ${act} from the beginning.`,
+      names: 'Names found', records: 'Records', gold: 'Gold', nothing: 'none yet', get: `Download Act ${act}`,
       more: n => `and ${n} more`, count: n => `${n}`,
       old: ['Your browser is too old', 'iPhones need iOS 16.4 or later. Update the browser and open this address again.'],
       openWeb: 'Press the button and the game starts in this browser. In-game text is Korean only for now.', play: 'Play here', file: 'Download the file',
       filenote: `For the file, double-click the downloaded asciigard-${act}.html. It runs in desktop Chrome or Edge. The file and the web keep separate saves.`,
       run: {
-        opening: 'Opening', door: 'To the door', none: 'There is no link. Open the link you got at the door.',
+        opening: 'Opening the game', door: 'Check the link', none: 'There is no link. Open the link you got at the village stone.',
         broken: 'The link is cut off. Ask the person who sent it.', long: 'The link is too long. Ask the person who sent it.',
-        newer: 'This link is from a newer version. Reload in a little while.', wait: `Act ${act} is still being made. Keep this address.`,
+        newer: 'This link is from a newer version. Reload in a little while.', wait: `Act ${act} is still being made. Save this address.`,
         failed: 'Could not load. Check your connection and reload.',
-        wrong: `The key does not fit. ${again}`,
+        wrong: `This link does not work. ${again}`,
         room: 'The room link is cut off. Ask the friend who opened the room to send the whole link again.',
         old: 'Your browser is too old. iPhones need iOS 16.4 or later.',
       },
