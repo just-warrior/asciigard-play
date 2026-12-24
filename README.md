@@ -12,7 +12,7 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 
 파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. 바로 하기로 하던 캐릭터는 내려받은 파일에 나오지 않습니다.
 
-지금 버전: `0.0.0-9f044712` (2026-12-24 20:51)
+지금 버전: `0.0.0-9f044712` (2026-12-24 21:18)
 
 ### 게임 진행 방법
 
@@ -83,11 +83,11 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### 이번에 바뀐 것
 
-**1막과 2막이 모두 새 파일입니다.** 규칙이 바뀌어 앞의 파일과는 함께 할 수 없습니다. 친구와 할 때는 둘 다 새로 받으세요. 하던 캐릭터는 그대로 이어집니다.
+**하던 캐릭터는 그대로 이어지고, 바로 앞의 파일을 가진 친구와도 함께 할 수 있습니다.** 아래의 바뀐 것은 새 파일에서만 보입니다.
 
-- 방을 비우면 뜨는 지도를 바로 닫을 수 있습니다. 펼쳐지는 중에도 [닫기]나 Esc를 누르면 사라집니다
-- 갈림길에서는 지도가 다 펼쳐지기 전에도 길을 고를 수 있습니다. 고르지 않고 닫았으면 문 가까이 갈 때 다시 뜹니다
-- 광대의 상자는 G 키를 누르거나 상자를 눌렀을 때만 열립니다. 전에는 상자 앞에 잠깐 서 있기만 해도 열렸습니다
+- 1막의 보스 둘을 모두 이기면 마을에서 1막이 끝났다고 알려 줍니다. 1막의 보스는 브람과 그룸바크 둘입니다
+- 그때부터 마을 화면 아래에 [2막 받기] 단추가 서 있습니다. 이름비에 가지 않아도 누르면 2막의 주소가 나옵니다
+- 둘 다 이긴 뒤에 던전으로 다시 떠날 때는 던전 이름 뒤에 "(이긴 곳, 다시 하기)"라고 적습니다. 2막에도 똑같이 적습니다
 
 ## English
 
@@ -99,7 +99,7 @@ Play on a PC in Chrome or Edge, or on a phone in Chrome or Safari. Open Play now
 
 If you want the game as a file, download it, unzip it and double-click `asciigard.html`. Characters from the browser version do not appear in the downloaded file.
 
-Current version: `0.0.0-9f044712` (2026-12-24 20:51)
+Current version: `0.0.0-9f044712` (2026-12-24 21:18)
 
 ### How the game goes
 
@@ -170,8 +170,8 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### What's new
 
-**Both Act 1 and Act 2 are new files.** The rules have changed, so they do not work together with the earlier files. To play with a friend, both of you need the new one. Your characters carry on as they were.
+**Your characters carry on as they were, and you can still play with a friend who has the previous file.** The changes below show only in the new file.
 
-- You can close the map that appears after you clear a room right away. Press Esc or the [닫기] (close) button, even while it is still unrolling
-- At a fork you can pick a path before the map has finished unrolling. If you close it without picking, it comes back when you walk up to the door
-- The jester's boxes open only when you press G or click a box. Before, a box opened if you just stood in front of it for a moment
+- Once you have beaten both Act 1 bosses, the village tells you that Act 1 is finished. The two bosses are Bram and Grumbach
+- From then on a [2막 받기] (get Act 2) button stays at the bottom of the village screen. Press it to get the address of Act 2, without going to the name stone
+- After you have beaten both, a dungeon you set out for again has "(이긴 곳, 다시 하기)" (already beaten, play again) after its name. Act 2 does the same
