@@ -8,11 +8,11 @@
 
 ### ▶ [바로 하기](https://just-warrior.github.io/asciigard-play/asciigard.html)  ·  ⬇ [내려받기 (zip)](https://github.com/just-warrior/asciigard-play/archive/refs/heads/main.zip)
 
-PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바로 하기]를 누르면 설치 없이 시작합니다. 휴대폰은 가로로 눕혀 하세요. 휴대폰은 처음 올리는 것이라 실제 기기에서는 아직 넉넉히 해 보지 못했습니다.
+PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바로 하기]를 누르면 설치 없이 시작합니다. 휴대폰은 가로로 눕혀 하세요. 실제 휴대폰에서는 아직 넉넉히 해 보지 못했습니다.
 
 파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. 바로 하기로 하던 캐릭터는 내려받은 파일에 나오지 않습니다.
 
-지금 버전: `0.0.0-7f5cb446` (2026-12-24 14:19)
+지금 버전: `0.0.0-7f5cb446` (2026-12-24 16:53)
 
 ### 게임 진행 방법
 
@@ -64,13 +64,13 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 
 ### 친구와 같이 하는 법
 
-1. 방을 만드는 사람: [친구와 함께], [방 만들기]를 차례로 누르고 캐릭터 카드를 고릅니다. 마을 오른쪽 위의 작은 방 상자에서 [펼치기], [링크 복사]를 눌러 친구에게 보냅니다.
+1. 방을 만드는 사람: [친구와 함께], [방 만들기]를 차례로 누르고 캐릭터 카드를 고릅니다. 마을 오른쪽 위의 작은 방 상자에서 [펼치기], [링크 복사]를 눌러 친구에게 보냅니다. 휴대폰에서 만든 방에는 [링크 복사] 자리에 [링크 보내기]가 있고, 누르면 공유 창이 열립니다.
 2. 들어가는 사람: PC나 휴대폰의 브라우저로 링크를 열고, 이름을 적고 [들어가기]를 누릅니다. 처음이면 캐릭터 카드도 고릅니다.
 3. 친구가 들어오면 바로 같이 움직일 수 있습니다. 방을 만든 사람이 창을 닫으면 방이 없어지니 끝날 때까지 열어 두세요.
 
 내려받은 파일로 할 때는 링크 대신 [코드 복사]로 코드를 보내고, 친구는 [친구와 함께], [코드로 들어가기]에 코드를 넣습니다. 두 사람의 게임 버전이 같아야 합니다.
 
-휴대폰으로 친구와 함께 하기는 아직 넉넉히 해 보지 못했습니다. PC가 있으면 PC에서 방을 만드세요. 휴대폰이 방장이면 화면을 끄거나 다른 앱으로 갈 때 친구의 게임도 멈춥니다.
+휴대폰으로 친구와 함께 하기는 아직 넉넉히 해 보지 못했습니다. PC가 있으면 PC에서 방을 만드세요. 휴대폰이 방장이면 화면을 끄거나 다른 앱으로 갈 때 친구의 게임도 멈출 수 있습니다.
 
 같이 하면 서로의 인터넷 주소(IP)를 알 수 있으니 아는 사람과만 하세요. 연결이 안 되면 [자세한 안내](https://just-warrior.github.io/asciigard-play/play-together.html)를 보세요.
 
@@ -82,12 +82,13 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### 이번에 바뀐 것
 
-- **휴대폰에서도 할 수 있습니다.** PC와 같은 주소를 휴대폰의 Chrome이나 Safari로 열고 가로로 눕힙니다
-- 왼쪽 아래를 밀면 걷고, 오른쪽 단추로 공격, 스킬, 구르기를 씁니다. 스킬 단추를 누른 채 끌면 겨눕니다
-- 실제 휴대폰에서는 아직 넉넉히 해 보지 못했습니다. 가방과 특성 화면은 아직 PC가 편합니다
-- PC와 휴대폰의 캐릭터는 따로입니다. 메신저 안에서 열려 이상하면 Chrome이나 Safari로 다시 여세요
+- 휴대폰에서 방을 만들면 **[링크 보내기]**가 있습니다. 누르면 공유 창이 열려 메신저로 바로 보냅니다(공유 창이 없으면 링크를 복사합니다)
+- 휴대폰에서 스킬이나 공격 단추를 누른 채 끌면 겨누는 곳이 바닥에 보입니다. 공격을 누른 채 왼쪽을 밀면, 가까이에 적이 없을 때는 걷습니다
+- 휴대폰의 카드, 가방, 특성, 설정 화면에서 PC 키 이름을 빼고 누르는 줄과 단추를 키웠습니다
+- 아이폰·아이패드의 Safari나 메신저 안 브라우저처럼 저장이 지워질 수 있으면 한 번 알려 줍니다
+- 유물 "식지 않은 저녁", "마지막 출석부", "덤불 씨앗"에 F 칸 그림이 생겼습니다(PC와 휴대폰 모두)
 
-**서른째, 서른한째 파일과 그대로 이어지고** 저장도 이어집니다.
+PC의 조작과 규칙은 그대로입니다. **서른째, 서른한째, 서른두째 파일과 이어지고** 저장도 이어집니다.
 
 ## English
 
@@ -95,11 +96,11 @@ In this world the ground, the trees and the people are all letters. The letters 
 
 ### ▶ [Play now](https://just-warrior.github.io/asciigard-play/asciigard.html)  ·  ⬇ [Download (zip)](https://github.com/just-warrior/asciigard-play/archive/refs/heads/main.zip)
 
-Play on a PC in Chrome or Edge, or on a phone in Chrome or Safari. Open Play now and it starts with no install. Hold the phone sideways. Phone support is new and has not had much testing on real devices yet. **The text in the game is in Korean only for now.**
+Play on a PC in Chrome or Edge, or on a phone in Chrome or Safari. Open Play now and it starts with no install. Hold the phone sideways. It has not had much testing on real phones yet. **The text in the game is in Korean only for now.**
 
 If you want the game as a file, download it, unzip it and double-click `asciigard.html`. Characters from the browser version do not appear in the downloaded file.
 
-Current version: `0.0.0-7f5cb446` (2026-12-24 14:19)
+Current version: `0.0.0-7f5cb446` (2026-12-24 16:53)
 
 ### How the game goes
 
@@ -151,13 +152,13 @@ On a phone, held sideways:
 
 ### Playing with a friend
 
-1. The person who creates the room: press [친구와 함께] (with a friend), then [방 만들기] (create room), and pick a character card. In the small room box at the top right of the village, press [펼치기] (expand) and [링크 복사] (copy link), then send the link to your friend.
+1. The person who creates the room: press [친구와 함께] (with a friend), then [방 만들기] (create room), and pick a character card. In the small room box at the top right of the village, press [펼치기] (expand) and [링크 복사] (copy link), then send the link to your friend. In a room created on a phone, [링크 보내기] (send link) takes the place of [링크 복사], and it opens the share sheet.
 2. The person who joins: open the link in a browser on a PC or a phone, type a name and press [들어가기] (join). If it is your first time, you also pick a character card.
 3. You can play together as soon as your friend joins. The room closes when the person who created it closes the window, so keep it open until you finish.
 
 With the downloaded file, send the code ([코드 복사], copy code) instead of a link. Your friend enters it under [친구와 함께] → [코드로 들어가기] (join with a code). You both need the same version of the game.
 
-Playing with a friend on a phone has not had much testing yet. If you have a PC, create the room there. If a phone hosts, your friend's game stops when you turn the screen off or switch apps.
+Playing with a friend on a phone has not had much testing yet. If you have a PC, create the room there. If a phone hosts, your friend's game may stop when you turn the screen off or switch apps.
 
 When you play together you can find out each other's IP address, so only play with people you know.
 
@@ -169,9 +170,10 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### What's new
 
-- **You can now play on a phone.** Open the same address as on a PC in Chrome or Safari, and hold the phone sideways
-- Push the lower left to walk. Use the buttons on the right to attack, use skills and dodge roll. Hold a skill button and drag to aim
-- It has not had much testing on real phones yet. The bag and trait screens are still easier on a PC
-- Characters on the PC and on the phone are separate. If it behaves oddly inside a messenger app, open it in Chrome or Safari
+- When you create a room on a phone, there is a **[링크 보내기]** (send link) button. It opens the share sheet so you can send the link in a messenger (without a share sheet, it copies the link)
+- On a phone, drag while holding a skill or attack button to see where you are aiming on the ground. Push the left side while holding attack, and you walk if no enemy is near
+- On a phone, the card, bag, trait and settings screens no longer show PC key names, and their rows and buttons are bigger
+- Where saves can be erased, such as Safari on iPhone and iPad or a browser inside a messenger app, the game tells you once
+- The relics "식지 않은 저녁", "마지막 출석부" and "덤불 씨앗" now have a picture in the F slot (PC and phone)
 
-**This file connects to the 30th and 31st**, and your saves carry over.
+PC controls and rules are unchanged. **This file connects to the 30th, 31st and 32nd**, and your saves carry over.
