@@ -12,7 +12,7 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 
 파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. 바로 하기로 하던 캐릭터는 내려받은 파일에 나오지 않습니다.
 
-지금 버전: `0.0.0-7f5cb446` (2026-12-24 19:39)
+지금 버전: `0.0.0-9f044712` (2026-12-24 20:51)
 
 ### 게임 진행 방법
 
@@ -83,16 +83,11 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### 이번에 바뀐 것
 
-**2막이 열렸습니다.** 1막의 두 번째 보스를 잡으면 마을에서 2막으로 가는 링크를 받습니다.
+**1막과 2막이 모두 새 파일입니다.** 규칙이 바뀌어 앞의 파일과는 함께 할 수 없습니다. 친구와 할 때는 둘 다 새로 받으세요. 하던 캐릭터는 그대로 이어집니다.
 
-- 이미 1막을 깬 사람은 마을의 이름비에서 링크를 받습니다. 링크를 잃어버려도 이름비에서 다시 받습니다
-- 링크를 열면 PC나 휴대폰의 브라우저에서 2막을 바로 하거나, PC에서 파일로 받습니다
-- 되찾은 이름, 기록, 금화는 따라갑니다. 캐릭터는 새로 고릅니다
-- 2막은 1막과 직업, 스킬, 적, 장비, 음악이 다르고 더 어렵습니다
-- 2막도 친구와 둘이 할 수 있습니다. 친구는 1막을 안 했어도 방장이 보낸 방 링크 하나로 들어옵니다
-- 실제 휴대폰에서는 아직 넉넉히 해 보지 못했습니다
-
-**1막도 새 파일입니다.** 휴대폰으로 방 링크를 연 친구가 직업 카드를 누르면 방에서 나가지던 문제를 고쳤습니다. 휴대폰으로 들어오는 친구는 [바로 하기]를 새로 고침하면 됩니다. 규칙은 그대로라 서른째부터 서른넷째까지의 파일과 이어지고 저장도 이어집니다.
+- 방을 비우면 뜨는 지도를 바로 닫을 수 있습니다. 펼쳐지는 중에도 [닫기]나 Esc를 누르면 사라집니다
+- 갈림길에서는 지도가 다 펼쳐지기 전에도 길을 고를 수 있습니다. 고르지 않고 닫았으면 문 가까이 갈 때 다시 뜹니다
+- 광대의 상자는 G 키를 누르거나 상자를 눌렀을 때만 열립니다. 전에는 상자 앞에 잠깐 서 있기만 해도 열렸습니다
 
 ## English
 
@@ -104,7 +99,7 @@ Play on a PC in Chrome or Edge, or on a phone in Chrome or Safari. Open Play now
 
 If you want the game as a file, download it, unzip it and double-click `asciigard.html`. Characters from the browser version do not appear in the downloaded file.
 
-Current version: `0.0.0-7f5cb446` (2026-12-24 19:39)
+Current version: `0.0.0-9f044712` (2026-12-24 20:51)
 
 ### How the game goes
 
@@ -175,13 +170,8 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### What's new
 
-**Act 2 is open.** When you beat the second boss of Act 1, you get a link to Act 2 in the village.
+**Both Act 1 and Act 2 are new files.** The rules have changed, so they do not work together with the earlier files. To play with a friend, both of you need the new one. Your characters carry on as they were.
 
-- If you have already finished Act 1, get the link at the name stone in the village. If you lose it, you can get it there again
-- Open the link to play Act 2 right away in a browser on a PC or a phone, or to download it as a file on a PC
-- The names you took back, your records and your gold go with you. You pick a new character
-- Act 2 has different classes, skills, enemies, gear and music from Act 1, and it is harder
-- You can play Act 2 with a friend too. Your friend can join with the one room link you send, even without having played Act 1
-- It has not had much testing on real phones yet
-
-**Act 1 is a new file too.** A friend who opened a room link on a phone and tapped a class card was dropped from the room. That is fixed. If you join on a phone, just refresh the "Play now" page. The rules are unchanged, so this file connects to the 30th through the 34th, and your saves carry over.
+- You can close the map that appears after you clear a room right away. Press Esc or the [닫기] (close) button, even while it is still unrolling
+- At a fork you can pick a path before the map has finished unrolling. If you close it without picking, it comes back when you walk up to the door
+- The jester's boxes open only when you press G or click a box. Before, a box opened if you just stood in front of it for a moment
