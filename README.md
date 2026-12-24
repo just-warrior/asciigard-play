@@ -12,7 +12,7 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 
 파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. 바로 하기로 하던 캐릭터는 내려받은 파일에 나오지 않습니다.
 
-지금 버전: `0.0.0-7f5cb446` (2026-12-24 16:53)
+지금 버전: `0.0.0-7f5cb446` (2026-12-24 17:52)
 
 ### 게임 진행 방법
 
@@ -82,13 +82,11 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### 이번에 바뀐 것
 
-- 휴대폰에서 방을 만들면 **[링크 보내기]**가 있습니다. 누르면 공유 창이 열려 메신저로 바로 보냅니다(공유 창이 없으면 링크를 복사합니다)
-- 휴대폰에서 스킬이나 공격 단추를 누른 채 끌면 겨누는 곳이 바닥에 보입니다. 공격을 누른 채 왼쪽을 밀면, 가까이에 적이 없을 때는 걷습니다
-- 휴대폰의 카드, 가방, 특성, 설정 화면에서 PC 키 이름을 빼고 누르는 줄과 단추를 키웠습니다
-- 아이폰·아이패드의 Safari나 메신저 안 브라우저처럼 저장이 지워질 수 있으면 한 번 알려 줍니다
-- 유물 "식지 않은 저녁", "마지막 출석부", "덤불 씨앗"에 F 칸 그림이 생겼습니다(PC와 휴대폰 모두)
+- 방을 만들 때와 코드를 넣고 들어갈 때 "연결된 사람끼리는 인터넷 주소가 보입니다. 아는 사람에게만 보내세요"라는 안내가 먼저 보입니다. 카드로 바로 시작한 방장과 코드를 넣는 친구에게는 이 안내가 안 보였습니다
+- 휴대폰에서 문을 지나 방이 바뀌어도, 왼쪽을 누르고 있으면 멈추지 않고 이어서 걷습니다
+- 낮은 휴대폰 화면의 카드 고르기에서 제작참여자 글이 설명을 덮지 않습니다
 
-PC의 조작과 규칙은 그대로입니다. **서른째, 서른한째, 서른두째 파일과 이어지고** 저장도 이어집니다.
+PC의 조작과 규칙은 그대로입니다. **서른째부터 서른셋째까지의 파일과 이어지고** 저장도 이어집니다.
 
 ## English
 
@@ -100,7 +98,7 @@ Play on a PC in Chrome or Edge, or on a phone in Chrome or Safari. Open Play now
 
 If you want the game as a file, download it, unzip it and double-click `asciigard.html`. Characters from the browser version do not appear in the downloaded file.
 
-Current version: `0.0.0-7f5cb446` (2026-12-24 16:53)
+Current version: `0.0.0-7f5cb446` (2026-12-24 17:52)
 
 ### How the game goes
 
@@ -170,10 +168,8 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### What's new
 
-- When you create a room on a phone, there is a **[링크 보내기]** (send link) button. It opens the share sheet so you can send the link in a messenger (without a share sheet, it copies the link)
-- On a phone, drag while holding a skill or attack button to see where you are aiming on the ground. Push the left side while holding attack, and you walk if no enemy is near
-- On a phone, the card, bag, trait and settings screens no longer show PC key names, and their rows and buttons are bigger
-- Where saves can be erased, such as Safari on iPhone and iPad or a browser inside a messenger app, the game tells you once
-- The relics "식지 않은 저녁", "마지막 출석부" and "덤불 씨앗" now have a picture in the F slot (PC and phone)
+- When you create a room or enter a code, you now first see the notice that connected people can see each other's internet address, so share it only with people you know. Hosts who started straight from a card, and friends entering a code, did not see it before
+- On a phone, if you keep holding the left side while you go through a door, you keep walking in the new room
+- On low phone screens, the credits no longer cover the text on the card screen
 
-PC controls and rules are unchanged. **This file connects to the 30th, 31st and 32nd**, and your saves carry over.
+PC controls and rules are unchanged. **This file connects to the 30th through the 33rd**, and your saves carry over.
