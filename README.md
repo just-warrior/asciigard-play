@@ -12,7 +12,7 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 
 파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. [바로 하기]와 파일은 저장이 따로라서, 하던 캐릭터가 서로 이어지지 않습니다.
 
-지금 버전: 1막 `0.0.0-9f044712` (2026-12-25 00:21) · 2막 `0.0.0-a2-a4d7e565` · 3막 `0.0.0-a3-b9a90d67`
+지금 버전: 1막 `0.0.0-dca322f3` (2026-12-25 02:37) · 2막 `0.0.0-a2-d37d6971` · 3막 `0.0.0-a3-46b154c5`
 
 ### 게임 진행 방법
 
@@ -40,7 +40,7 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 
 | 2막의 직업 | 어떻게 싸우나 | 무기 |
 |---|---|---|
-| **울타리지기** | 방패로 공격을 막습니다. 막거나 기본 공격의 두 번째 타를 맞히면 힘이 쌓입니다. Q를 쓰면 쌓인 만큼 세게 공격합니다 | 방패와 망치, 방패와 창 |
+| **울타리지기** | 방패로 공격을 막습니다. 막거나 기본 공격의 두 번째 타를 맞히면 울타리가 1개 생깁니다. Q를 쓰면 모은 울타리를 모두 깨며 공격합니다. 많이 모을수록 셉니다 | 방패와 망치, 방패와 창 |
 | **틈새꾼** | 적 하나를 집중해서 공격합니다. Q를 쓰면 다음 스킬이 달라집니다. 쌍단검은 한 번 더 때리고, 석궁은 적의 발을 묶습니다 | 쌍단검, 석궁 |
 | **매듭꾼** | Q로 바닥에 매듭을 묶습니다. Q를 다시 누르면 매듭으로 돌아가면서 길에 있는 적을 끌어옵니다 | 작살, 갈고리 밧줄 |
 | **등불지기** | Q로 바닥에 불을 놓습니다. 적이 밟으면 불이 붙습니다. 아군이 들어가면 체력이 회복됩니다 | 긴 등대, 손등불 |
@@ -106,12 +106,15 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### 이번에 바뀐 것
 
-**1막, 2막, 3막이 모두 새 파일입니다.** 화면과 조작이 바뀌었습니다. 파일로 하는 분은 다시 받으세요. 예전 파일을 가진 친구와도 함께 할 수 있습니다. 하던 캐릭터는 그대로 이어집니다.
+**1막, 2막, 3막이 모두 새 파일입니다.** 이번에는 규칙이 바뀌었습니다. 함께 할 친구도 새 파일을 받아야 합니다. 하던 캐릭터는 그대로 이어집니다.
 
-- 글자 밀도가 6단계까지 늘었습니다. 숫자가 클수록 글자가 작고 그림이 또렷합니다. PC의 기본값은 4입니다. 키 1~6이나 설정 창에서 바꿉니다. 느려지면 숫자를 낮추세요
-- 가방에서 장비를 두 번 누르면 바로 입습니다. 휴대폰에서도 두 번 누르면 됩니다
-- 첫 화면의 [지우기] 버튼이 커졌습니다. 지울 캐릭터가 없으면 보이지 않습니다
-- 3막: 보스가 화났을 때 뜨는 큰 글자가 바닥의 빨간 공격 표시를 가리지 않습니다. 쇠병사가 창으로 찌를 자리가 더 잘 보입니다
+- 더 어려워졌습니다. 적의 공격이 세 막 모두 10% 더 아픕니다. 둘이 하면 보통 적이 더 아프게 때리고, 3막 보스는 훨씬 더 아프게 때립니다
+- 1막: 보스를 잡은 뒤에 나오던 갈림길과 광대를 없앴습니다. 문으로 나가면 바로 마을입니다. 정예를 잡은 뒤의 갈림길은 그대로입니다
+- 내 캐릭터를 찾기 쉬워졌습니다. 몸에 흰 테두리가 생기고 머리 위에 V 표시가 뜹니다. 캐릭터 그림은 10% 작아졌습니다
+- 다음 방으로 가는 문이 금빛으로 빛납니다. 문이 화면 밖에 있으면 화면 끝의 화살표가 방향을 알려 줍니다
+- 먹 묶음이 없어졌습니다. 장비를 버리면 금화를 받습니다. 가지고 있던 먹은 금화로 바뀝니다
+- 게임 속 글을 쉬운 말로 고쳤습니다. 울타리지기의 "겹"은 "울타리"로 바꿨습니다
+- 3막: 마지막 보스를 잡으면 다음 이야기를 알리는 끝 장면이 나옵니다
 
 ## English
 
@@ -123,7 +126,7 @@ Play on a PC in Chrome or Edge, or on a phone in Chrome or Safari. Open Play now
 
 If you want the game as a file, download it, unzip it and double-click `asciigard.html`. The browser version and the file save separately, so characters do not move between them.
 
-Current version: Act 1 `0.0.0-9f044712` (2026-12-25 00:21) · Act 2 `0.0.0-a2-a4d7e565` · Act 3 `0.0.0-a3-b9a90d67`
+Current version: Act 1 `0.0.0-dca322f3` (2026-12-25 02:37) · Act 2 `0.0.0-a2-d37d6971` · Act 3 `0.0.0-a3-46b154c5`
 
 ### How the game goes
 
@@ -217,9 +220,12 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### What's new
 
-**Acts 1, 2 and 3 are all new files.** The screen and controls changed. If you play from the file, download it again. You can still play with a friend who has the earlier files. Your characters carry on as they were.
+**Act 1, Act 2 and Act 3 are all new files.** The rules changed this time, so friends who play with you need the new file too. Your characters carry over.
 
-- Text density now goes up to 6. A higher number means smaller letters and a sharper picture. The default on a PC is 4. Change it with keys 1 to 6 or in the settings window. If the game slows down, pick a lower number
-- Double-click a piece of gear in the bag to put it on right away. On a phone, tap it twice
-- The [지우기] (delete) button on the first screen is bigger. It is hidden when there is no character to delete
-- Act 3: the large text that appears when a boss gets angry no longer covers the red attack areas on the ground. It is easier to see where the iron soldiers will thrust their spears
+- The game is harder. Enemy attacks hurt 10% more in all three acts. With two players, normal enemies hit harder, and Act 3 bosses hit much harder
+- Act 1: the fork and the fool that appeared after a boss are gone. Walk through the door and you are back in the village. The fork after an elite enemy stays
+- Your character is easier to find. It has a white outline and a V mark above its head. Characters are drawn 10% smaller
+- The door to the next room glows gold. If it is off screen, an arrow at the edge shows the way
+- Ink bundles are gone. Throwing away gear now gives you gold. Ink you already had turns into gold
+- Text in the game is written in plainer words
+- Act 3: beating the last boss now shows an ending scene that tells you about the next story
