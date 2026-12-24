@@ -12,7 +12,7 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 
 파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. [바로 하기]와 파일은 저장이 따로라서, 하던 캐릭터가 서로 이어지지 않습니다.
 
-지금 버전: 1막 `0.0.0-463d4af6` (2026-12-25 03:59) · 2막 `0.0.0-a2-98796899` · 3막 `0.0.0-a3-a58e1dc3`
+지금 버전: 1막 `0.0.0-463d4af6` (2026-12-25 04:26) · 2막 `0.0.0-a2-98796899` · 3막 `0.0.0-a3-a58e1dc3`
 
 ### 게임 진행 방법
 
@@ -106,13 +106,11 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### 이번에 바뀐 것
 
-**1막, 2막, 3막이 모두 새 파일입니다.** 이번에도 규칙이 바뀌었습니다. 함께 할 친구도 새 파일을 받아야 합니다. 하던 캐릭터는 그대로 이어집니다.
+**1막, 2막, 3막이 모두 새 파일입니다.** 규칙은 바뀌지 않아서, 43판을 받은 친구와 그대로 같이 할 수 있습니다. 하던 캐릭터는 그대로 이어집니다.
 
-- 캐릭터를 고를 때 카드 셋이 마음에 안 들면 두 번까지 새로 뽑을 수 있습니다. 카드 아래의 [새로 뽑기]나 R을 누릅니다
-- 던전의 쉼터에 선반이 생겼습니다. 금화를 내면 배운 스킬 하나가 같은 키의 다른 스킬로 바뀝니다. 처음은 500이고 바꿀 때마다 두 배가 됩니다. 되돌릴 수는 없습니다
-- 2막, 3막: 정예를 잡으면 길이 둘로 갈립니다. 한쪽 길에는 광대가 상자 셋을 들고 기다립니다. 하나만 열 수 있고, 좋은 것이 나올지 나쁜 것이 나올지는 열어 봐야 압니다
-- 2막, 3막: 지도에 던전마다 다른 땅 그림이 나옵니다
-- 2막: 보스를 모두 잡은 뒤에는 마을에 3막으로 가는 버튼이 늘 있습니다
+- 휴대폰: 마을의 [갈 곳] 단추가 다른 단추와 겹치지 않습니다
+- 휴대폰: 마을에서 [갈 곳]을 누르면 종탑까지 걸어가 던전을 고르는 창이 열립니다. 전에는 가는 길에 사람이나 비석에 막혀 창이 안 열릴 때가 있었습니다
+- 쉼터의 선반에서 스킬 설명이 끝까지 나옵니다. 작은 화면에서 글이 겹치던 것도 고쳤습니다
 
 ## English
 
@@ -124,7 +122,7 @@ Play on a PC in Chrome or Edge, or on a phone in Chrome or Safari. Open Play now
 
 If you want the game as a file, download it, unzip it and double-click `asciigard.html`. The browser version and the file save separately, so characters do not move between them.
 
-Current version: Act 1 `0.0.0-463d4af6` (2026-12-25 03:59) · Act 2 `0.0.0-a2-98796899` · Act 3 `0.0.0-a3-a58e1dc3`
+Current version: Act 1 `0.0.0-463d4af6` (2026-12-25 04:26) · Act 2 `0.0.0-a2-98796899` · Act 3 `0.0.0-a3-a58e1dc3`
 
 ### How the game goes
 
@@ -218,10 +216,8 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### What's new
 
-**Act 1, Act 2 and Act 3 are all new files.** The rules changed again, so friends who play with you need the new file too. Your characters carry over.
+**Act 1, Act 2 and Act 3 are all new files.** The rules did not change, so you can still play with friends who have the previous version. Your characters carry over.
 
-- Don't like the three character cards? You can draw new ones up to two times. Press [새로 뽑기] (draw again) under the cards, or press R
-- Rest rooms in the dungeons now have a shelf. Pay gold to swap one skill you have learned for another skill on the same key. The first swap costs 500, and the price doubles each time. You cannot undo it
-- Acts 2 and 3: after you beat an elite enemy, the path splits in two. A fool waits on one side with three boxes. You can open only one, and you find out whether it is good or bad when you open it
-- Acts 2 and 3: the map now shows different land for each dungeon
-- Act 2: once you beat every boss, a button to Act 3 stays in the village
+- Phone: the [갈 곳] (where to go) button in the village no longer overlaps other buttons
+- Phone: pressing [갈 곳] walks you to the bell tower and opens the window where you pick a dungeon. Before, people or stones could block the way and the window did not open
+- The shelf in rest rooms now shows the full skill text, and its words no longer overlap on small screens
