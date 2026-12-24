@@ -84,12 +84,12 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### 이번에 바뀐 것
 
-**3막이 나왔습니다.** 3막은 설산 아래의 폐광이고, 던전 둘과 보스 둘입니다. 1막과 2막의 직업 일곱을 모두 고를 수 있습니다. 되찾은 이름, 기록, 금화는 따라가고 캐릭터는 새로 고릅니다.
+**2막과 3막이 새 파일입니다.** 규칙이 바뀌어 앞의 2막, 3막 파일과는 함께 할 수 없습니다. 친구와 할 때는 둘 다 새로 받으세요. 1막 파일은 앞의 것과 같습니다. 하던 캐릭터는 그대로 이어집니다.
 
-- 2막의 마지막 보스를 잡으면 3막으로 가는 링크를 받습니다
-- 이미 잡은 사람은 2막을 열고 마을의 이름비에서 [내려가는 길 한 줄 받기]를 누르면 링크를 받습니다
-- 1막과 2막 파일은 그대로라 새로 받지 않아도 됩니다
-- 링크를 열면 PC나 휴대폰의 브라우저에서 [여기서 바로 하기]로 하거나, PC에서 [파일로 받기]로 받습니다. 게임 안의 글은 한국어입니다
+- 울타리지기는 이제 기본 공격으로 겹을 쌓습니다. 둘째 타가 적을 맞히면 한 겹이 오릅니다. 전에는 방패로 공격을 받을 때만 올랐습니다. 방패로 받아도 그대로 오릅니다
+- 첫 싸움에서 겹이 어떻게 오르고 언제 Q로 깨뜨리는지 화면이 알려 줍니다. 겹 표시도 밝아졌습니다
+- 울타리지기의 겹 표시 때문에 화면의 글과 체력 줄이 잠깐 사라지던 것을 고쳤습니다
+- 3막은 설산 아래의 폐광입니다. 2막의 마지막 보스를 잡으면 링크를 받습니다. 이미 잡았으면 2막 마을의 이름비에서 [내려가는 길 한 줄 받기]를 누르세요
 
 ## English
 
@@ -173,9 +173,9 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### What's new
 
-**Act 3 is out.** It is an abandoned mine under the snow mountain, with two dungeons and two bosses. You can pick any of the seven classes from Acts 1 and 2. The names you took back, your records and your gold go with you, and you pick a new character.
+**Act 2 and Act 3 are new files.** Their rules have changed, so they do not work together with the earlier Act 2 and Act 3 files. To play them with a friend, both of you need the new ones. The Act 1 file is the same as before. Your characters carry on as they were.
 
-- Beat the last boss of Act 2 to get a link to Act 3
-- If you already beat it, open Act 2 and press [내려가는 길 한 줄 받기] (get the way down) at the name stone in the village
-- The Act 1 and Act 2 files have not changed, so you do not need to download them again
-- Open the link and press [Play here] to play in a browser on a PC or a phone, or [Download the file] on a PC
+- The Fencewarden now builds layers with the basic attack. When the second swing hits an enemy, you gain one layer. Before, you only gained one by taking an attack on the shield. That still works too
+- In your first fight the screen tells you how layers build up and when to break them with Q. The layer display is also brighter
+- The Fencewarden's layer display could make the text and health bars vanish for a moment. That is fixed
+- Act 3 is an abandoned mine under the snow mountain. Beat the last boss of Act 2 to get the link. If you already did, press [내려가는 길 한 줄 받기] (get the way down) at the name stone in the Act 2 village
