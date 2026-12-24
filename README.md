@@ -12,7 +12,7 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 
 파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. 바로 하기로 하던 캐릭터는 내려받은 파일에 나오지 않습니다.
 
-지금 버전: `0.0.0-9f044712` (2026-12-24 21:18)
+지금 버전: `0.0.0-9f044712` (2026-12-25 00:21)
 
 ### 게임 진행 방법
 
@@ -84,12 +84,12 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### 이번에 바뀐 것
 
-**2막과 3막이 새 파일입니다.** 규칙이 바뀌어 앞의 2막, 3막 파일과는 함께 할 수 없습니다. 친구와 할 때는 둘 다 새로 받으세요. 1막 파일은 앞의 것과 같습니다. 하던 캐릭터는 그대로 이어집니다.
+**1막, 2막, 3막이 모두 새 파일입니다.** 화면과 조작만 바뀌어서 버전은 그대로입니다. 앞의 파일을 가진 친구와도 함께 할 수 있습니다. 하던 캐릭터는 그대로 이어집니다.
 
-- 울타리지기는 이제 기본 공격으로 겹을 쌓습니다. 둘째 타가 적을 맞히면 한 겹이 오릅니다. 전에는 방패로 공격을 받을 때만 올랐습니다. 방패로 받아도 그대로 오릅니다
-- 첫 싸움에서 겹이 어떻게 오르고 언제 Q로 깨뜨리는지 화면이 알려 줍니다. 겹 표시도 밝아졌습니다
-- 울타리지기의 겹 표시 때문에 화면의 글과 체력 줄이 잠깐 사라지던 것을 고쳤습니다
-- 3막은 설산 아래의 폐광입니다. 2막의 마지막 보스를 잡으면 링크를 받습니다. 이미 잡았으면 2막 마을의 이름비에서 [내려가는 길 한 줄 받기]를 누르세요
+- 글자 밀도가 6단계까지 늘었습니다. 숫자가 클수록 글자가 작고 촘촘해서 그림이 또렷합니다. PC의 기본값은 4입니다. 키 1~6이나 설정 창에서 바꿉니다. 느려지면 숫자를 낮추세요
+- 가방에서 장비를 두 번 누르면 바로 착용합니다. 휴대폰에서도 두 번 톡톡 누르면 됩니다
+- 첫 화면의 [지우기] 단추가 커졌습니다. 지울 캐릭터가 없으면 보이지 않습니다
+- 3막: 보스가 화났을 때 뜨는 큰 글자가 바닥의 붉은 표시를 가리지 않습니다. 쇠병사가 창으로 찌를 자리가 더 잘 보입니다. 보스 한드릭의 비어 있는 넷째 팔목이 또렷합니다
 
 ## English
 
@@ -101,7 +101,7 @@ Play on a PC in Chrome or Edge, or on a phone in Chrome or Safari. Open Play now
 
 If you want the game as a file, download it, unzip it and double-click `asciigard.html`. Characters from the browser version do not appear in the downloaded file.
 
-Current version: `0.0.0-9f044712` (2026-12-24 21:18)
+Current version: `0.0.0-9f044712` (2026-12-25 00:21)
 
 ### How the game goes
 
@@ -173,9 +173,9 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### What's new
 
-**Act 2 and Act 3 are new files.** Their rules have changed, so they do not work together with the earlier Act 2 and Act 3 files. To play them with a friend, both of you need the new ones. The Act 1 file is the same as before. Your characters carry on as they were.
+**Acts 1, 2 and 3 are all new files.** Only the screen and controls changed, so the version is the same. You can still play with a friend who has the earlier files. Your characters carry on as they were.
 
-- The Fencewarden now builds layers with the basic attack. When the second swing hits an enemy, you gain one layer. Before, you only gained one by taking an attack on the shield. That still works too
-- In your first fight the screen tells you how layers build up and when to break them with Q. The layer display is also brighter
-- The Fencewarden's layer display could make the text and health bars vanish for a moment. That is fixed
-- Act 3 is an abandoned mine under the snow mountain. Beat the last boss of Act 2 to get the link. If you already did, press [내려가는 길 한 줄 받기] (get the way down) at the name stone in the Act 2 village
+- Text density now goes up to 6. A higher number means smaller, denser letters and a sharper picture. The default on a PC is 4. Change it with keys 1 to 6 or in the settings window. If the game slows down, pick a lower number
+- Double-click a piece of gear in the bag to put it on right away. On a phone, tap it twice
+- The [지우기] (delete) button on the first screen is bigger. It is hidden when there is no character to delete
+- Act 3: the large text that appears when a boss gets angry no longer covers the red areas on the ground. It is easier to see where the iron soldiers will thrust their spears. The empty fourth wrist of the boss Handrik is clearer
