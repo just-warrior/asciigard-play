@@ -12,16 +12,16 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 
 파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. [바로 하기]와 파일은 저장이 따로라서, 하던 캐릭터가 서로 이어지지 않습니다.
 
-지금 버전: 1막 `0.0.0-dca322f3` (2026-12-25 02:37) · 2막 `0.0.0-a2-d37d6971` · 3막 `0.0.0-a3-46b154c5`
+지금 버전: 1막 `0.0.0-463d4af6` (2026-12-25 03:59) · 2막 `0.0.0-a2-98796899` · 3막 `0.0.0-a3-a58e1dc3`
 
 ### 게임 진행 방법
 
 위에서 내려다보는 무료 액션 RPG입니다. 캐릭터를 골라 던전에 들어가고, 적을 잡아 레벨과 장비를 올리고, 보스를 잡습니다. 혼자 하거나 친구와 둘이 합니다. 캐릭터와 배경은 그림 파일 없이 모두 글자로 그렸습니다.
 
-1. **시작**: [클릭하여 시작하기]를 누르면 캐릭터 카드가 세 장 나옵니다. 하나를 고르면 마을에서 시작합니다. 1막을 처음 하면 마을 비석 앞의 오딜에게 말을 걸어 종을 받으세요. 종이 있어야 던전으로 출발할 수 있습니다. 종은 한 번만 받으면 됩니다. 종탑 옆 빈자리에 서면 출발합니다.
+1. **시작**: [클릭하여 시작하기]를 누르면 캐릭터 카드가 세 장 나옵니다. 하나를 고르면 마을에서 시작합니다. 마음에 드는 카드가 없으면 두 번까지 새로 뽑을 수 있습니다. 1막을 처음 하면 마을 비석 앞의 오딜에게 말을 걸어 종을 받으세요. 종이 있어야 던전으로 출발할 수 있습니다. 종은 한 번만 받으면 됩니다. 종탑 옆 빈자리에 서면 출발합니다.
 2. **던전**: 방에 있는 적을 모두 잡으면 다음 방으로 가는 문이 열립니다. 방은 던전에 들어갈 때마다 바뀝니다.
 3. **전투**: 적이 공격할 자리는 바닥에 빨갛게 표시됩니다. 빨간 자리에서 벗어나세요. 적의 공격이 끝나면 스킬로 공격하세요.
-4. **성장**: 적을 잡으면 경험치를 얻습니다. 던전에서는 장비도 나옵니다. 레벨이 오르면 카드가 세 장 나옵니다. 하나를 골라 새 스킬이나 능력을 얻습니다.
+4. **성장**: 적을 잡으면 경험치를 얻습니다. 던전에서는 장비도 나옵니다. 레벨이 오르면 카드가 세 장 나옵니다. 하나를 골라 새 스킬이나 능력을 얻습니다. 보스 앞의 쉼터에 있는 선반에서는 금화를 내고 배운 스킬 하나를 같은 키의 다른 스킬로 바꿉니다.
 5. **보스**: 던전 끝에는 보스가 있습니다. 막마다 던전이 둘, 보스가 둘입니다. 첫 번째 보스를 잡으면 두 번째 던전이 열립니다. 1막의 두 번째 보스를 잡으면 마을에서 2막으로 가는 링크를 받습니다.
 6. **2막**: 눈 덮인 산입니다. 1막에 없던 직업 넷 가운데 셋이 카드로 나옵니다. 스킬, 적, 장비, 음악도 1막과 다르고 더 어렵습니다. 링크를 열면 PC나 휴대폰의 브라우저에서 바로 할 수 있습니다. PC에서는 파일로 받아도 됩니다. 링크를 잃어버리면 마을의 비석에서 다시 받습니다.
 7. **3막**: 문 닫은 광산입니다. 2막의 두 번째 보스를 잡으면 링크를 받습니다. 1막과 2막의 직업 일곱 가운데 셋이 카드로 나옵니다.
@@ -106,15 +106,13 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### 이번에 바뀐 것
 
-**1막, 2막, 3막이 모두 새 파일입니다.** 이번에는 규칙이 바뀌었습니다. 함께 할 친구도 새 파일을 받아야 합니다. 하던 캐릭터는 그대로 이어집니다.
+**1막, 2막, 3막이 모두 새 파일입니다.** 이번에도 규칙이 바뀌었습니다. 함께 할 친구도 새 파일을 받아야 합니다. 하던 캐릭터는 그대로 이어집니다.
 
-- 더 어려워졌습니다. 적의 공격이 세 막 모두 10% 더 아픕니다. 둘이 하면 보통 적이 더 아프게 때리고, 3막 보스는 훨씬 더 아프게 때립니다
-- 1막: 보스를 잡은 뒤에 나오던 갈림길과 광대를 없앴습니다. 문으로 나가면 바로 마을입니다. 정예를 잡은 뒤의 갈림길은 그대로입니다
-- 내 캐릭터를 찾기 쉬워졌습니다. 몸에 흰 테두리가 생기고 머리 위에 V 표시가 뜹니다. 캐릭터 그림은 10% 작아졌습니다
-- 다음 방으로 가는 문이 금빛으로 빛납니다. 문이 화면 밖에 있으면 화면 끝의 화살표가 방향을 알려 줍니다
-- 먹 묶음이 없어졌습니다. 장비를 버리면 금화를 받습니다. 가지고 있던 먹은 금화로 바뀝니다
-- 게임 속 글을 쉬운 말로 고쳤습니다. 울타리지기의 "겹"은 "울타리"로 바꿨습니다
-- 3막: 마지막 보스를 잡으면 다음 이야기를 알리는 끝 장면이 나옵니다
+- 캐릭터를 고를 때 카드 셋이 마음에 안 들면 두 번까지 새로 뽑을 수 있습니다. 카드 아래의 [새로 뽑기]나 R을 누릅니다
+- 던전의 쉼터에 선반이 생겼습니다. 금화를 내면 배운 스킬 하나가 같은 키의 다른 스킬로 바뀝니다. 처음은 500이고 바꿀 때마다 두 배가 됩니다. 되돌릴 수는 없습니다
+- 2막, 3막: 정예를 잡으면 길이 둘로 갈립니다. 한쪽 길에는 광대가 상자 셋을 들고 기다립니다. 하나만 열 수 있고, 좋은 것이 나올지 나쁜 것이 나올지는 열어 봐야 압니다
+- 2막, 3막: 지도에 던전마다 다른 땅 그림이 나옵니다
+- 2막: 보스를 모두 잡은 뒤에는 마을에 3막으로 가는 버튼이 늘 있습니다
 
 ## English
 
@@ -126,7 +124,7 @@ Play on a PC in Chrome or Edge, or on a phone in Chrome or Safari. Open Play now
 
 If you want the game as a file, download it, unzip it and double-click `asciigard.html`. The browser version and the file save separately, so characters do not move between them.
 
-Current version: Act 1 `0.0.0-dca322f3` (2026-12-25 02:37) · Act 2 `0.0.0-a2-d37d6971` · Act 3 `0.0.0-a3-46b154c5`
+Current version: Act 1 `0.0.0-463d4af6` (2026-12-25 03:59) · Act 2 `0.0.0-a2-98796899` · Act 3 `0.0.0-a3-a58e1dc3`
 
 ### How the game goes
 
@@ -135,7 +133,7 @@ It is a free action RPG seen from above. You pick a character, enter dungeons, f
 1. **Start**: press [클릭하여 시작하기] (click to start) and you see three character cards. Pick one and you start in a village. The first time you play Act 1, talk to Odil by the village stone and get a bell. You need it to leave for the dungeon, and you only have to get it once. Then stand on the empty spot next to the bell tower to leave.
 2. **Dungeon**: beat every enemy in a room to open the door to the next one. The rooms change each time you enter a dungeon.
 3. **Combat**: the ground turns red where an enemy is about to attack. Move out of the red area. When the attack is over, hit back with your skills.
-4. **Growth**: enemies give you experience, and you find gear as you go through the dungeon. When you level up, you pick one of three cards to get a new skill or ability.
+4. **Growth**: enemies give you experience, and you find gear as you go through the dungeon. When you level up, you pick one of three cards to get a new skill or ability. The rest room before a boss has a shelf where you can pay gold to swap one learned skill for another on the same key.
 5. **Boss**: there is a boss at the end of each dungeon. Every act has two dungeons and two bosses. Beat the first boss to open the second dungeon. When you beat the second boss of Act 1, you get a link to Act 2 in the village.
 6. **Act 2**: a snowy mountain with four new classes, three of which come up as cards. The skills, enemies, gear and music are also new, and it is harder than Act 1. Open the link to play right away in a browser on a PC or a phone. On a PC you can also download it as a file. If you lose the link, you can get it again at the village stone.
 7. **Act 3**: a closed mine. You get the link when you beat the second boss of Act 2. Three of the seven classes from Acts 1 and 2 come up as cards.
@@ -220,12 +218,10 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### What's new
 
-**Act 1, Act 2 and Act 3 are all new files.** The rules changed this time, so friends who play with you need the new file too. Your characters carry over.
+**Act 1, Act 2 and Act 3 are all new files.** The rules changed again, so friends who play with you need the new file too. Your characters carry over.
 
-- The game is harder. Enemy attacks hurt 10% more in all three acts. With two players, normal enemies hit harder, and Act 3 bosses hit much harder
-- Act 1: the fork and the fool that appeared after a boss are gone. Walk through the door and you are back in the village. The fork after an elite enemy stays
-- Your character is easier to find. It has a white outline and a V mark above its head. Characters are drawn 10% smaller
-- The door to the next room glows gold. If it is off screen, an arrow at the edge shows the way
-- Ink bundles are gone. Throwing away gear now gives you gold. Ink you already had turns into gold
-- Text in the game is written in plainer words
-- Act 3: beating the last boss now shows an ending scene that tells you about the next story
+- Don't like the three character cards? You can draw new ones up to two times. Press [새로 뽑기] (draw again) under the cards, or press R
+- Rest rooms in the dungeons now have a shelf. Pay gold to swap one skill you have learned for another skill on the same key. The first swap costs 500, and the price doubles each time. You cannot undo it
+- Acts 2 and 3: after you beat an elite enemy, the path splits in two. A fool waits on one side with three boxes. You can open only one, and you find out whether it is good or bad when you open it
+- Acts 2 and 3: the map now shows different land for each dungeon
+- Act 2: once you beat every boss, a button to Act 3 stays in the village
