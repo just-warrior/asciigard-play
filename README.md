@@ -12,7 +12,7 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 
 파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. [바로 하기]와 파일은 저장이 따로라서, 하던 캐릭터가 서로 이어지지 않습니다.
 
-지금 버전: 1막 `0.0.0-463d4af6` (2026-12-25 04:26) · 2막 `0.0.0-a2-26c17b34` · 3막 `0.0.0-a3-37aa8ad3`
+지금 버전: 1막 `0.0.0-65c48560` (2026-12-25 06:53) · 2막 `0.0.0-a2-26c17b34` · 3막 `0.0.0-a3-4344ab81`
 
 ### 게임 진행 방법
 
@@ -106,11 +106,13 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### 이번에 바뀐 것
 
-**2막과 3막이 새 파일입니다.** 규칙이 바뀌었습니다. 2막이나 3막을 함께 할 친구도 새 파일을 받거나 페이지를 새로 고쳐야 합니다. 1막은 그대로입니다. 하던 캐릭터는 그대로 이어집니다.
+**세 막이 모두 새 파일입니다.** 1막과 3막은 규칙이 바뀌었습니다. 함께 할 친구도 새 파일을 받거나 페이지를 새로 고쳐야 합니다. 하던 캐릭터는 그대로 이어집니다.
 
-- 3막 볼마르: 수레를 쓰던 싸움을 빼고 새 공격을 넣었습니다. 전보다 어렵습니다
-- 3막 한드릭: 공격 네 가지가 늘었습니다. 집게, 쇳물, 쇠막대, 세 손으로 돌기입니다. 전보다 어렵습니다
-- 2막 오토르: 달려와 부딪히는 피해가 290에서 330으로 올랐습니다
+- 대검사(1막, 3막)의 스킬 일곱 개를 새로 만들었습니다. 쓰던 옛 스킬은 비슷한 새 스킬로 바뀌어 있습니다
+  - E: 끊어 베기(공격하려는 적을 베면 그 공격이 끊깁니다), 모아 베기(분노를 모두 써서 크게 내리칩니다), 쓸어 모으기(적을 내 앞으로 끌어옵니다)
+  - R: 파고들기(돌진한 뒤 바로 세 번째 베기가 나갑니다), 맞으며 걷기(2.5초 동안 피해를 절반만 받습니다), 밟고 넘기(적을 밟고 뒤로 넘어갑니다)
+  - T: 멈추지 않는 대검(10초 동안 기본 공격이 모두 세 번째 베기가 됩니다). 천벌의 대검은 그대로 있습니다
+- 선반: 바꾼 스킬이 무작위로 나온다는 것과, 선반에서 스킬을 바꿀 수 있다는 것을 화면에 적었습니다
 
 ## English
 
@@ -122,7 +124,7 @@ Play on a PC in Chrome or Edge, or on a phone in Chrome or Safari. Open Play now
 
 If you want the game as a file, download it, unzip it and double-click `asciigard.html`. The browser version and the file save separately, so characters do not move between them.
 
-Current version: Act 1 `0.0.0-463d4af6` (2026-12-25 04:26) · Act 2 `0.0.0-a2-26c17b34` · Act 3 `0.0.0-a3-37aa8ad3`
+Current version: Act 1 `0.0.0-65c48560` (2026-12-25 06:53) · Act 2 `0.0.0-a2-26c17b34` · Act 3 `0.0.0-a3-4344ab81`
 
 ### How the game goes
 
@@ -216,8 +218,10 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### What's new
 
-**Act 2 and Act 3 are new files.** The rules changed, so friends who play Act 2 or Act 3 with you need the new file too, or need to reload the page. Act 1 is the same as before. Your characters carry over.
+**All three acts are new files.** The rules changed in Act 1 and Act 3, so friends who play with you need the new file too, or need to reload the page. Your characters carry over.
 
-- Act 3, Volmar: the mine cart part of the fight is gone and he has new attacks. He is harder than before
-- Act 3, Handrik: he has four more attacks: tongs, molten metal, an iron bar, and a spin with three hands. He is harder than before
-- Act 2, Ottor: his charge now deals 330 damage instead of 290
+- The Greatblade (Acts 1 and 3) has seven new skills. If you had an old one, it is now a similar new one
+  - E: a cut that stops an enemy's attack, a heavy blow that spends all your rage, and a sweep that pulls enemies in front of you
+  - R: a dash that leads straight into your third swing, a walk that halves damage for 2.5 seconds, and a leap over an enemy to land behind it
+  - T: for 10 seconds every basic attack is your third swing. Heaven Sword is still here
+- Shelf: the screen now says that the new skill is picked at random, and that the shelf is where you swap skills
