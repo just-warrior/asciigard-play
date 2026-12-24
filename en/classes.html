@@ -1,0 +1,184 @@
+<!doctype html>
+<!-- site-src/content.mjs가 content/에서 만든다. 손으로 고치지 않는다. 글은 site-src의 ko.mjs와 en.mjs에 있다 -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Classes and skills | Asciigard</title>
+<meta name="description" content="Every skill, weapon and trait type of the Greatblade, Bellringer and Typemage.">
+<meta name="theme-color" content="#04050a">
+<meta property="og:title" content="Classes and skills | Asciigard">
+<meta property="og:description" content="Every skill, weapon and trait type of the Greatblade, Bellringer and Typemage.">
+<meta property="og:image" content="https://just-warrior.github.io/asciigard-play/og.png">
+<link rel="alternate" hreflang="ko" href="../classes.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2304050a'/%3E%3Ctext x='16' y='25' font-family='monospace' font-size='28' font-weight='bold' text-anchor='middle' fill='%23ff9a3c'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="classes">
+<a class="lang" href="../classes.html" lang="ko" hreflang="ko">한국어</a>
+<a class="home" href="./">← Home</a>
+<main>
+  <h1 class="page">Classes and skills</h1>
+  <p class="jump"><a href="#greatblade">Greatblade</a><a href="#bellringer">Bellringer</a><a href="#typemage">Typemage</a></p>
+  <p class="note center">Skill keys are for keyboard movement. With mouse movement, use W, E, R instead of E, R, T.<br>You get traits from cards when you level up. There are three types, and you can mix them.<br>Drag a character sideways to turn it.</p>
+  <section class="klass" id="greatblade" aria-labelledby="h-greatblade">
+    <div class="show">
+      <canvas data-turn="0" role="img" aria-label="The Greatblade"></canvas>
+      <p class="hands" role="group" aria-label="Weapon"><button type="button" data-hand="0" aria-pressed="true">Greatsword</button><button type="button" data-hand="1" aria-pressed="false">Greataxe</button></p>
+    </div>
+    <div class="about">
+      <h2 id="h-greatblade">Greatblade</h2>
+      <p>For players who like to fight up close and land big hits. Pick this one if you are new.</p>
+      <dl>
+        <dt>Resource</dt><dd><b>Rage</b> (up to 100) Fills when you hit enemies or get hit.</dd>
+        <dt>Passive</dt><dd><b>Hardening</b> (Level 4) After you use a skill that costs rage, you take 20% less damage for 1.5 seconds.</dd>
+      </dl>
+      <h3>Skills</h3>
+        <p class="slot"><kbd>Q</kbd> You have this from the start. It depends on the weapon in your hands.</p>
+        <ul class="kit" aria-label="Greatblade skills: Q">
+          <li><p class="kit-h"><b>Ground Split</b></p><p class="how">with the greatsword · costs 20 rage · 3.5s cooldown</p><p>Slams the ground and sends a line of fire forward. Enemies it hits catch fire and take extra damage for a moment.</p></li>
+          <li><p class="kit-h"><b>Returning Axe</b></p><p class="how">with the greataxe · costs 20 rage · 4s cooldown</p><p>Throws your axe forward. It then flies back to where you threw it from and hits again for more damage.</p></li>
+        </ul>
+        <p class="slot"><kbd>E</kbd> At level 2 you pick one of three.</p>
+        <ul class="kit" aria-label="Greatblade skills: E">
+          <li><p class="kit-h"><b>Whirling Cut</b></p><p class="how">costs 30 rage · 7s cooldown</p><p>You spin for 1.6 seconds and keep hitting enemies around you. You can move while spinning, and you take 40% less damage.</p></li>
+          <li><p class="kit-h"><b>Last Stroke</b></p><p class="how">costs 30 rage · 6s cooldown</p><p>One heavy hit on the enemy in front of you. Deals 1.7x damage to burning or stunned enemies.</p></li>
+          <li><p class="kit-h"><b>Brace</b></p><p class="how">costs 30 rage · 7s cooldown</p><p>Hits enemies around you. For 1.5 seconds, you and nearby allies take 25% less damage and cannot be stunned.</p></li>
+        </ul>
+        <p class="slot"><kbd>R</kbd> At level 3 you pick one of three.</p>
+        <ul class="kit" aria-label="Greatblade skills: R">
+          <li><p class="kit-h"><b>Flash Dash</b></p><p class="how">4s cooldown</p><p>You dash forward and hit every enemy in your path. You take no damage while dashing.</p></li>
+          <li><p class="kit-h"><b>Stomp</b></p><p class="how">4s cooldown</p><p>You jump to the cursor and slam down. Damages nearby enemies and stuns them for 1 second. You take no damage while jumping, and 30% less damage for 1.5 seconds.</p></li>
+          <li><p class="kit-h"><b>Step In</b></p><p class="how">5s cooldown</p><p>You leap to the cursor. Damages nearby enemies and slows them for 2.5 seconds. Allies there take 40% less damage for 2.5 seconds.</p></li>
+        </ul>
+        <p class="slot"><kbd>T</kbd> At level 5 you pick one of two.</p>
+        <ul class="kit" aria-label="Greatblade skills: T">
+          <li><p class="kit-h"><b>Heaven’s Blade</b></p><p class="how">costs 60 rage · 18s cooldown</p><p>You jump high and slam down at the cursor. Deals heavy damage in a large area and stuns enemies for 1.9 seconds. You take no damage while using it.</p></li>
+          <li><p class="kit-h"><b>Planted Blade</b></p><p class="how">costs 60 rage · 20s cooldown</p><p>You plant your sword where you stand. For 8 seconds, enemies near it take damage every second. You and allies inside the area take 40% less damage and cannot be stunned.</p></li>
+        </ul>
+        <p class="slot"><kbd>Right click</kbd> You have this from the start.</p>
+        <ul class="kit" aria-label="Greatblade skills: Right click">
+          <li><p class="kit-h"><b>Take Back</b></p><p class="how">costs 25 rage · 15s cooldown</p><p>Use it just before you get hit. You take no damage, and enemies around you take heavy damage and are stunned. You also get the rage back. If you mistime it, you cannot roll for a moment.</p></li>
+        </ul>
+      <h3>Traits</h3>
+      <ul class="paths">
+          <li><b>Cleave</b><span>Improves slow attacks that deal heavy damage.</span></li>
+          <li><b>Whirlwind</b><span>Improves combo attacks and bleeding damage.</span></li>
+          <li><b>Bulwark</b><span>You take less damage and gain more rage when hit or when you dodge.</span></li>
+      </ul>
+    </div>
+  </section>
+  <section class="klass" id="bellringer" aria-labelledby="h-bellringer">
+    <div class="show">
+      <canvas data-turn="1" role="img" aria-label="The Bellringer"></canvas>
+      <p class="hands" role="group" aria-label="Weapon"><button type="button" data-hand="0" aria-pressed="true">Handbell</button><button type="button" data-hand="1" aria-pressed="false">Bell Hammer</button></p>
+    </div>
+    <div class="about">
+      <h2 id="h-bellringer">Bellringer</h2>
+      <p>For players who like to heal allies while fighting. It can also deal damage, so it works solo.</p>
+      <dl>
+        <dt>Resource</dt><dd><b>Resonance</b> (up to 100) Fills when you hit enemies. Fills faster when a skill hits a target that has an echo.</dd>
+        <dt>Echo</dt><dd>A mark that stays for 0.7 seconds on enemies and allies reached by a bell. Some skills are stronger if you use them in that time.</dd>
+        <dt>Passive</dt><dd><b>Cleansing Toll</b> (Level 4) When an echo doubles your healing on an ally, it also removes bleeding, burning and slows from them.</dd>
+      </dl>
+      <h3>Skills</h3>
+        <p class="slot"><kbd>Q</kbd> You have this from the start. It depends on the weapon in your hands.</p>
+        <ul class="kit" aria-label="Bellringer skills: Q">
+          <li><p class="kit-h"><b>Hung Bell</b></p><p class="how">with the handbell · 9s cooldown</p><p>Places a bell at the cursor. It rings five times, once every 2 seconds. Each ring damages nearby enemies, heals allies and leaves an echo on everyone it reaches.</p></li>
+          <li><p class="kit-h"><b>Bell Brand</b></p><p class="how">with the bell hammer · 9s cooldown</p><p>Puts a bell on one nearby enemy. It rings five times, once every 2 seconds. Each ring damages nearby enemies, heals allies and leaves an echo on everyone it reaches.</p></li>
+        </ul>
+        <p class="slot"><kbd>E</kbd> At level 2 you pick one of three.</p>
+        <ul class="kit" aria-label="Bellringer skills: E">
+          <li><p class="kit-h"><b>Great Toll</b></p><p class="how">costs 30 resonance · 6s cooldown</p><p>Damages enemies around you and heals allies. Targets with an echo take 3x damage or get 2x healing.</p></li>
+          <li><p class="kit-h"><b>Low Toll</b></p><p class="how">costs 10 resonance · 6.5s cooldown</p><p>Damages enemies around you and slows them for 3 seconds. Nearby allies take 40% less damage for 3 seconds. Leaves an echo on targets.</p></li>
+          <li><p class="kit-h"><b>Hurrying Bell</b></p><p class="how">costs 20 resonance · 7s cooldown</p><p>You ring three times while moving. Each ring damages nearby enemies and leaves an echo on them. Nearby allies move 20% faster for 2 seconds.</p></li>
+        </ul>
+        <p class="slot"><kbd>R</kbd> At level 3 you pick one of three.</p>
+        <ul class="kit" aria-label="Bellringer skills: R">
+          <li><p class="kit-h"><b>Echo Step</b></p><p class="how">5s cooldown</p><p>Damages nearby enemies and heals allies as you quickly move away. You take no damage while moving. Targets with an echo take 3x damage or get 2x healing.</p></li>
+          <li><p class="kit-h"><b>Crossing Bell</b></p><p class="how">6s cooldown</p><p>You move quickly, then damage enemies and heal allies where you arrive. It also removes bleeding, burning and slows from allies. Targets with an echo take 3x damage or get 2x healing.</p></li>
+          <li><p class="kit-h"><b>Under the Bell</b></p><p class="how">6s cooldown</p><p>You cover yourself with the bell and take 40% less damage for 2.5 seconds. When you lift it off, it damages nearby enemies and heals allies. Targets with an echo take 3x damage or get 2x healing.</p></li>
+        </ul>
+        <p class="slot"><kbd>T</kbd> At level 5 you pick one of two.</p>
+        <ul class="kit" aria-label="Bellringer skills: T">
+          <li><p class="kit-h"><b>Three Calls</b></p><p class="how">costs 60 resonance · 24s cooldown</p><p>You ring three loud tolls. Each one damages enemies and heals allies in a large area. The third also revives fallen allies.</p></li>
+          <li><p class="kit-h"><b>Stilling Bell</b></p><p class="how">costs 60 resonance · 22s cooldown</p><p>Damages enemies in a large area and stuns them for 1 second. Leaves an echo on targets.</p></li>
+        </ul>
+        <p class="slot"><kbd>Right click</kbd> You have this from the start.</p>
+        <ul class="kit" aria-label="Bellringer skills: Right click">
+          <li><p class="kit-h"><b>Call Back</b></p><p class="how">costs 30 resonance · 15s cooldown</p><p>You and nearby allies recover half of the health you lost in the last 2 seconds, up to 20% of max health each. It does not revive fallen allies.</p></li>
+        </ul>
+      <h3>Traits</h3>
+      <ul class="paths">
+          <li><b>Dawn Bell</b><span>Improves healing.</span></li>
+          <li><b>Alarm Bell</b><span>Improves damage and weakens enemies.</span></li>
+          <li><b>Tempo</b><span>You roll and use skills more often, and echoes last longer.</span></li>
+      </ul>
+    </div>
+  </section>
+  <section class="klass" id="typemage" aria-labelledby="h-typemage">
+    <div class="show">
+      <canvas data-turn="2" role="img" aria-label="The Typemage"></canvas>
+      <p class="hands" role="group" aria-label="Weapon"><button type="button" data-hand="0" aria-pressed="true">Type Staff</button><button type="button" data-hand="1" aria-pressed="false">Type Folio</button></p>
+    </div>
+    <div class="about">
+      <h2 id="h-typemage">Typemage</h2>
+      <p>For players who like to fight from a distance. You place letters on the ground, wait for enemies to gather, and explode them all at once.</p>
+      <dl>
+        <dt>Resource</dt><dd><b>Type</b> (up to 12) Each letter you place costs 1. You get it back when the letter explodes or disappears.</dd>
+        <dt>Letters</dt><dd>You place them on the ground with basic attacks and skills. Enemies standing on them are slowed. When a letter explodes, it damages enemies near it. Letters disappear after 12 seconds.</dd>
+      </dl>
+      <h3>Skills</h3>
+        <p class="slot"><kbd>Q</kbd> You have this from the start. It depends on the weapon in your hands.</p>
+        <ul class="kit" aria-label="Typemage skills: Q">
+          <li><p class="kit-h"><b>Set the Line</b></p><p class="how">with the type staff · 5s cooldown</p><p>Damages enemies at the cursor and places five letters in a row. Enemies standing on letters are slowed.</p></li>
+          <li><p class="kit-h"><b>Gather Type</b></p><p class="how">with the type folio · 5s cooldown</p><p>Pulls the letters you placed to the cursor and damages enemies there. Set off one of the gathered letters and the rest explode too.</p></li>
+        </ul>
+        <p class="slot"><kbd>E</kbd> At level 2 you pick one of three.</p>
+        <ul class="kit" aria-label="Typemage skills: E">
+          <li><p class="kit-h"><b>Read Backwards</b></p><p class="how">5s cooldown</p><p>Damages enemies at the cursor and explodes the letters you placed around it. Other letters close by explode too.</p></li>
+          <li><p class="kit-h"><b>Overwrite</b></p><p class="how">5s cooldown</p><p>Damages enemies at the cursor and explodes the letters you placed around it. The letters are not used up and go back to the same spots.</p></li>
+          <li><p class="kit-h"><b>Footnote</b></p><p class="how">8s cooldown</p><p>Creates an area at the cursor for 3 seconds. Enemies inside keep taking damage and are slowed. Allies inside take 25% less damage.</p></li>
+        </ul>
+        <p class="slot"><kbd>R</kbd> At level 3 you pick one of three.</p>
+        <ul class="kit" aria-label="Typemage skills: R">
+          <li><p class="kit-h"><b>Line Break</b></p><p class="how">5s cooldown</p><p>You place three letters and quickly hop toward the cursor. You take no damage while moving.</p></li>
+          <li><p class="kit-h"><b>Write Around</b></p><p class="how">7s cooldown</p><p>Places six letters in a circle around you. Damages nearby enemies and stops them from moving for 1.5 seconds.</p></li>
+          <li><p class="kit-h"><b>Leap Reading</b></p><p class="how">6s cooldown</p><p>You leap to the cursor, damage nearby enemies and explode the letters you placed around that spot. You take no damage while leaping.</p></li>
+        </ul>
+        <p class="slot"><kbd>T</kbd> At level 5 you pick one of two.</p>
+        <ul class="kit" aria-label="Typemage skills: T">
+          <li><p class="kit-h"><b>Full Press</b></p><p class="how">22s cooldown</p><p>Deals heavy damage at the cursor and explodes every letter you have on the ground, twice.</p></li>
+          <li><p class="kit-h"><b>Lay the Forme</b></p><p class="how">20s cooldown</p><p>Damages enemies at the cursor and stops them from moving for 1.5 seconds. Places ten letters there. The letters do not explode by themselves, so set them off with another skill.</p></li>
+        </ul>
+        <p class="slot"><kbd>Right click</kbd> You have this from the start.</p>
+        <ul class="kit" aria-label="Typemage skills: Right click">
+          <li><p class="kit-h"><b>Bracket</b></p><p class="how">costs 2 type · 15s cooldown</p><p>Damages enemies at the cursor and stops them from moving for 2.5 seconds. They can still attack, so stay out of reach. You do not get back the 2 type this skill costs.</p></li>
+        </ul>
+      <h3>Traits</h3>
+      <ul class="paths">
+          <li><b>Inner Letters</b><span>Focuses damage on a small area and slows enemies.</span></li>
+          <li><b>Outer Letters</b><span>Letters explode in a larger area.</span></li>
+          <li><b>Typesetting</b><span>You place more letters, more often.</span></li>
+      </ul>
+    </div>
+  </section>
+  <section class="band center" aria-labelledby="h-all">
+    <h2 id="h-all">For every class</h2>
+    <p><b><kbd>Space</kbd> Dodge roll</b><br>A quick roll to avoid attacks. You take no damage only for the first 0.19s, so roll just before you get hit. It also puts out fire on you and frees you from roots and vines. 5s cooldown.</p>
+    <p><b><kbd>Tab</kbd> Weapon swap</b><br>Available if you pick the second weapon card at level 6. Your Q skill changes with the weapon. If you attack within 2s of swapping, you go straight to the last hit of the combo. 4s cooldown.</p>
+    <p><b>Against bosses</b><br>After a stun ends, a boss cannot be stunned again for 10s. Skills that stop enemies from moving only slow bosses down.</p>
+    <h3>Relics</h3>
+    <p>Items you find in dungeons. Press F to use one. Each works once.</p>
+        <ul class="kit relics" aria-label="Relics">
+          <li><p class="kit-h"><kbd>F</kbd><b>Bramble Seed</b></p><p>Grows brambles where you stand for 6 seconds. Enemies inside cannot move and take 40% more damage.</p></li>
+          <li><p class="kit-h"><kbd>F</kbd><b>Last Roll Call</b></p><p>Removes every red attack marker on the ground and stops enemies for a moment.</p></li>
+          <li><p class="kit-h"><kbd>F</kbd><b>Supper Still Warm</b></p><p>Restores 60% health to you and your allies, and revives fallen allies.</p></li>
+        </ul>
+    <p class="acts"><a class="btn go" href="../asciigard.html" target="_blank" rel="noopener">Play now</a></p>
+  </section>
+</main>
+<script src="../heroes.js"></script>
+<script src="../classes.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+/* 산길의 문(door.html)만의 모습. 나머지는 style.css */
+[hidden]{display:none!important}
+button.lang{cursor:pointer}
+.door{padding-top:64px;padding-bottom:48px;max-width:640px}
+.door pre{margin:0 auto 6px;width:max-content;max-width:100%;overflow:hidden;font:13px/1.25 var(--mono);color:#8d9bb8;text-align:left}
+.door .page{padding:10px 0 8px;font-size:28px;text-wrap:balance}
+.door .lead{text-wrap:balance}
+.door .load{margin-top:30px;background:var(--card);border:1px solid var(--line);outline:1px solid #241f14;outline-offset:3px;padding:18px 20px}
+.door .load h2{font-size:20px;margin-bottom:10px}
+.door .load .note{margin:0 auto}
+.door dl{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;margin:0}
+.door dt{color:var(--dim)}.door dd{margin:0}

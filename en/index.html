@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Asciigard | An action RPG drawn in text characters</title>
+<meta name="description" content="In a world made of letters, the letters are being erased. You walked out of an empty place, and the keeper of names asks you to go to a ruined castle. In-game text is Korean only for now.">
+<meta name="theme-color" content="#04050a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Asciigard">
+<meta property="og:title" content="Asciigard">
+<meta property="og:description" content="In a world made of letters, the letters are being erased. You walked out of an empty place, and the keeper of names asks you to go to a ruined castle. In-game text is Korean only for now.">
+<meta property="og:url" content="https://just-warrior.github.io/asciigard-play/en/">
+<meta property="og:image" content="https://just-warrior.github.io/asciigard-play/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="ko" href="../">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2304050a'/%3E%3Ctext x='16' y='25' font-family='monospace' font-size='28' font-weight='bold' text-anchor='middle' fill='%23ff9a3c'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="lang" href="../" lang="ko" hreflang="ko">한국어</a>
+<header class="cover">
+  <canvas id="scene" role="img" aria-label="A game scene drawn in text characters. A Bellringer, a Greatblade and a Typemage stand in a ruined castle with a huge boss behind them."></canvas>
+  <div class="top">
+    <h1><canvas id="logo" aria-hidden="true"></canvas><b>Asciigard</b></h1>
+    <p class="tag">In this world the ground, the trees and the people are all letters. The letters are being erased, and every night more of them fall from the names carved on the village stone. You are someone who walked out of an empty place where there was nothing. Odil, the keeper of names, asks you to go past the forest to a ruined castle and find the mold that can cast the letters again.</p>
+  </div>
+  <div class="bottom">
+    <p class="phone">This game runs <b>on a PC only</b>. Send this page to your PC and open it in Chrome or Edge.</p>
+    <p class="acts">
+      <a class="btn go" href="../asciigard.html" target="_blank" rel="noopener">Play now</a>
+      <a class="btn" href="https://github.com/just-warrior/asciigard-play/archive/refs/heads/main.zip">Download</a>
+    </p>
+    <p class="small"><b>The text in the game is in Korean only for now.</b></p>
+    <p class="small">Free. Play now needs no install and no account.</p>
+    <p class="small ver" data-version="../version.json" data-text="Version {v} · {d}" hidden></p>
+  </div>
+</header>
+<main>
+  <section class="band" aria-labelledby="h-what">
+    <h2 id="h-what">What is this game?</h2>
+    <p class="lead center">It is an action RPG seen from above. You pick a character, enter dungeons, fight enemies to gain levels and gear, and beat bosses. You can play alone or with one friend. All the characters and places are drawn with text characters.</p>
+  </section>
+  <section class="band" aria-labelledby="h-start">
+    <h2 id="h-start">How to start</h2>
+    <ol class="steps">
+      <li>On a PC, open this page in Chrome or Edge and press <b>Play now</b>.</li>
+      <li>When the game opens, press <b>[클릭하여 시작하기]</b> (click to start). You see three character cards. Pick one. Each card shows a class and a weapon.</li>
+      <li>You start in a village. A new character must first talk to Odil by the name stone and get a bell before setting out for the dungeon. The game shows you the way.</li>
+    </ol>
+    <p class="note">The game saves automatically. If you close the window in the middle of a dungeon, you start again from the village. If you want the game as a file, press Download, unzip it and double-click asciigard.html. Characters from the browser version do not appear in the downloaded file.</p>
+  </section>
+  <section class="band" aria-labelledby="h-run">
+    <h2 id="h-run">How the game goes</h2>
+    <ol class="steps">
+      <li><b>Village</b>: talk to the people there and leave for the dungeon.</li>
+      <li><b>Dungeon</b>: beat every enemy in a room to open the door to the next one. The rooms change each time you enter a dungeon.</li>
+      <li><b>Combat</b>: the ground turns red where an enemy is about to attack. Move out of the red area, then use your skills when the attack is over.</li>
+      <li><b>Growth</b>: enemies give you experience, and you find gear as you go through the dungeon. When you level up, you pick one of three cards to get a new skill or ability.</li>
+      <li><b>Boss</b>: there is a boss at the end of each dungeon. There are two dungeons for now, and beating the second boss finishes everything made so far.</li>
+    </ol>
+    <h3 class="center">What happens when you die?</h3>
+    <ul class="lines">
+      <li>When you play alone, you are revived automatically once per dungeon. When you play with a friend, you can revive each other, but if you both fall, you both die.</li>
+      <li>When a character dies, it is gone, along with its levels, gear and skills. You pick a new character and start again from the first dungeon.</li>
+      <li>You keep the "names" you found in dungeons. A name is an extra ability you can put on a character. After you beat the last boss, you can choose one to use, and new characters can use it too.</li>
+    </ul>
+  </section>
+  <section class="band" id="classes" aria-labelledby="h-classes">
+    <h2 id="h-classes">Classes</h2>
+    <p class="lead center">There are three classes. The card you pick at the start decides yours. Here are three skills from each.</p>
+    <div class="cards">
+      <article class="card">
+        <canvas data-hero="0" role="img" aria-label="The Greatblade, drawn in text characters"></canvas>
+        <h3>Greatblade</h3>
+        <!-- kit:greatblade -->
+        <p>For players who like to fight up close and land big hits. Pick this one if you are new.</p>
+        <ul class="kit" aria-label="Greatblade: three of the skills">
+          <li><p class="kit-h"><b>Ground Split</b></p><p>Slams the ground and sends a line of fire forward. Enemies it hits catch fire and take extra damage for a moment.</p></li>
+          <li><p class="kit-h"><b>Whirling Cut</b></p><p>You spin for 1.6 seconds and keep hitting enemies around you. You can move while spinning, and you take 40% less damage.</p></li>
+          <li><p class="kit-h"><b>Take Back</b></p><p>Use it just before you get hit. You take no damage, and enemies around you take heavy damage and are stunned. If you mistime it, you cannot roll for a moment.</p></li>
+        </ul>
+        <p class="more"><a href="classes.html#greatblade">All Greatblade skills →</a></p>
+        <!-- /kit -->
+      </article>
+      <article class="card">
+        <canvas data-hero="1" role="img" aria-label="The Bellringer, drawn in text characters"></canvas>
+        <h3>Bellringer</h3>
+        <!-- kit:bellringer -->
+        <p>For players who like to heal allies while fighting. It can also deal damage, so it works solo.</p>
+        <ul class="kit" aria-label="Bellringer: three of the skills">
+          <li><p class="kit-h"><b>Hung Bell</b></p><p>Places a bell on the ground. Every 2 seconds it damages nearby enemies and heals allies.</p></li>
+          <li><p class="kit-h"><b>Great Toll</b></p><p>Damages enemies around you and heals allies. If you use it right after your placed bell rings, it deals 3x damage and 2x healing.</p></li>
+          <li><p class="kit-h"><b>Three Calls</b></p><p>You ring three loud tolls. Each one damages enemies and heals allies in a large area. The third also revives fallen allies.</p></li>
+        </ul>
+        <p class="more"><a href="classes.html#bellringer">All Bellringer skills →</a></p>
+        <!-- /kit -->
+      </article>
+      <article class="card">
+        <canvas data-hero="2" role="img" aria-label="The Typemage, drawn in text characters"></canvas>
+        <h3>Typemage</h3>
+        <!-- kit:typemage -->
+        <p>For players who like to fight from a distance. You place letters on the ground, wait for enemies to gather, and explode them all at once.</p>
+        <ul class="kit" aria-label="Typemage: three of the skills">
+          <li><p class="kit-h"><b>Set the Line</b></p><p>Damages enemies at the cursor and places five letters in a row. Enemies standing on letters are slowed.</p></li>
+          <li><p class="kit-h"><b>Read Backwards</b></p><p>Damages enemies at the cursor and explodes the letters you placed around it. Other letters close by explode too.</p></li>
+          <li><p class="kit-h"><b>Full Press</b></p><p>Deals heavy damage at the cursor and explodes every letter you have on the ground, twice.</p></li>
+        </ul>
+        <p class="more"><a href="classes.html#typemage">All Typemage skills →</a></p>
+        <!-- /kit -->
+      </article>
+    </div>
+  </section>
+  <section class="band" aria-labelledby="h-keys">
+    <h2 id="h-keys">Controls</h2>
+    <p class="center lead">You can move with the keyboard or the mouse. Press <kbd>K</kbd> during the game to switch.</p>
+    <table class="keys">
+      <thead>
+        <tr><td></td><th scope="col">Keyboard movement <small>(default)</small></th><th scope="col">Mouse movement</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Move</th><td><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></td><td>Hold the left button on the ground</td></tr>
+        <tr><th scope="row">Basic attack</th><td colspan="2">Left click an enemy</td></tr>
+        <tr><th scope="row">Skills</th><td><kbd>Q</kbd><kbd>E</kbd><kbd>R</kbd><kbd>T</kbd></td><td><kbd>Q</kbd><kbd>W</kbd><kbd>E</kbd><kbd>R</kbd></td></tr>
+        <tr><th scope="row">Special skill <small>(one per class)</small></th><td colspan="2">Right click</td></tr>
+        <tr><th scope="row">Dodge roll <small>(avoid attacks)</small></th><td><kbd>Space</kbd> rolls the way you are moving</td><td><kbd>Space</kbd> rolls toward the cursor</td></tr>
+        <tr><th scope="row">Talk, examine</th><td colspan="2"><kbd>G</kbd></td></tr>
+        <tr><th scope="row">Revive a friend</th><td colspan="2">Stand next to them and hold <kbd>G</kbd></td></tr>
+        <tr><th scope="row">Use a relic</th><td colspan="2"><kbd>F</kbd> (relics are single-use items you find in dungeons)</td></tr>
+        <tr><th scope="row">Swap weapons</th><td colspan="2"><kbd>Tab</kbd> (if you picked the second weapon at level 6)</td></tr>
+        <tr><th scope="row">Bag, map</th><td colspan="2"><kbd>I</kbd>, <kbd>N</kbd></td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="band" aria-labelledby="h-friends">
+    <h2 id="h-friends">Playing with a friend</h2>
+    <p class="lead center">Up to two people can play together. One creates a room and sends a link to the other.</p>
+    <ol class="steps">
+      <li><b>The person who creates the room</b>: in the game, press <b>[친구와 함께]</b> (with a friend), then <b>[방 만들기]</b> (create room), and pick a character card. In the village there is a small room box at the top right. Press <b>[펼치기]</b> (expand) and <b>[링크 복사]</b> (copy link), then send the link to your friend.</li>
+      <li><b>The person who joins</b>: open the link in Chrome or Edge on a PC. Type a name and press <b>[들어가기]</b> (join). If it is your first time, you also pick a character card.</li>
+      <li>You can play together as soon as your friend joins. The room closes when the person who created it closes the window, so keep it open until you finish.</li>
+    </ol>
+    <p class="note">When you play together you can find out each other's IP address, so only play with people you know. If you use the downloaded file, send the code ([코드 복사], copy code) instead of a link. In that case you both need the same version of the game.</p>
+    <p class="center"><a href="../play-together.html">Guide with pictures and what to do if you cannot connect (in Korean) →</a></p>
+  </section>
+  <section class="band center" aria-labelledby="h-new">
+    <h2 id="h-new">Updates</h2>
+    <p><a href="https://github.com/just-warrior/asciigard-play#readme">See the latest changes →</a></p>
+  </section>
+</main>
+<footer>The pictures on this page come straight from the game. Like the game, they are drawn entirely in text characters.<br>You may send the game to friends, and you may change it and share it (credit Asciigard contributors with the address of this page). Do not sell it or use it to make money. <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></footer>
+<script src="../art.js"></script>
+<script src="../cover.js"></script>
+<script src="../page.js"></script>
+</body>
+</html>
