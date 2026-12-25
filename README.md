@@ -12,7 +12,7 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 
 파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. [바로 하기]와 파일은 저장이 따로라서, 하던 캐릭터가 서로 이어지지 않습니다.
 
-지금 버전: 1막 `0.0.0-4dd4a43b` (2026-12-25 16:02) · 2막 `0.0.0-a2-cff49286` · 3막 `0.0.0-a3-c64a37f7`
+지금 버전: 1막 `0.0.0-fd26f456` (2026-12-25 16:44) · 2막 `0.0.0-a2-82726b95` · 3막 `0.0.0-a3-43ff391a`
 
 ### 게임 진행 방법
 
@@ -108,14 +108,13 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 **세 막이 모두 새 파일입니다.** 함께 할 친구도 새 파일을 받거나 페이지를 새로 고쳐야 합니다. 하던 캐릭터는 그대로 이어집니다.
 
-- 휴대폰: 레벨이 올라 카드를 고를 때, 카드가 스킬 단추를 덮던 것을 고쳤습니다
-- 종지기
-  - 종 옮겨 타기: 벽이나 천막 너머에 걸어 둔 종으로도 날아갑니다. 전에는 벽 앞에서 멈췄습니다
-  - 튕기는 종소리: 맞을 적도 아군도 종도 없으면 "대상 없음"이 뜨고, 울림과 쿨타임을 쓰지 않습니다
-  - "종 없음" 표시는 이제 종이 있어야만 쓸 수 있는 종 당겨 울리기에만 뜹니다
-  - 카드 아래의 여운과 겹울림 설명을 알아보기 쉽게 고쳤습니다
-- 스킬 설명에서 어색하던 말을 고쳤습니다. "덜 아프다"는 "받는 피해가 줄어든다"로, "헛것"은 "분신"으로 적습니다
-- 홈페이지에 [도감](https://just-warrior.github.io/asciigard-play/dex.html)이 생겼습니다. 일곱 직업의 스킬, 1막의 적과 보스, 1막의 장비를 볼 수 있습니다
+- 보스 앞 쉼터의 선반에서 두 가지를 더 바꿀 수 있습니다
+  - Q 스킬: 금화를 내면 그 직업의 다른 무기가 쓰는 Q로 바뀝니다. 예를 들어 대검을 든 대검사가 큰도끼의 돌아오는 도끼를 씁니다. 한 번 더 사면 되돌아갑니다
+  - 유물(F): 금화를 내면 가진 유물이 이 막의 다른 유물로 바뀝니다. 유물이 없으면 살 수 없습니다
+  - 이름 있는 무기 가운데 원래 Q를 강하게 하는 것은, Q를 바꾸면 그 효과가 꺼집니다. 사기 전에 창에서 알려 주고, 되돌리면 다시 켜집니다
+- 휴대폰: 친구의 방에 들어가 첫 직업 카드를 고를 때 글 아래가 잘리던 것을 고쳤습니다
+- 휴대폰에서는 선반과 가방의 글이 키 이름 대신 "첫째 스킬"이라고 적습니다
+- 홈페이지에서 English를 고르면 친구와 하는 법과 다음 막의 링크 페이지도 영어로 나옵니다. 게임 속 글의 영어는 만들고 있습니다
 
 ## English
 
@@ -127,7 +126,7 @@ Play on a PC in Chrome or Edge, or on a phone in Chrome or Safari. Open Play now
 
 If you want the game as a file, download it, unzip it and double-click `asciigard.html`. The browser version and the file save separately, so characters do not move between them.
 
-Current version: Act 1 `0.0.0-4dd4a43b` (2026-12-25 16:02) · Act 2 `0.0.0-a2-cff49286` · Act 3 `0.0.0-a3-c64a37f7`
+Current version: Act 1 `0.0.0-fd26f456` (2026-12-25 16:44) · Act 2 `0.0.0-a2-82726b95` · Act 3 `0.0.0-a3-43ff391a`
 
 ### How the game goes
 
@@ -221,13 +220,12 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### What's new
 
-**All three acts are new files.** Friends who play with you need the new file too, or need to reload the page. Your characters carry over.
+**All three acts are new files.** A friend who plays with you needs the new file too, or has to refresh the page. Your characters carry over.
 
-- Phones: level-up cards no longer cover the skill buttons
-- Bellringer
-  - Ride the Bell: you can now fly to a bell on the other side of a wall or tent. You used to stop at the wall
-  - Skipping Toll: with no enemy, ally or bell in reach, it no longer uses up your Resonance or its cooldown
-  - The "no bell" note now shows only on Pull the Rope, the one skill that needs a bell
-  - The card notes on echoes are clearer
-- Some awkward skill descriptions are rewritten in Korean
-- The website has a new [guide](https://just-warrior.github.io/asciigard-play/en/dex.html): skills for all seven classes, and the enemies, bosses and gear of Act 1
+- The shelf before each boss can swap two more things
+  - Q skill: pay gold to use the Q of your class's other weapon. A Greatblade holding the greatsword can throw the returning axe, for example. Buy again to switch back
+  - Relic (F): pay gold to turn your relic into another one from this act. You need a relic to buy this
+  - Some named weapons make their own Q stronger. That bonus turns off while your Q is swapped. The shelf warns you before you buy, and it comes back when you switch back
+- Phone: when you joined a friend's room, the bottom of the first class card was cut off. Fixed
+- Phone: the shelf and the bag now say "first skill" instead of a key name
+- The guide to playing with a friend and the pages for Acts 2 and 3 are now in English too. English for the game itself is on the way

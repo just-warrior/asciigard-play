@@ -69,6 +69,23 @@ const ACTS = [2, 3];
 // 웹에서 바로 하는 쪽(door-<막>.html)이 있는 막. 없는 막은 파일로 받기만 있다
 const WEB = [2, 3];
 const SLOT = '<script type="application/json" id="carried"></script>';
+// 언어를 적어 두는 자리. 게임, 홈페이지, 안내서가 함께 쓴다
+const LANG = 'asciigard.lang';
+const storage = () => { try { return localStorage; } catch { return null; } };
+/** 언어를 고르는 차례: 주소의 ?lang=(고른 것으로 적는다), 적힌 것, 하던 캐릭터가 있으면 한국어, 브라우저의 말 */
+function langOf(search, store, language) {
+  const asked = /[?&]lang=(ko|en)(?=&|$)/.exec(search ?? '')?.[1];
+  if (asked) { keepLang(store, asked); return asked; }
+  try {
+    const kept = store.getItem(LANG);
+    if (kept === 'ko' || kept === 'en') return kept;
+    for (let i = 0; i < store.length; i++) if (/^asciigard\.(a\d+\.)?(hero\.|life(\.bak)?$)/.test(store.key(i))) return 'ko';
+  } catch { /* 저장이 막혔으면 브라우저의 말만 본다 */ }
+  return /^ko\b/i.test(language) ? 'ko' : 'en';
+}
+function keepLang(store, lang) {
+  try { store.setItem(LANG, lang); } catch { /* 적지 못하면 이번 쪽에서만 바뀐다 */ }
+}
 
 // 웹에서 연 쪽이 마지막 링크를 적어 두는 자리. 새로 고침과 즐겨찾기는 이것으로 연다
 const keptAt = act => `asciigard.door.${act}`;
@@ -181,34 +198,42 @@ function rows(carried, lang) {
   return [[w.names, list(names, found.length)], [w.records, list(records, all.length)], [w.gold, carried.gold.toLocaleString(lang)]];
 }
 
-if (typeof document === 'undefined') { globalThis.DOOR_TEST = { readActLink, unlock, loadOf, engrave, rows, pick, WORDS }; return; }
+if (typeof document === 'undefined') { globalThis.DOOR_TEST = { langOf, readActLink, unlock, loadOf, engrave, rows, pick, WORDS }; return; }
 
 /** door-<막>.html: 덩어리를 풀어 이 쪽에 써 넣는다. 써 넣은 뒤에는 이 쪽이 게임이다. 이 쪽에는 CSP가 없다(남아서 게임의 스크립트를 막는다) */
 async function run(act) {
-  const lang = /^ko\b/i.test(navigator.language) ? 'ko' : 'en', w = WORDS[lang](act).run;
-  const el = id => document.getElementById(id), say = t => { el('say').textContent = t; };
-  document.documentElement.lang = lang;
-  el('door').textContent = w.door;
+  const el = id => document.getElementById(id);
+  let lang = langOf(location.search, storage(), navigator.language), shown = 'opening';
+  const say = key => {
+    const words = WORDS[lang](act);
+    shown = key;
+    document.documentElement.lang = lang;
+    document.title = lang === 'ko' ? 'Asciigard (아스키가르드)' : 'Asciigard';
+    el('lang').textContent = words.other;
+    el('door').textContent = words.run.door;
+    el('say').textContent = words.run[key];
+  };
+  el('lang').addEventListener('click', () => { lang = lang === 'ko' ? 'en' : 'ko'; keepLang(storage(), lang); say(shown); });
+  say(shown);
   let kept = null;
   try { kept = localStorage.getItem(keptAt(act)); } catch { /* 저장이 막혔으면 주소의 링크만 있다 */ }
   const got = pick(location.hash, kept, act);
-  if (got.why) return say(w[got.why]);
+  if (got.why) return say(got.why);
   el('door').href = `door.html${got.link}`;
-  say(w.opening);
   try {
     const res = await fetch(`door-${act}.bin`, { cache: 'no-cache' });
-    if (res.status === 404) return say(w.wait);
-    if (!res.ok) return say(w.failed);
-    if (typeof DecompressionStream === 'undefined') return say(w.old);
+    if (res.status === 404) return say('wait');
+    if (!res.ok) return say('failed');
+    if (typeof DecompressionStream === 'undefined') return say('old');
     const bin = new Uint8Array(await res.arrayBuffer());
     let html;
-    try { html = await unlock(bin, readActLink(got.link).key); } catch { return say(w.wrong); }
+    try { html = await unlock(bin, readActLink(got.link).key); } catch { return say('wrong'); }
     const game = new TextDecoder().decode(engrave(html, loadOf(got.link)));
     let saved = !got.keep;
     if (got.keep) try { localStorage.setItem(keptAt(act), got.keep); saved = true; } catch { /* 적지 못하면 주소를 그대로 둔다: 새로 고침이 된다 */ }
     if (saved) history.replaceState(null, '', `${location.pathname}${location.search}${got.code ? `#join=${got.code}` : ''}`);
     document.open(); document.write(game); document.close();
-  } catch { say(w.failed); }
+  } catch { say('failed'); }
 }
 const opener = Number(document.body?.dataset?.act) || 0;
 if (opener) { run(opener); return; }
@@ -217,7 +242,7 @@ const el = id => document.getElementById(id);
 const link = readActLink(location.href);
 const act = link.ok && ACTS.includes(link.act) ? link.act : null;
 let state = !link.ok ? link.why : act ? 'loading' : 'newer';
-let lang = /^ko\b/i.test(navigator.language) ? 'ko' : 'en';
+let lang = langOf(location.search, storage(), navigator.language);
 
 function draw() {
   const w = WORDS[lang](act), [title, say] = w[state];
@@ -225,6 +250,7 @@ function draw() {
   document.title = w.tab;
   el('lang').textContent = w.other;
   el('home').textContent = w.home;
+  el('home').href = lang === 'ko' ? './' : 'en/';
   el('door').dataset.state = state;
   el('title').textContent = title;
   const web = state === 'open' && WEB.includes(act), phone = typeof matchMedia === 'function' && matchMedia('(hover: none) and (pointer: coarse)').matches;
@@ -263,7 +289,7 @@ async function look() {
   } catch { return 'failed'; }
 }
 
-el('lang').addEventListener('click', () => { lang = lang === 'ko' ? 'en' : 'ko'; draw(); });
+el('lang').addEventListener('click', () => { lang = lang === 'ko' ? 'en' : 'ko'; keepLang(storage(), lang); draw(); });
 // 같은 창에 다른 링크를 붙여 넣으면 '#'만 바뀌어 쪽이 다시 안 열린다
 addEventListener('hashchange', () => location.reload());
 draw();

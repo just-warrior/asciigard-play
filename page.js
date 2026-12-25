@@ -1,6 +1,11 @@
 // 제목의 큰 글자와 버전 줄
 'use strict';
 (() => {
+  // 고른 언어를 게임, 안내서, 막의 링크 쪽과 함께 쓰는 자리에 적는다: 언어 단추를 눌렀거나 ?lang=으로 왔을 때
+  const keepLang = lang => { try { localStorage.setItem('asciigard.lang', lang); } catch { /* 저장이 막힌 브라우저 */ } };
+  const asked = /[?&]lang=(ko|en)(?=&|$)/.exec(location.search)?.[1];
+  if (asked) keepLang(asked);
+  for (const a of document.querySelectorAll('a.lang, a.other')) a.addEventListener('click', () => keepLang(a.lang));
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches || /[?&]og\b/.test(location.search);
 
   // ───────── 버전 ─────────
