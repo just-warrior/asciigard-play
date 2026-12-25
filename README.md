@@ -14,7 +14,7 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 
 파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. [바로 하기]와 파일은 저장이 따로라서, 하던 캐릭터가 서로 이어지지 않습니다.
 
-지금 버전: 1막 `0.0.0-f7cbbfe5` (2026-12-25 21:19) · 2막 `0.0.0-a2-5a775d55` · 3막 `0.0.0-a3-125c145b`
+지금 버전: 1막 `0.0.0-864e0611` (2026-12-25 22:26) · 2막 `0.0.0-a2-34bb726f` · 3막 `0.0.0-a3-eda7d9f9`
 
 ### 게임 진행 방법
 
@@ -110,7 +110,14 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 **세 막이 모두 새 파일입니다.** 함께 할 친구도 새 파일을 받거나 페이지를 새로 고쳐야 합니다. 하던 캐릭터는 그대로 이어집니다.
 
-- 캐릭터의 몸을 늘 두르고 있던 빛나는 테두리를 없앴습니다. 내 캐릭터는 머리 위의 V로 찾을 수 있습니다
+- 3막의 마지막 보스: 수레를 밀어 맞히면 보스가 전보다 두 배 넘게 다칩니다. 대신 보스의 체력과 공격이 세졌습니다. 직업에 따라 크게 달랐던 난이도의 차이를 줄였습니다
+- 3막의 보스가 플레이어의 수에 걸려 다치면(볼마르의 셈이 틀릴 때, 마그다가 사슬에 걸릴 때, 마지막 보스가 수레에 받힐 때) 그 피해가 크게 보라색으로 뜹니다
+- 종지기 둘이 함께 하면 두 사람이 고치는 양이 절반이 됩니다. 종지기가 한 명이면 그대로입니다
+- 등불지기의 [불 붙이기]: 적을 따라다니는 불의 피해가 40에서 32로 줄었습니다
+- 선반의 [마른 빵]: 채우는 체력이 20%에서 14%로 줄었습니다
+- 울타리지기의 [말뚝 벽 세우기]: 벽을 적과 겹치게 세우면 옆을 스치기만 한 적도 가끔 기절하던 것을 고쳤습니다
+- 마을에서 "말 걸기" 글이 내 머리 위의 V를 가리지 않습니다
+- 휴대폰: 싸움 중에 안내 글이 화면 가운데를 가리지 않습니다. 가방에서 장비의 긴 효과 글이 [장착] 단추에 가려지지 않습니다
 
 ## English
 
@@ -124,7 +131,7 @@ You can play in Korean or English. Change it on the title screen or in the setti
 
 If you want the game as a file, download it, unzip it and double-click `asciigard.html`. The browser version and the file save separately, so characters do not move between them.
 
-Current version: Act 1 `0.0.0-f7cbbfe5` (2026-12-25 21:19) · Act 2 `0.0.0-a2-5a775d55` · Act 3 `0.0.0-a3-125c145b`
+Current version: Act 1 `0.0.0-864e0611` (2026-12-25 22:26) · Act 2 `0.0.0-a2-34bb726f` · Act 3 `0.0.0-a3-eda7d9f9`
 
 ### How the game goes
 
@@ -220,4 +227,11 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 **All three acts are new files.** A friend who plays with you needs the new file too, or has to refresh the page. Your characters carry over.
 
-- The glowing outline that was always around characters is gone. Look for the V above your head to find yourself
+- Last boss of Act 3: hitting him with a cart now hurts him more than twice as much. In return, he has more health and hits harder. The fight is now closer in difficulty for every class
+- Act 3: when you turn a boss's own trick against them (Volmar miscounts, Magda trips on her chain, the last boss is hit by a cart), the damage now shows in large purple numbers
+- Two Bellringers in one party now each heal half as much. A single Bellringer is unchanged
+- Lamplighter's Set Alight: the fire that follows an enemy now deals 32 damage instead of 40
+- Dry Bread from the shelf now restores 14% of your health instead of 20%
+- Fencewarden's Raise Wall: enemies that only brushed past a wall placed on top of them no longer get stunned by mistake
+- In town, the "Talk" label no longer covers the V above your head
+- Phones: tips no longer cover the middle of the screen during a fight, and the Equip button no longer hides long gear effects in the bag
