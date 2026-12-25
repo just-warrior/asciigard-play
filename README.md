@@ -14,7 +14,7 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 
 파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. [바로 하기]와 파일은 저장이 따로라서, 하던 캐릭터가 서로 이어지지 않습니다.
 
-지금 버전: 1막 `0.0.0-89a13e6b` (2026-12-26 05:56) · 2막 `0.0.0-a2-10ceae3d` · 3막 `0.0.0-a3-cbdb6011`
+지금 버전: 1막 `0.0.0-1e6d8443` (2026-12-26 06:57) · 2막 `0.0.0-a2-3d689fb3` · 3막 `0.0.0-a3-cbdb6011`
 
 ### 게임 진행 방법
 
@@ -126,13 +126,20 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### 이번에 바뀐 것
 
-- 글자판: 막의 마지막 보스를 이긴 적이 있으면 마을 종탑에서 더 어려운 규칙(홈)을 골라 던전에 갈 수 있습니다. 둘이 할 때는 방장이 고릅니다.
-- 홈 넷: 빠른 붉은 자리(붉은 자리가 더 빨리 터짐), 늘어난 정예(전투 방에도 정예), 줄어든 치유(방 회복과 보스의 치유 구슬이 줄어듦), 보스의 메아리(보스가 때린 자리가 한 번 더 터짐).
-- 고른 홈에 따라 글자가 정해집니다. 보스를 이기면 그 글자에 불이 켜지고 그 던전에서 처음이면 금화를 받습니다. 불은 캐릭터가 죽어도 꺼지지 않습니다.
-- 전설 무기: 2막의 매듭꾼에게 '오토르의 눈닻 작살', 등불지기에게 '나루지기의 등불 장대'가 생겼습니다.
-- 가방 안내: 새 장비를 얻고 한 번도 끼지 않았으면, 보스 바로 앞 쉼터에서 가방을 열라고 알려 줍니다.
-- 대장장이 창: 영어 글이 잘리던 것과 틀린 관사(a, an)를 고쳤습니다.
-- 마을 화면을 그리는 속도가 조금 빨라졌습니다.
+- 전설 무기 일곱: 카드의 둘째 무기 종류로 시작한 사람도 이제 전설 무기를 받습니다.
+- 대검사의 술래 자리 큰도끼: 돌아오는 도끼가 3 m 더 멀리 날아갔다 옵니다.
+- 종지기의 장날 종망치: 종 씌우기의 종이 1 m 더 넓게 울립니다.
+- 활자술사의 빨래 장부 활자첩: 첫 기본 공격이 글자를 더 많이 깝니다.
+- 울타리지기의 눈삽 방패와 창: 창살 밀기가 좌우로 0.6 m씩 더 넓게 밉니다.
+- 틈새꾼의 건너편 밧줄 석궁: 기본 공격이 4 m 더 멀리 날아갑니다.
+- 매듭꾼의 두레박 갈고리 밧줄: 발밑 매듭이 1.2 m 더 넓게 후려칩니다.
+- 등불지기의 마중 손등불: 불씨 뿌리기가 더 멀리 나갑니다.
+- 1막의 큰도끼와 종망치는 브람, 팔크, 그룸바크가 줍니다.
+- 1막의 활자첩은 팔크와 그룸바크가 줍니다.
+- 2막의 넷은 2막의 보스들이 줍니다.
+- 눈닻 작살: 쓸어 오는 폭이 화면에서 또렷하게 보입니다.
+- 휴대폰: 작은 화면에서 마을 이름이 다른 글과 겹치던 것을 고쳤습니다.
+- 휴대폰: 작은 화면에서 이긴 화면의 글이 겹치던 것을 고쳤습니다.
 
 ## English
 
@@ -146,7 +153,7 @@ You can play in Korean or English. Change it on the title screen or in the setti
 
 If you want the game as a file, download it, unzip it and double-click `asciigard.html`. The browser version and the file save separately, so characters do not move between them.
 
-Current version: Act 1 `0.0.0-89a13e6b` (2026-12-26 05:56) · Act 2 `0.0.0-a2-10ceae3d` · Act 3 `0.0.0-a3-cbdb6011`
+Current version: Act 1 `0.0.0-1e6d8443` (2026-12-26 06:57) · Act 2 `0.0.0-a2-3d689fb3` · Act 3 `0.0.0-a3-cbdb6011`
 
 ### How the game goes
 
@@ -258,10 +265,17 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### What's new
 
-- Letter Board: once you have beaten the last boss of an act, you can pick harder rules (notches) at the village bell tower and take them into a dungeon. With two players, the host picks.
-- Four notches: Quick Marks (red marks go off sooner), More Elites (elites in combat rooms too), Less Healing (less healing from cleared rooms and boss orbs), Boss Echo (where a boss strikes, it strikes again).
-- The notches you pick make a letter. Beat a boss to light it, and get gold the first time in that dungeon. A lit letter stays lit even if your character dies.
-- Legendary weapons: the Act 2 Knotter now has Ottor's Snow Hook Harpoon, and the Lamplighter has Ferryman's Pole Lamp.
-- Bag reminder: if you have new gear and have never equipped any, the rest room right before the boss tells you to open your bag.
-- Smith window: fixed English text that was cut off, and wrong articles (a, an).
-- The village screen draws a little faster.
+- Seven Legendary weapons: if you started with your class's second weapon type from the card, you can now get a Legendary too.
+- Greatblade, Home Base Greataxe: Returning Axe flies 3 m farther.
+- Bellringer, Market Day Bell Hammer: Bell Brand's tolls reach 1 m wider.
+- Typemage, Laundry Book Type Folio: your first basic attack places more letters.
+- Fencewarden, Snow Shovel Shield and Spear: Spear Push hits 0.6 m wider on each side.
+- Gapwalker, Far Bank Rope Crossbow: your basic attacks fly 4 m farther.
+- Knotter, Lost Bucket Hook and Rope: Knot Underfoot lashes 1.2 m wider.
+- Lamplighter, Latecomer's Hand Lamp: Scatter Embers goes farther.
+- The Act 1 greataxe and bell hammer drop from Bram, Falk and Grumbach.
+- The Act 1 type folio drops from Falk and Grumbach.
+- The four Act 2 weapons drop from the Act 2 bosses.
+- Snow Hook Harpoon: the width of its sweep is now clear on screen.
+- Phones: fixed village names overlapping other text on small screens.
+- Phones: fixed overlapping text on the victory screen on small screens.
