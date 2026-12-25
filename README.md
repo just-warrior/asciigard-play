@@ -14,7 +14,7 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 
 파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. [바로 하기]와 파일은 저장이 따로라서, 하던 캐릭터가 서로 이어지지 않습니다.
 
-지금 버전: 1막 `0.0.0-1e6d8443` (2026-12-26 06:57) · 2막 `0.0.0-a2-3d689fb3` · 3막 `0.0.0-a3-cbdb6011`
+지금 버전: 1막 `0.0.0-a72833e8` (2026-12-26 08:14) · 2막 `0.0.0-a2-caa64709` · 3막 `0.0.0-a3-319f4c84`
 
 ### 게임 진행 방법
 
@@ -126,20 +126,16 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### 이번에 바뀐 것
 
-- 전설 무기 일곱: 카드의 둘째 무기 종류로 시작한 사람도 이제 전설 무기를 받습니다.
-- 대검사의 술래 자리 큰도끼: 돌아오는 도끼가 3 m 더 멀리 날아갔다 옵니다.
-- 종지기의 장날 종망치: 종 씌우기의 종이 1 m 더 넓게 울립니다.
-- 활자술사의 빨래 장부 활자첩: 첫 기본 공격이 글자를 더 많이 깝니다.
-- 울타리지기의 눈삽 방패와 창: 창살 밀기가 좌우로 0.6 m씩 더 넓게 밉니다.
-- 틈새꾼의 건너편 밧줄 석궁: 기본 공격이 4 m 더 멀리 날아갑니다.
-- 매듭꾼의 두레박 갈고리 밧줄: 발밑 매듭이 1.2 m 더 넓게 후려칩니다.
-- 등불지기의 마중 손등불: 불씨 뿌리기가 더 멀리 나갑니다.
-- 1막의 큰도끼와 종망치는 브람, 팔크, 그룸바크가 줍니다.
-- 1막의 활자첩은 팔크와 그룸바크가 줍니다.
-- 2막의 넷은 2막의 보스들이 줍니다.
-- 눈닻 작살: 쓸어 오는 폭이 화면에서 또렷하게 보입니다.
-- 휴대폰: 작은 화면에서 마을 이름이 다른 글과 겹치던 것을 고쳤습니다.
-- 휴대폰: 작은 화면에서 이긴 화면의 글이 겹치던 것을 고쳤습니다.
+- 둘이 할 때 보스가 대체로 더 어려워졌습니다. 장비가 강해진 뒤로 보스 여럿이 혼자 할 때보다 둘이 할 때 더 쉬웠습니다.
+- 둘이 할 때 모든 보스의 체력이 18% 늘었습니다. 혼자 할 때는 그대로입니다.
+- 대신 볼마르는 둘이 할 때 너무 어려웠기 때문에, 회복 구슬이 체력을 두 배로 채워 줘서 전보다 쉬워졌습니다.
+- 브람, 팔크, 이젤, 한드릭도 둘이 할 때 회복 구슬이 체력을 조금 더 채워 줍니다.
+- 마그다와 오토르는 둘이 할 때 회복 구슬이 체력을 조금 덜 채워 줍니다.
+- 빨래 장부 활자첩: 빛과 이름이 머리 위가 아니라 책 위에 보입니다.
+- 다른 전설 무기들도 빛과 이름이 무기에 더 가까이 붙습니다.
+- 대장장이: 전설 무기를 받으면 결과 창에 그 무기의 특별한 효과도 나옵니다.
+- 이긴 화면: 처음 보는 유물의 설명을 레벨 카드 안내가 가리지 않습니다.
+- 휴대폰: 게임을 영어로 할 때 작은 화면의 가방에서 장비 이름의 끝이 잘리던 것을 고쳤습니다.
 
 ## English
 
@@ -153,7 +149,7 @@ You can play in Korean or English. Change it on the title screen or in the setti
 
 If you want the game as a file, download it, unzip it and double-click `asciigard.html`. The browser version and the file save separately, so characters do not move between them.
 
-Current version: Act 1 `0.0.0-1e6d8443` (2026-12-26 06:57) · Act 2 `0.0.0-a2-3d689fb3` · Act 3 `0.0.0-a3-cbdb6011`
+Current version: Act 1 `0.0.0-a72833e8` (2026-12-26 08:14) · Act 2 `0.0.0-a2-caa64709` · Act 3 `0.0.0-a3-319f4c84`
 
 ### How the game goes
 
@@ -265,17 +261,13 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### What's new
 
-- Seven Legendary weapons: if you started with your class's second weapon type from the card, you can now get a Legendary too.
-- Greatblade, Home Base Greataxe: Returning Axe flies 3 m farther.
-- Bellringer, Market Day Bell Hammer: Bell Brand's tolls reach 1 m wider.
-- Typemage, Laundry Book Type Folio: your first basic attack places more letters.
-- Fencewarden, Snow Shovel Shield and Spear: Spear Push hits 0.6 m wider on each side.
-- Gapwalker, Far Bank Rope Crossbow: your basic attacks fly 4 m farther.
-- Knotter, Lost Bucket Hook and Rope: Knot Underfoot lashes 1.2 m wider.
-- Lamplighter, Latecomer's Hand Lamp: Scatter Embers goes farther.
-- The Act 1 greataxe and bell hammer drop from Bram, Falk and Grumbach.
-- The Act 1 type folio drops from Falk and Grumbach.
-- The four Act 2 weapons drop from the Act 2 bosses.
-- Snow Hook Harpoon: the width of its sweep is now clear on screen.
-- Phones: fixed village names overlapping other text on small screens.
-- Phones: fixed overlapping text on the victory screen on small screens.
+- Most bosses are harder with two players. Since gear got stronger, several bosses had become easier with a friend than alone.
+- With two players, every boss has 18% more health. Nothing changes when you play alone.
+- Volmar is the exception. He was too hard for two players, so healing orbs in that fight now restore twice as much health, and the fight is easier than before.
+- With two players, healing orbs from Bram, Falk, Isel and Handrik also restore a little more health.
+- With two players, healing orbs from Magda and Ottor restore a little less health.
+- Laundry Book Type Folio: its glow and name now sit on the book, not above your head.
+- Other Legendary weapons: the glow and name stay closer to the weapon.
+- Smith: when you get a Legendary weapon, the result window now also shows its special effect.
+- Victory screen: the level-up card notice no longer covers the description of a relic you see for the first time.
+- Phones: fixed gear names being cut off in the bag on small screens when playing in English.
