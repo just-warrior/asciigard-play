@@ -78,7 +78,7 @@
       <p>Rings a bell to damage enemies and heal allies. Works solo too.</p>
       <dl>
         <dt>Resource</dt><dd><b>Resonance</b> (up to 100) Fills when you hit enemies. Fills faster when a skill hits a target that has an echo.</dd>
-        <dt>Echo</dt><dd>A mark that stays for 0.7 seconds on enemies and allies reached by a bell. Some skills are stronger if you use them in that time.</dd>
+        <dt>Echo</dt><dd>A mark that stays for 0.7 seconds on enemies and allies reached by a bell. Long Hum leaves it on enemies for 4 seconds. Some skills are stronger on a target that has it.</dd>
         <dt>Passive</dt><dd><b>Cleansing Toll</b> (Level 4) When an echo doubles your healing on an ally, it also removes bleeding, burning and slows from them.</dd>
       </dl>
       <h3>Skills</h3>
@@ -89,20 +89,20 @@
         </ul>
         <p class="slot"><kbd>E</kbd> At level 2 you pick one of three.</p>
         <ul class="kit" aria-label="Bellringer skills: E">
-          <li><p class="kit-h"><b>Great Toll</b></p><p class="how">costs 30 resonance · 6s cooldown</p><p>Damages enemies around you and heals allies. Targets with an echo take 3x damage or get 2x healing.</p></li>
-          <li><p class="kit-h"><b>Low Toll</b></p><p class="how">costs 10 resonance · 6.5s cooldown</p><p>Damages enemies around you and slows them for 3 seconds. Nearby allies take 40% less damage for 3 seconds. Leaves an echo on targets.</p></li>
-          <li><p class="kit-h"><b>Hurrying Bell</b></p><p class="how">costs 20 resonance · 7s cooldown</p><p>You ring three times while moving. Each ring damages nearby enemies and leaves an echo on them. Nearby allies move 20% faster for 2 seconds.</p></li>
+          <li><p class="kit-h"><b>Skipping Toll</b></p><p class="how">costs 30 resonance · 6s cooldown</p><p>The sound bounces four times, starting with the enemy you aim at, between enemies, allies and your placed bell. It damages enemies and heals allies. Targets with an echo take 3x damage or get 2x healing, and the sound bounces once more, up to eight times.</p></li>
+          <li><p class="kit-h"><b>Long Hum</b></p><p class="how">costs 10 resonance · 6s cooldown</p><p>Sends a low toll forward and damages enemies. The echo it leaves on them lasts 4 seconds.</p></li>
+          <li><p class="kit-h"><b>Pull the Rope</b></p><p class="how">costs 15 resonance · 4s cooldown</p><p>Your placed bell rings once right away, no matter how far it is. It deals heavy damage to enemies near the bell and leaves an echo on them. You cannot use it without a placed bell.</p></li>
         </ul>
         <p class="slot"><kbd>R</kbd> At level 3 you pick one of three.</p>
         <ul class="kit" aria-label="Bellringer skills: R">
-          <li><p class="kit-h"><b>Echo Step</b></p><p class="how">5s cooldown</p><p>Damages nearby enemies and heals allies as you quickly move away. You take no damage while moving. Targets with an echo take 3x damage or get 2x healing.</p></li>
-          <li><p class="kit-h"><b>Crossing Bell</b></p><p class="how">6s cooldown</p><p>You move quickly, then damage enemies and heal allies where you arrive. It also removes bleeding, burning and slows from allies. Targets with an echo take 3x damage or get 2x healing.</p></li>
+          <li><p class="kit-h"><b>Ride the Bell</b></p><p class="how">6s cooldown</p><p>You fly to your placed bell. Damages enemies and heals allies both where you leave and where you land. You take no damage while flying. If no bell is close enough, you fly 6 m toward your aim.</p></li>
+          <li><p class="kit-h"><b>Step on the Echo</b></p><p class="how">5s cooldown</p><p>You leap to a nearby enemy and slam it with your bell. Enemies with an echo take 3x damage. You take no damage while leaping, and 40% less damage for 1.5 seconds after the slam.</p></li>
           <li><p class="kit-h"><b>Under the Bell</b></p><p class="how">6s cooldown</p><p>You cover yourself with the bell and take 40% less damage for 2.5 seconds. When you lift it off, it damages nearby enemies and heals allies. Targets with an echo take 3x damage or get 2x healing.</p></li>
         </ul>
         <p class="slot"><kbd>T</kbd> At level 5 you pick one of two.</p>
         <ul class="kit" aria-label="Bellringer skills: T">
           <li><p class="kit-h"><b>Three Calls</b></p><p class="how">costs 60 resonance · 24s cooldown</p><p>You ring three loud tolls. Each one damages enemies and heals allies in a large area. The third also revives fallen allies.</p></li>
-          <li><p class="kit-h"><b>Stilling Bell</b></p><p class="how">costs 60 resonance · 22s cooldown</p><p>Damages enemies in a large area and stuns them for 1 second. Leaves an echo on targets.</p></li>
+          <li><p class="kit-h"><b>Ring Wild</b></p><p class="how">costs 60 resonance · 24s cooldown</p><p>Your placed bell rings eight times in a row over 3 seconds. Each ring damages enemies near the bell and leaves an echo on them. Without a placed bell, it rings where you stand.</p></li>
         </ul>
         <p class="slot"><kbd>Right click</kbd> You have this from the start.</p>
         <ul class="kit" aria-label="Bellringer skills: Right click">
@@ -131,29 +131,29 @@
       <h3>Skills</h3>
         <p class="slot"><kbd>Q</kbd> You have this from the start. It depends on the weapon in your hands.</p>
         <ul class="kit" aria-label="Typemage skills: Q">
-          <li><p class="kit-h"><b>Set the Line</b></p><p class="how">with the type staff · 5s cooldown</p><p>Damages enemies at the cursor and places five letters in a row. Enemies standing on letters are slowed.</p></li>
-          <li><p class="kit-h"><b>Gather Type</b></p><p class="how">with the type folio · 5s cooldown</p><p>Pulls the letters you placed to the cursor and damages enemies there. Set off one of the gathered letters and the rest explode too.</p></li>
+          <li><p class="kit-h"><b>Set the Line</b></p><p class="how">with the type staff · 5s cooldown</p><p>Damages enemies where you aim and places five letters in a row. Enemies standing on letters are slowed.</p></li>
+          <li><p class="kit-h"><b>Gather Type</b></p><p class="how">with the type folio · 5s cooldown</p><p>Pulls the letters you placed to where you aim and damages enemies there. Set off one of the gathered letters and the rest explode too.</p></li>
         </ul>
         <p class="slot"><kbd>E</kbd> At level 2 you pick one of three.</p>
         <ul class="kit" aria-label="Typemage skills: E">
-          <li><p class="kit-h"><b>Read Along</b></p><p class="how">6s cooldown</p><p>Damages enemies at the cursor, then explodes the letters you placed around it one by one, in the order you placed them. Later letters deal more damage.</p></li>
+          <li><p class="kit-h"><b>Read Along</b></p><p class="how">6s cooldown</p><p>Damages enemies where you aim, then explodes the letters you placed around it one by one, in the order you placed them. Later letters deal more damage.</p></li>
           <li><p class="kit-h"><b>Underline</b></p><p class="how">4.5s cooldown</p><p>Draws a long line in front of you and damages enemies it touches. Every letter the line touches explodes.</p></li>
-          <li><p class="kit-h"><b>Trip Letters</b></p><p class="how">9s cooldown</p><p>Damages one enemy near the cursor and marks it. For 6 seconds, your letters explode by themselves when that enemy steps on them.</p></li>
+          <li><p class="kit-h"><b>Trip Letters</b></p><p class="how">9s cooldown</p><p>Damages one enemy near your aim and marks it. For 6 seconds, your letters explode by themselves when that enemy steps on them.</p></li>
         </ul>
         <p class="slot"><kbd>R</kbd> At level 3 you pick one of three.</p>
         <ul class="kit" aria-label="Typemage skills: R">
-          <li><p class="kit-h"><b>Write the Path</b></p><p class="how">6s cooldown</p><p>You dash toward the cursor and leave six letters in a row along your path. You take no damage while dashing.</p></li>
-          <li><p class="kit-h"><b>Between the Lines</b></p><p class="how">7s cooldown</p><p>Damages nearby enemies, explodes your letters close to you and slips you toward the cursor. You take no damage while moving. After that, enemies cannot target you for 0.9 seconds.</p></li>
-          <li><p class="kit-h"><b>Bring Along</b></p><p class="how">6s cooldown</p><p>You leap to the cursor and damage enemies there. The letters you placed come with you and settle where you land. You take no damage while leaping.</p></li>
+          <li><p class="kit-h"><b>Write the Path</b></p><p class="how">6s cooldown</p><p>You dash toward your aim and leave six letters in a row along your path. You take no damage while dashing.</p></li>
+          <li><p class="kit-h"><b>Between the Lines</b></p><p class="how">7s cooldown</p><p>Damages nearby enemies, explodes your letters close to you and slips you toward your aim. You take no damage while moving. After that, enemies cannot target you for 0.9 seconds.</p></li>
+          <li><p class="kit-h"><b>Bring Along</b></p><p class="how">6s cooldown</p><p>You leap to where you aim and damage enemies there. The letters you placed come with you and settle where you land. You take no damage while leaping.</p></li>
         </ul>
         <p class="slot"><kbd>T</kbd> At level 5 you pick one of two.</p>
         <ul class="kit" aria-label="Typemage skills: T">
-          <li><p class="kit-h"><b>Full Press</b></p><p class="how">22s cooldown</p><p>Deals heavy damage at the cursor and explodes every letter you have on the ground, twice.</p></li>
-          <li><p class="kit-h"><b>Fly, Letters</b></p><p class="how">20s cooldown</p><p>Deals heavy damage to one enemy near the cursor. Every letter you have on the ground flies into that enemy, and each one deals more damage.</p></li>
+          <li><p class="kit-h"><b>Full Press</b></p><p class="how">22s cooldown</p><p>Deals heavy damage where you aim and explodes every letter you have on the ground, twice.</p></li>
+          <li><p class="kit-h"><b>Fly, Letters</b></p><p class="how">20s cooldown</p><p>Deals heavy damage to one enemy near your aim. Every letter you have on the ground flies into that enemy, and each one deals more damage.</p></li>
         </ul>
         <p class="slot"><kbd>Right click</kbd> You have this from the start.</p>
         <ul class="kit" aria-label="Typemage skills: Right click">
-          <li><p class="kit-h"><b>Bracket</b></p><p class="how">costs 2 type · 15s cooldown</p><p>Damages enemies at the cursor and stops them from moving for 2.5 seconds. They can still attack, so stay out of reach. The 2 type this skill costs come back only over time.</p></li>
+          <li><p class="kit-h"><b>Bracket</b></p><p class="how">costs 2 type · 15s cooldown</p><p>Damages enemies where you aim and stops them from moving for 2.5 seconds. They can still attack, so stay out of reach. The 2 type this skill costs come back only over time.</p></li>
         </ul>
       <h3>Traits</h3>
       <ul class="paths">

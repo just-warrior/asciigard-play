@@ -12,7 +12,7 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 
 파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. [바로 하기]와 파일은 저장이 따로라서, 하던 캐릭터가 서로 이어지지 않습니다.
 
-지금 버전: 1막 `0.0.0-6a7bf760` (2026-12-25 13:43) · 2막 `0.0.0-a2-41b451b7` · 3막 `0.0.0-a3-7f44bdc1`
+지금 버전: 1막 `0.0.0-f4bde96f` (2026-12-25 14:38) · 2막 `0.0.0-a2-9f035f1b` · 3막 `0.0.0-a3-950386e3`
 
 ### 게임 진행 방법
 
@@ -108,16 +108,20 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 **세 막이 모두 새 파일입니다.** 함께 할 친구도 새 파일을 받거나 페이지를 새로 고쳐야 합니다. 하던 캐릭터는 그대로 이어집니다.
 
-- 세 막 모두: 보스 앞 쉼터의 선반에서 금화로 살 수 있는 것이 둘 늘었습니다. 쉼터에 한 번 갈 때 둘 가운데 하나만 살 수 있습니다
-  - 마른 빵(금화 600): 체력이 40% 아래로 내려가면 한 번, 최대 체력의 20%를 회복합니다. 다음 보스를 잡으면 사라집니다
-  - 한 줄 더(금화 2,400): 끼고 있는 장비 하나에 옵션 한 줄이 더 붙습니다. 어느 장비에 무엇이 붙는지는 사기 전에 보입니다
-- 3막: 마그다의 사슬에 묶이면 어떻게 푸는지 알려 주는 말이 바로 뜹니다. 전에는 2.5초 늦게 떴습니다
-- 휴대폰과 작은 창: 글이 서로 겹쳐 안 읽히던 곳을 고쳤습니다
-  - 스킬의 남은 시간이 방의 안내나 요나의 말에 덮이지 않습니다
-  - 아주 작은 창에서 직업 카드의 긴 설명이 끝까지 보입니다
-- 울타리지기: 말뚝 벽 세우기, 사방 막기, 나라의 울타리가 몇 초 남았는지 화면에 나옵니다
-- 등불지기: 놓은 불이 없을 때 대신 꺼지기를 누르면 "놓인 불 없음"이라고 뜹니다
-- 울타리지기, 등불지기, 틈새꾼: 뜻이 헷갈리던 스킬 설명 여덟 개를 고쳤습니다. 하는 일은 그대로입니다
+- 1막과 3막: 종지기의 새 스킬이 여섯 개 생겼습니다. 쓰던 옛 스킬은 비슷한 새 스킬로 바뀌어 있습니다. 이제 일곱 직업의 스킬이 모두 새것입니다
+  - 여운: 종소리에 맞은 대상에게 잠깐 남는 표시입니다. 여운이 남은 대상에게는 몇몇 스킬이 더 세집니다
+  - E 키
+    - 튕기는 종소리: 종소리가 적, 아군, 걸어 둔 종 사이를 네 번 튑니다. 적은 다치고 아군은 회복합니다
+    - 종 당겨 울리기: 걸어 둔 종을 멀리서도 바로 크게 울립니다. 종이 없으면 못 씁니다
+    - 오래 남는 소리: 앞의 적을 칩니다. 맞은 적에게 여운이 4초 남습니다
+  - R 키
+    - 종 옮겨 타기: 걸어 둔 종으로 날아갑니다. 떠난 자리와 내린 자리의 적은 다치고 아군은 회복합니다
+    - 여운 밟기: 겨눈 적에게 뛰어가 내려칩니다. 여운이 남은 적이면 피해가 3배입니다
+  - T 키
+    - 쉬지 않는 종: 걸어 둔 종이 3초 동안 여덟 번 울립니다. 종이 없으면 내가 선 자리에서 울립니다
+- 활자술사: 휴대폰에서도 스킬 설명이 "커서"라고 하던 것을 "겨눈 곳"으로 고쳤습니다
+- 종지기의 특성 "마지막 한 모금": 전에는 혼자 하면 아무 일도 없었습니다. 이제 세 번째 기본 공격이 적을 맞히면 나도 체력을 조금 회복합니다
+- 2막: 얼어붙은 나루에서 방과 정예를 이겨도 금화가 안 나오던 것을 고쳤습니다
 
 ## English
 
@@ -129,7 +133,7 @@ Play on a PC in Chrome or Edge, or on a phone in Chrome or Safari. Open Play now
 
 If you want the game as a file, download it, unzip it and double-click `asciigard.html`. The browser version and the file save separately, so characters do not move between them.
 
-Current version: Act 1 `0.0.0-6a7bf760` (2026-12-25 13:43) · Act 2 `0.0.0-a2-41b451b7` · Act 3 `0.0.0-a3-7f44bdc1`
+Current version: Act 1 `0.0.0-f4bde96f` (2026-12-25 14:38) · Act 2 `0.0.0-a2-9f035f1b` · Act 3 `0.0.0-a3-950386e3`
 
 ### How the game goes
 
@@ -225,13 +229,17 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 **All three acts are new files.** Friends who play with you need the new file too, or need to reload the page. Your characters carry over.
 
-- All acts: the shelf in the rest room before a boss sells two new things for gold. You can buy only one of the two each time you visit
-  - Dry Bread (600 gold): the first time your health drops below 40%, you get back 20% of your max health. It is gone once you beat the next boss
-  - One More Line (2,400 gold): adds one more bonus to a piece of gear you are wearing. You see which piece and which bonus before you pay
-- Act 3: when Magda ties you with a chain, the hint on how to get free now shows right away. It used to come 2.5 seconds late
-- Phones and small windows: we fixed text that covered other text
-  - Room messages and Yona's hints no longer cover how long your skills have left
-  - In very small windows, long class cards now show their full text
-- Fencewarden: the screen now shows how many seconds are left on Raise Wall, All-Round and Land Fence
-- Lamplighter: if you use Burn for Me with no lamps placed, the game now tells you there are none
-- Fencewarden, Lamplighter and Gapwalker: we rewrote eight confusing skill descriptions. The skills work the same
+- Acts 1 and 3: the Bellringer has six new skills. If you had an old one, it is now a similar new one. All seven classes now have their new skills
+  - Echo: a mark your bell leaves for a moment on whoever it reaches. Some skills are stronger on a target with an echo
+  - E key
+    - Skipping Toll: the toll bounces four times between enemies, allies and your placed bell. It damages enemies and heals allies
+    - Pull the Rope: rings your placed bell right away, hard, from any distance. You need a bell placed
+    - Long Hum: hits enemies ahead and leaves an echo on them for 4 seconds
+  - R key
+    - Ride the Bell: you fly to your placed bell. Where you leave and where you land, enemies take damage and allies heal
+    - Step on the Echo: you leap to the enemy you aim at and slam it. An enemy with an echo takes triple damage
+  - T key
+    - Ring Wild: your placed bell rings eight times in 3 seconds. With no bell placed, it rings where you stand
+- Typemage: skill descriptions no longer say "cursor" on phones
+- Bellringer trait "Last Sip": it used to do nothing when you played alone. Now, when your third basic attack hits an enemy, you heal a little too
+- Act 2: rooms and elites in the second dungeon now drop gold. They gave none before
