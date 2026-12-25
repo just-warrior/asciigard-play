@@ -14,7 +14,7 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 
 파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. [바로 하기]와 파일은 저장이 따로라서, 하던 캐릭터가 서로 이어지지 않습니다.
 
-지금 버전: 1막 `0.0.0-da37ca4e` (2026-12-26 04:32) · 2막 `0.0.0-a2-80f1eece` · 3막 `0.0.0-a3-10e07bdf`
+지금 버전: 1막 `0.0.0-89a13e6b` (2026-12-26 05:56) · 2막 `0.0.0-a2-10ceae3d` · 3막 `0.0.0-a3-cbdb6011`
 
 ### 게임 진행 방법
 
@@ -29,6 +29,17 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 7. **3막**: 문 닫은 광산입니다. 2막의 마지막 보스를 잡으면 링크를 받습니다. 1막과 2막의 직업 일곱 가운데 셋이 카드로 나옵니다.
 8. **막을 넘어갈 때**: 던전에서 찾은 이름(캐릭터에 붙이는 추가 능력), 비석에 고른 기록, 금화는 다음 막으로 가져갑니다. 기록은 막의 마지막 보스를 잡은 뒤 마을 비석에서 그 보스를 무엇이라고 적을지 고르는 것입니다. 한 번 고르면 바꿀 수 없고, 비석의 글과 마을 사람의 말이 달라집니다. 이름과 달리 능력은 붙지 않습니다. 캐릭터는 새로 고릅니다. 레벨, 장비, 스킬은 가져가지 않습니다. 함께 하기에서는 방장이 다음 막으로 가면 친구도 함께 갑니다.
 9. **쓰러짐과 죽음**: 체력이 다하면 쓰러집니다. 혼자 할 때는 던전마다 한 번 자동으로 되살아납니다. 그 뒤에 또 쓰러지면 죽습니다. 둘이 할 때는 친구가 곁에서 일으켜 줍니다. 둘 다 쓰러지면 둘 다 죽습니다. 죽으면 그 캐릭터의 레벨, 장비, 스킬이 사라집니다. 새 캐릭터를 골라 그 막의 첫 던전부터 다시 합니다. 던전에서 찾은 이름과 금화는 남습니다.
+
+### 글자판: 더 어려운 판
+
+마을 '여백'의 종탑에서 글자판을 열면 더 어려운 규칙(홈) 넷 가운데 원하는 것을 골라 던전에 갈 수 있습니다. 글자판은 그 막의 마지막 보스를 이긴 적이 있으면 열립니다.
+
+- 빠른 붉은 자리: 붉은 자리가 더 빨리 터집니다.
+- 늘어난 정예: 전투 방에도 정예(더 센 적)가 나옵니다.
+- 줄어든 치유: 방을 비워도 체력이 조금만 차고, 보스의 치유 구슬이 절반만 나옵니다.
+- 보스의 메아리: 보스가 때린 자리가 잠시 뒤 한 번 더 터집니다.
+
+고른 홈에 따라 글자 하나가 정해집니다. 그대로 보스를 이기면 그 글자에 불이 켜지고, 그 던전에서 처음이면 금화를 받습니다. 켜진 불은 캐릭터가 죽어도 꺼지지 않습니다. 둘이 할 때는 방장이 고르고, 이기면 두 사람 모두 불이 켜집니다.
 
 ### 장비와 대장장이
 
@@ -115,13 +126,13 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### 이번에 바뀐 것
 
-- 장비: 등급(노말, 레어, 에픽, 전설)이 하나 오를 때 늘어나는 피해, 체력, 치명타 확률이 전보다 훨씬 커졌습니다.
-- 장비: 레어 무기는 초록, 에픽 무기는 보라로 빛납니다. 전설 무기는 가장 밝게 빛나고 무기에 제 이름이 적혀 있으며, 들고 있으면 스킬 색도 바뀝니다.
-- 대장장이: 모든 던전의 셋째 방에 대장장이 토바가 있습니다. 같은 등급의 장비 둘을 주면 하나를 돌려받습니다. 등급은 오를 수도, 그대로일 수도, 내려갈 수도 있습니다. 던전 한 판에 세 번까지 됩니다.
-- 던전의 싸움 방에서 장비가 하나가 아니라 둘 나옵니다.
-- 친구와 하기: 친구가 대장장이에게서 전설 장비를 얻으면 내 화면에도 알림이 뜹니다.
-- 휴대폰: 친구와 할 때 뜨는 창이 잘려 [함께 가기] 단추가 안 보이던 것을 고쳤습니다.
-- 보스: 장비가 세진 만큼 보스의 체력도 올랐습니다. 장비를 바꿔 끼지 않으면 막의 뒤쪽 보스가 버겁습니다.
+- 글자판: 막의 마지막 보스를 이긴 적이 있으면 마을 종탑에서 더 어려운 규칙(홈)을 골라 던전에 갈 수 있습니다. 둘이 할 때는 방장이 고릅니다.
+- 홈 넷: 빠른 붉은 자리(붉은 자리가 더 빨리 터짐), 늘어난 정예(전투 방에도 정예), 줄어든 치유(방 회복과 보스의 치유 구슬이 줄어듦), 보스의 메아리(보스가 때린 자리가 한 번 더 터짐).
+- 고른 홈에 따라 글자가 정해집니다. 보스를 이기면 그 글자에 불이 켜지고 그 던전에서 처음이면 금화를 받습니다. 불은 캐릭터가 죽어도 꺼지지 않습니다.
+- 전설 무기: 2막의 매듭꾼에게 '오토르의 눈닻 작살', 등불지기에게 '나루지기의 등불 장대'가 생겼습니다.
+- 가방 안내: 새 장비를 얻고 한 번도 끼지 않았으면, 보스 바로 앞 쉼터에서 가방을 열라고 알려 줍니다.
+- 대장장이 창: 영어 글이 잘리던 것과 틀린 관사(a, an)를 고쳤습니다.
+- 마을 화면을 그리는 속도가 조금 빨라졌습니다.
 
 ## English
 
@@ -135,7 +146,7 @@ You can play in Korean or English. Change it on the title screen or in the setti
 
 If you want the game as a file, download it, unzip it and double-click `asciigard.html`. The browser version and the file save separately, so characters do not move between them.
 
-Current version: Act 1 `0.0.0-da37ca4e` (2026-12-26 04:32) · Act 2 `0.0.0-a2-80f1eece` · Act 3 `0.0.0-a3-10e07bdf`
+Current version: Act 1 `0.0.0-89a13e6b` (2026-12-26 05:56) · Act 2 `0.0.0-a2-10ceae3d` · Act 3 `0.0.0-a3-cbdb6011`
 
 ### How the game goes
 
@@ -150,6 +161,17 @@ It is a free action RPG seen from above. You pick a character, enter dungeons, f
 7. **Act 3**: a closed mine. You get the link when you beat the last boss of Act 2. Three of the seven classes from Acts 1 and 2 come up as cards.
 8. **Moving to the next act**: you keep the names you found in dungeons (extra abilities for your character), the records you chose at the stone, and your gold. A record is what you choose to write about an act's last boss at the village stone after you beat it. You cannot change it later, and it changes the words on the stone and what villagers say. Unlike a name, it gives no ability. You pick a new character. Levels, gear and skills do not carry over. When the host goes on to the next act, the friend goes too.
 9. **Falling and death**: When your health runs out, you fall. Playing alone, you get up again on your own once per dungeon, and if you fall again after that, you die. Playing with a friend, your friend can get you up. If you both fall, you both die. When you die, you lose that character's levels, gear and skills. You pick a new character and start again from the first dungeon of that act. You keep your gold and the names you found.
+
+### Letter Board: harder runs
+
+At the bell tower in the village, open the Letter Board to take any of four harder rules (notches) into a dungeon. The board opens once you have beaten the last boss of that act.
+
+- Quick Marks: red marks go off sooner.
+- More Elites: elites (stronger enemies) appear in combat rooms too.
+- Less Healing: clearing a room heals very little, and bosses drop half as many healing orbs.
+- Boss Echo: where a boss strikes, it strikes again a moment later.
+
+The notches you pick make one letter. Beat a boss with them and that letter lights up, and the first time in that dungeon you also get gold. A lit letter stays lit even if your character dies. With two players, the host picks, and the letter lights up for both of you.
 
 ### Gear and the smith
 
@@ -236,10 +258,10 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### What's new
 
-- Gear: going up one grade (Normal, Rare, Epic, Legendary) now adds much more damage, health or critical chance than before.
-- Gear: Rare weapons glow green and Epic weapons glow purple. A Legendary weapon glows the brightest, has its name written on it, and changes the color of your skills while you hold it.
-- Smith: Tova the smith is now in the third room of every dungeon. Hand over two pieces of the same grade and you get one back. Its grade can go up, stay the same or go down. You can do this three times per dungeon run.
-- Fight rooms in dungeons now drop two pieces of gear instead of one.
-- Playing with a friend: when your friend gets a Legendary from the smith, you see a notice too.
-- Phone: the box shown while you play with a friend was cut off and hid the [Go together] button. It now fits.
-- Bosses: boss health went up along with gear power. If you never change your gear, the later bosses of an act will be tough.
+- Letter Board: once you have beaten the last boss of an act, you can pick harder rules (notches) at the village bell tower and take them into a dungeon. With two players, the host picks.
+- Four notches: Quick Marks (red marks go off sooner), More Elites (elites in combat rooms too), Less Healing (less healing from cleared rooms and boss orbs), Boss Echo (where a boss strikes, it strikes again).
+- The notches you pick make a letter. Beat a boss to light it, and get gold the first time in that dungeon. A lit letter stays lit even if your character dies.
+- Legendary weapons: the Act 2 Knotter now has Ottor's Snow Hook Harpoon, and the Lamplighter has Ferryman's Pole Lamp.
+- Bag reminder: if you have new gear and have never equipped any, the rest room right before the boss tells you to open your bag.
+- Smith window: fixed English text that was cut off, and wrong articles (a, an).
+- The village screen draws a little faster.
