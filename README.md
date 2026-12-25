@@ -14,7 +14,7 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 
 파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. [바로 하기]와 파일은 저장이 따로라서, 하던 캐릭터가 서로 이어지지 않습니다.
 
-지금 버전: 1막 `0.0.0-f7cbbfe5` (2026-12-25 20:43) · 2막 `0.0.0-a2-5a775d55` · 3막 `0.0.0-a3-125c145b`
+지금 버전: 1막 `0.0.0-f7cbbfe5` (2026-12-25 21:19) · 2막 `0.0.0-a2-5a775d55` · 3막 `0.0.0-a3-125c145b`
 
 ### 게임 진행 방법
 
@@ -110,16 +110,7 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 **세 막이 모두 새 파일입니다.** 함께 할 친구도 새 파일을 받거나 페이지를 새로 고쳐야 합니다. 하던 캐릭터는 그대로 이어집니다.
 
-- 3막의 두 보스와 싸우는 법이 달라졌습니다
-  - 볼마르: 붉은 줄이 터질 때 아무도 맞지 않으면 볼마르가 다칩니다. 볼마르에게서 너무 멀리 떨어져 있으면 다치지 않습니다
-  - 마그다: 기둥을 돌아 마그다를 사슬로 감아 넘어뜨리면, 넘어질 때마다 마그다가 크게 다칩니다
-  - 대신 두 보스 모두 체력이 늘었고 공격이 더 아픕니다
-  - 두 보스를 이기기 어렵던 대검사와 틈새꾼이 전보다 할 만해졌습니다
-- 영어 화면을 다듬었습니다
-  - 휴대폰에서 보스 방에 들어갈 때 안내 글이 보스 이름을 덮던 것을 고쳤습니다
-  - 휴대폰 가방에서 긴 장비 이름이 잘리던 것을 고쳤습니다
-  - 어색한 문장 몇 개를 고쳤습니다
-- 작은 휴대폰에서 한국어 레벨업 카드의 글이 화면 밖으로 나가던 것을 고쳤습니다
+- 캐릭터의 몸을 늘 두르고 있던 빛나는 테두리를 없앴습니다. 내 캐릭터는 머리 위의 V로 찾을 수 있습니다
 
 ## English
 
@@ -133,7 +124,7 @@ You can play in Korean or English. Change it on the title screen or in the setti
 
 If you want the game as a file, download it, unzip it and double-click `asciigard.html`. The browser version and the file save separately, so characters do not move between them.
 
-Current version: Act 1 `0.0.0-f7cbbfe5` (2026-12-25 20:43) · Act 2 `0.0.0-a2-5a775d55` · Act 3 `0.0.0-a3-125c145b`
+Current version: Act 1 `0.0.0-f7cbbfe5` (2026-12-25 21:19) · Act 2 `0.0.0-a2-5a775d55` · Act 3 `0.0.0-a3-125c145b`
 
 ### How the game goes
 
@@ -229,10 +220,4 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 **All three acts are new files.** A friend who plays with you needs the new file too, or has to refresh the page. Your characters carry over.
 
-- Two Act 3 bosses play differently now
-  - Volmar: if the red lanes go off and nobody is hit, Volmar takes damage. Stay fairly close to him, or it doesn't count
-  - Magda: run around a post to wrap her in her own chain. Each time she falls over, she takes heavy damage
-  - In return, both bosses have more health and hit harder
-  - Greatblade and Gapwalker, who struggled most in these two fights, now have a better chance
-- English touch-ups: on phones, a message no longer covers the boss's name, long gear names in the bag are no longer cut off, and a few awkward sentences are fixed
-- Small phones: text on some Korean level-up cards no longer runs off the screen
+- The glowing outline that was always around characters is gone. Look for the V above your head to find yourself
