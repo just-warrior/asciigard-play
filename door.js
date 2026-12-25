@@ -164,7 +164,7 @@ const WORDS = {
       loading: ['Checking your link', 'One moment.'],
       wait: act === 3 ? ['Act 3 is not out yet', 'Act 3 is still being made. When it is out, you can play it with this same link. Save this address.']
         : ['Act 2 is not out yet', 'Act 2 is still being made. When it is out, you can play it with this same link. Save this address.'],
-      open: [`Act ${act} is ready to play`, `Double-click the downloaded asciigard-${act}.html. It runs in desktop Chrome or Edge. In-game text is Korean only for now.`],
+      open: [`Act ${act} is ready to play`, `Double-click the downloaded asciigard-${act}.html. It runs in desktop Chrome or Edge.`],
       none: ['You need a link', 'When you beat the last boss of an act, you get a link to the next one. Get it at the stone in the village of that act and open it.'],
       broken: ['The link is cut off', `Part of the address is missing or changed. Ask the person who sent it, or get it again at the ${stone}. Then paste all of it.`],
       long: ['The link is too long', `Check that no other text is attached to the address. If that is not it, get the link again at the ${stone}.`],
@@ -175,7 +175,7 @@ const WORDS = {
       names: 'Names found', records: 'Records', gold: 'Gold', nothing: 'none yet', get: `Download Act ${act}`,
       more: n => `and ${n} more`, count: n => `${n}`,
       old: ['Your browser is too old', 'iPhones need iOS 16.4 or later. Update the browser and open this address again.'],
-      openWeb: 'Press the button and the game starts in this browser. In-game text is Korean only for now.', play: 'Play here', file: 'Download the file',
+      openWeb: 'Press the button and the game starts in this browser.', play: 'Play here', file: 'Download the file',
       filenote: `For the file, double-click the downloaded asciigard-${act}.html. It runs in desktop Chrome or Edge. The file and the web keep separate saves.`,
       run: {
         opening: 'Opening the game', door: 'Check the link', none: 'There is no link. Open the link you got at the village stone.',

@@ -10,9 +10,11 @@
 
 PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바로 하기]를 누르면 설치 없이 시작합니다. 휴대폰은 가로로 돌려서 하세요. 휴대폰에서는 시험을 많이 하지 못해서 문제가 생길 수 있습니다.
 
+한국어나 영어로 합니다. 첫 화면이나 설정에서 바꿉니다. 친구와 언어가 달라도 함께 할 수 있습니다.
+
 파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. [바로 하기]와 파일은 저장이 따로라서, 하던 캐릭터가 서로 이어지지 않습니다.
 
-지금 버전: 1막 `0.0.0-fd26f456` (2026-12-25 16:44) · 2막 `0.0.0-a2-82726b95` · 3막 `0.0.0-a3-43ff391a`
+지금 버전: 1막 `0.0.0-12683ddf` (2026-12-25 18:33) · 2막 `0.0.0-a2-ec93adc8` · 3막 `0.0.0-a3-2c877af7`
 
 ### 게임 진행 방법
 
@@ -108,31 +110,34 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 **세 막이 모두 새 파일입니다.** 함께 할 친구도 새 파일을 받거나 페이지를 새로 고쳐야 합니다. 하던 캐릭터는 그대로 이어집니다.
 
-- 보스 앞 쉼터의 선반에서 두 가지를 더 바꿀 수 있습니다
-  - Q 스킬: 금화를 내면 그 직업의 다른 무기가 쓰는 Q로 바뀝니다. 예를 들어 대검을 든 대검사가 큰도끼의 돌아오는 도끼를 씁니다. 한 번 더 사면 되돌아갑니다
-  - 유물(F): 금화를 내면 가진 유물이 이 막의 다른 유물로 바뀝니다. 유물이 없으면 살 수 없습니다
-  - 이름 있는 무기 가운데 원래 Q를 강하게 하는 것은, Q를 바꾸면 그 효과가 꺼집니다. 사기 전에 창에서 알려 주고, 되돌리면 다시 켜집니다
-- 휴대폰: 친구의 방에 들어가 첫 직업 카드를 고를 때 글 아래가 잘리던 것을 고쳤습니다
-- 휴대폰에서는 선반과 가방의 글이 키 이름 대신 "첫째 스킬"이라고 적습니다
-- 홈페이지에서 English를 고르면 친구와 하는 법과 다음 막의 링크 페이지도 영어로 나옵니다. 게임 속 글의 영어는 만들고 있습니다
+- 게임을 영어로 할 수 있습니다. 첫 화면이나 설정에서 "한국어 | English"를 누르면 이름, 대사, 스킬 설명, 단추가 모두 바뀝니다
+  - 친구와 언어가 달라도 함께 할 수 있습니다. 저마다 자기가 고른 언어로 봅니다
+  - 한국어로 하던 분은 그대로 한국어로 열립니다
+- 휴대폰 화면을 고쳤습니다
+  - 작은 화면에서 친구의 방에 들어가 있으면 방 상자가 스킬 단추를 덮어, 넷째 스킬을 누르다가 방에서 나가지곤 했습니다. 이제 상자가 비켜 있고, 싸우는 중에 [나가기]를 누르면 한 번 더 묻습니다
+  - 가방에서 장비 설명의 끝이 잘리던 것과, 첫 직업 카드의 긴 글이 잘리던 것도 고쳤습니다
+- 종지기: Q를 종 씌우기로 바꾼 사람에게도 맞게 특성 "넓은 품"의 설명을 고쳤습니다
+- 팔크, 오토르, 군보르: 친구와 둘이 하면 혼자보다 쉬웠습니다. 둘이 할 때 회복 구슬이 덜 채워 주게 해서 혼자보다 조금 어렵게 맞췄습니다
 
 ## English
 
 In this world the ground, the trees and the people are all made of letters. The letters are being erased. Every night more of them fall from the names carved on the village stone. Odil, the old woman who looks after the stone, asks you to find the molds that can make the letters again. In Act 1 you go through a forest to a ruined castle. In Act 2 you climb a snowy mountain. In Act 3 you go down into a closed mine.
 
-### ▶ [Play now](https://just-warrior.github.io/asciigard-play/asciigard.html)  ·  ⬇ [Download (zip)](https://github.com/just-warrior/asciigard-play/archive/refs/heads/main.zip)
+### ▶ [Play now](https://just-warrior.github.io/asciigard-play/asciigard.html?lang=en)  ·  ⬇ [Download (zip)](https://github.com/just-warrior/asciigard-play/archive/refs/heads/main.zip)
 
-Play on a PC in Chrome or Edge, or on a phone in Chrome or Safari. Open Play now and it starts with no install. Turn the phone sideways. We have not tested it much on phones, so you may run into problems. **The text in the game is in Korean only for now.**
+Play on a PC in Chrome or Edge, or on a phone in Chrome or Safari. Open Play now and it starts with no install. Turn the phone sideways. We have not tested it much on phones, so you may run into problems.
+
+You can play in Korean or English. Change it on the title screen or in the settings. You and your friend can use different languages.
 
 If you want the game as a file, download it, unzip it and double-click `asciigard.html`. The browser version and the file save separately, so characters do not move between them.
 
-Current version: Act 1 `0.0.0-fd26f456` (2026-12-25 16:44) · Act 2 `0.0.0-a2-82726b95` · Act 3 `0.0.0-a3-43ff391a`
+Current version: Act 1 `0.0.0-12683ddf` (2026-12-25 18:33) · Act 2 `0.0.0-a2-ec93adc8` · Act 3 `0.0.0-a3-2c877af7`
 
 ### How the game goes
 
 It is a free action RPG seen from above. You pick a character, enter dungeons, fight enemies to gain levels and gear, and beat bosses. You can play alone or with one friend. All the characters and places are drawn with text characters, with no image files.
 
-1. **Start**: press [클릭하여 시작하기] (click to start) and you see three character cards. Pick one and you start in a village. The first time you play Act 1, talk to Odil by the village stone and get a bell. You need it to leave for the dungeon, and you only have to get it once. Then stand on the empty spot next to the bell tower to leave.
+1. **Start**: press [Click to start] and you see three character cards. Pick one and you start in a village. The first time you play Act 1, talk to Odil by the village stone and get a bell. You need it to leave for the dungeon, and you only have to get it once. Then stand on the empty spot next to the bell tower to leave.
 2. **Dungeon**: beat every enemy in a room to open the door to the next one. The rooms change each time you enter a dungeon.
 3. **Combat**: the ground turns red where an enemy is about to attack. Move out of the red area. When the attack is over, hit back with your skills.
 4. **Growth**: enemies give you experience, and you find gear as you go through the dungeon. When you level up, you pick one of three cards to get a new skill or ability. The rest room before a boss has a shelf where you can pay gold to swap one learned skill for another on the same key. You can also buy bread that heals you once when your health gets low, or one more bonus for a piece of gear you are wearing.
@@ -191,10 +196,10 @@ On a phone, held sideways:
 | Put on gear quickly | Double-tap it in the bag |
 | Text density | Settings, under the `{*}` button at the top left |
 | Talk to a villager | Tap them. If they are far, you walk over first |
-| Get a fallen friend up | Stand next to them and hold the [이름 부르기] (call their name) button |
+| Get a fallen friend up | Stand next to them and hold the [Call name] button |
 | Use a relic | The relic button (with the relic's picture) at the lower right |
-| Open the bag | The [가방] (bag) button at the top right. Not during a fight |
-| Swap weapon (once you pick a second one) | The [바꾸기] (swap) button |
+| Open the bag | The [Bag] button at the top right. Not during a fight |
+| Swap weapon (once you pick a second one) | The [Swap] button |
 
 - A character you play on the PC does not appear on the phone, and the other way around.
 - Screens with a lot of text, such as the bag and traits, are easier to read on a PC.
@@ -202,30 +207,28 @@ On a phone, held sideways:
 
 ### Playing with a friend
 
-1. The person who creates the room: press [친구와 함께] (with a friend), then [방 만들기] (create room), and pick a character card. In the small room box at the top right of the village, press [펼치기] (expand) and [링크 복사] (copy link), then send the link to your friend. On a phone, press [링크 보내기] (send link) instead of [링크 복사].
-2. The person who joins: open the link in a browser on a PC or a phone, type a name and press [들어가기] (join). If it is your first time, you also pick a character card.
+1. The person who creates the room: press [With a friend], then [Make a room], and pick a character card. In the small room box at the top right of the village, press [Open] and [Copy link], then send the link to your friend. On a phone, press [Share link] instead of [Copy link].
+2. The person who joins: open the link in a browser on a PC or a phone, type a name and press [Join]. If it is your first time, you also pick a character card.
 3. You can play together as soon as your friend joins. If the person who created the room closes the game window, the room is gone. Keep it open until you finish.
 
-With the downloaded file, send the code ([코드 복사], copy code) instead of a link. Your friend enters it under [친구와 함께] → [코드로 들어가기] (join with a code). You both need to be in the same act and have the same version of the game. If the versions differ, joining shows "게임 버전이 다릅니다" (the game versions differ) with both version numbers. Whoever differs from "Current version" above should download the file again or reload the page.
+With the downloaded file, send the code ([Copy code]) instead of a link. Your friend enters it under [With a friend] → [Join by code]. You both need to be in the same act and have the same version of the game. If the versions differ, joining shows "Game versions differ" with both version numbers. Whoever differs from "Current version" above should download the file again or reload the page.
 
 If either of you has a PC, create the room there. If you create it on a phone, your friend's game may stop when you turn the screen off or open another app. We have not tested playing together on phones much.
 
-When you play together you can find out each other's IP address. Only play with people you know.
+When you play together you can find out each other's IP address. Only play with people you know. If you cannot connect, read the [guide](https://just-warrior.github.io/asciigard-play/play-together.html?lang=en).
 
 ### License
 
-You may send it to friends, and you may change it and share it. When you share it, credit Asciigard contributors with this address (https://just-warrior.github.io/asciigard-play/), and say so if you changed it. Do not sell it or use it to make money.
+You may send it to friends, and you may change it and share it. When you share it, credit Asciigard contributors with this address (https://just-warrior.github.io/asciigard-play/en/), and say so if you changed it. Do not sell it or use it to make money.
 
 Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### What's new
 
-**All three acts are new files.** A friend who plays with you needs the new file too, or has to refresh the page. Your characters carry over.
+**The whole game is now in English.** Pick "English" on the title screen or in the settings: names, story, skill descriptions and buttons all change.
 
-- The shelf before each boss can swap two more things
-  - Q skill: pay gold to use the Q of your class's other weapon. A Greatblade holding the greatsword can throw the returning axe, for example. Buy again to switch back
-  - Relic (F): pay gold to turn your relic into another one from this act. You need a relic to buy this
-  - Some named weapons make their own Q stronger. That bonus turns off while your Q is swapped. The shelf warns you before you buy, and it comes back when you switch back
-- Phone: when you joined a friend's room, the bottom of the first class card was cut off. Fixed
-- Phone: the shelf and the bag now say "first skill" instead of a key name
-- The guide to playing with a friend and the pages for Acts 2 and 3 are now in English too. English for the game itself is on the way
+- All three acts are new files. A friend who plays with you needs the new file too, or has to refresh the page. Your characters carry over
+- You and your friend can use different languages. Each of you sees the game in your own
+- Phones: on small screens the room box covered a skill button in a friend's room, so tapping your fourth skill could make you leave the room. The box now stays out of the way, and Leave asks again during a fight
+- Phones: gear descriptions in the bag and long text on the first class card no longer get cut off
+- Falk, Ottor and Gunvor were easier with a friend than alone. Healing orbs now restore less in co-op, so these fights are a bit harder together
