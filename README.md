@@ -12,7 +12,7 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 
 파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. [바로 하기]와 파일은 저장이 따로라서, 하던 캐릭터가 서로 이어지지 않습니다.
 
-지금 버전: 1막 `0.0.0-26338433` (2026-12-25 08:00) · 2막 `0.0.0-a2-26c17b34` · 3막 `0.0.0-a3-7e2cb9b7`
+지금 버전: 1막 `0.0.0-5d90f63f` (2026-12-25 10:34) · 2막 `0.0.0-a2-26c17b34` · 3막 `0.0.0-a3-dd5c75ea`
 
 ### 게임 진행 방법
 
@@ -108,16 +108,15 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 **1막과 3막이 새 파일입니다.** 함께 할 친구도 새 파일을 받거나 페이지를 새로 고쳐야 합니다. 하던 캐릭터는 그대로 이어집니다. 2막은 바뀌지 않았습니다.
 
-- 1막: 던전이 셋이 됐습니다. 숲(브람) 다음에 성 밖 천막이 생겼습니다. 천막 끝의 보스는 서기 팔크입니다. 팔크를 잡으면 폐성(그룸바크)이 열립니다
-  - 팔크가 고개를 들면 앞에 빛이 생깁니다. 빛 안에서 걷거나 구르거나 때리면 발밑에 붉은 줄이 생기니 피하세요
-  - 이미 폐성에 갈 수 있던 캐릭터는 그대로 갈 수 있습니다. 천막도 함께 열립니다
-- 1막: 브람의 체력을 9,600에서 8,400으로 줄였습니다
-- 1막: 레벨 6에 필요한 경험치가 800에서 920으로, 레벨 7은 920에서 1520으로 늘었습니다. 이미 오른 레벨은 내려가지 않습니다
-- 3막: 1막에서 가져온 이름 유디트를 비석에 새길 수 있습니다
-- 3막: 등불지기의 스킬 여덟 개를 새로 만들었습니다. 쓰던 옛 스킬은 비슷한 새 스킬로 바뀌어 있습니다
-  - E: 불 잇기(놓은 불 사이에 불길이 이어져, 닿은 적은 타고 우리 편은 빨라집니다), 불가로 모으기(불마다 둘레의 적을 태우며 끌어옵니다), 대신 꺼지기(불 곁에 있던 나와 친구가 맞으면 불이 대신 꺼지고 안 다칩니다)
-  - R: 불빛 타기(다치지 않고 멀리 날아가며 길에 있는 불을 모두 받습니다), 불길 남기기(짧게 달려가고 지나온 자리가 2초 동안 탑니다), 불 붙이기(가까운 적에게 뛰어가 불을 붙입니다. 불은 곁의 적까지 태웁니다)
-  - T: 큰 불(놓은 불을 모두 모아 큰 불 하나로 만듭니다), 밤새 켜기(6초 동안 스킬이 세 배 빨리 돌아옵니다). 온 마을의 불은 그대로 있고 숫자만 바뀌었습니다
+- 1막과 3막: 활자술사의 스킬 일곱 개를 새로 만들었습니다. 쓰던 옛 스킬은 비슷한 새 스킬로 바뀌어 있습니다
+  - E: 차례로 읽기(커서 둘레의 내 글자를 깐 순서대로 터뜨립니다. 뒤에 터지는 글자일수록 셉니다), 밑줄 긋기(앞으로 긴 줄을 그어, 줄에 닿은 적을 치고 닿은 글자를 모두 터뜨립니다), 밟으면 터지기(적 하나에 표시를 합니다. 6초 동안 그 적이 밟는 글자가 저절로 터집니다)
+  - R: 길 따라 쓰기(다치지 않고 달려가며 지나온 길에 글자 여섯 개를 깝니다), 글자 데려가기(다치지 않고 뛰어가고, 둘레에 깔아 둔 글자가 내린 자리로 따라옵니다), 행간에 숨기(가까운 글자를 터뜨리며 비켜나고, 적이 0.9초 동안 나를 놓칩니다)
+  - T: 글자 날리기(깔아 둔 글자가 모두 적 하나에게 날아가 박힙니다)
+- 3막: 울타리지기의 스킬 여덟 개를 새로 만들었습니다. 쓰던 옛 스킬은 비슷한 새 스킬로 바뀌어 있습니다
+  - E: 받은 만큼(방패로 막은 피해를 모아 두었다가 앞의 적에게 그만큼 돌려줍니다), 방패 들고 치기(4초 동안 때리면서도 방패로 막습니다), 가둬 두기(모은 울타리를 모두 박아 적을 치고 2초 묶습니다. 보스는 묶이지 않습니다)
+  - R: 맞으러 가기(달려간 뒤 2.5초 동안 옆이나 뒤에서 맞아도 막습니다), 말뚝 벽 세우기(물러서며 4초 동안 벽을 세웁니다. 달려들던 적은 부딪혀 기절합니다), 비켜 막기(짧게 비켜 서고 2초 동안 덜 다칩니다. 그동안 막으면 울타리가 1개 더 생깁니다)
+  - T: 모두 받아 내기(4초 동안 어느 쪽에서 맞아도 막고, 끝나면 모은 피해를 둘레의 적 모두에게 줍니다), 줄줄이 무너뜨리기(모은 울타리를 모두 앞으로 길게 무너뜨립니다). 사방 막기는 그대로 있고, 이제 울타리 2개를 쓰며 둘레의 친구도 지켜 줍니다
+- 작은 휴대폰 화면에서 말과 안내 글이 내 캐릭터를 가리지 않게 아래로 옮겼습니다
 
 ## English
 
@@ -129,7 +128,7 @@ Play on a PC in Chrome or Edge, or on a phone in Chrome or Safari. Open Play now
 
 If you want the game as a file, download it, unzip it and double-click `asciigard.html`. The browser version and the file save separately, so characters do not move between them.
 
-Current version: Act 1 `0.0.0-26338433` (2026-12-25 08:00) · Act 2 `0.0.0-a2-26c17b34` · Act 3 `0.0.0-a3-7e2cb9b7`
+Current version: Act 1 `0.0.0-5d90f63f` (2026-12-25 10:34) · Act 2 `0.0.0-a2-26c17b34` · Act 3 `0.0.0-a3-dd5c75ea`
 
 ### How the game goes
 
@@ -225,13 +224,12 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 **Act 1 and Act 3 are new files.** Friends who play with you need the new file too, or need to reload the page. Your characters carry over. Act 2 has not changed.
 
-- Act 1: there are now three dungeons. The white tents outside the castle come after the forest (Bram). The boss at the end of the tents is Falk, a clerk. Beat Falk to open the ruined castle (Grumbark)
-  - When Falk raises his head, a light appears in front of him. If you walk, roll or attack inside it, a red line appears under your feet, so move off it
-  - Characters that could already enter the castle still can. The tents are open to them too
-- Act 1: Bram has 8,400 health instead of 9,600
-- Act 1: level 6 now takes 920 experience instead of 800, and level 7 takes 1520 instead of 920. You never lose a level you already have
-- Act 3: you can carve the name Judit, carried over from Act 1, on the stone
-- Act 3: the Lamplighter has eight new skills. If you had an old one, it is now a similar new one
-  - E: flames that join your lamps, burning enemies and speeding up your side; a pull that burns enemies near each lamp and drags them to it; and a ward that puts out a lamp instead of hurting you or a friend standing near it
-  - R: a long flight that takes no damage and catches every lamp on the way, a short dash that leaves the ground burning for 2 seconds, and a leap that sets an enemy on fire and burns those beside it
-  - T: gather all your lamps into one great fire, or have your skills come back three times as fast for 6 seconds. The old ultimate that flares every lamp is still here with new numbers
+- Acts 1 and 3: the Typemage has seven new skills. If you had an old one, it is now a similar new one
+  - E: Read Along sets off your letters near the cursor in the order you laid them, and later ones hit harder. Underline draws a long line that hits enemies and sets off every letter it touches. Trip Letters marks one enemy, and for 6 seconds the letters it steps on go off by themselves
+  - R: Write the Path is a dash that takes no damage and leaves six letters behind you. Bring Along is a leap that takes no damage, and your letters nearby follow you to where you land. Between the Lines sets off letters close to you as you slip away, and enemies lose sight of you for 0.9 seconds
+  - T: Fly, Letters sends every letter you laid into one enemy
+- Act 3: the Fencewarden has eight new skills. If you had an old one, it is now a similar new one
+  - E: Pay Back saves up the damage you block and deals it to enemies in front of you. Shield Up keeps your shield up for 4 seconds even while you attack. Pen In uses all your fences to hit enemies and hold them for 2 seconds (bosses are not held)
+  - R: Meet the Blow is a run, and for 2.5 seconds after it your shield blocks hits from every side. Raise Wall steps back and puts up a wall for 4 seconds, and enemies that charge into it are stunned. Side Guard is a short step aside that cuts the damage you take for 2 seconds, and a block in that time gives you 1 extra fence
+  - T: Take It All blocks hits from every side for 4 seconds, then deals the saved damage to every enemy around you. Topple knocks all your fences forward in a long line. All-Round is still here: it now costs 2 fences and protects friends near you too
+- On small phone screens, speech and hints now sit lower so they do not cover your character
