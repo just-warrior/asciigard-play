@@ -14,7 +14,7 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 
 파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. [바로 하기]와 파일은 저장이 따로라서, 하던 캐릭터가 서로 이어지지 않습니다.
 
-지금 버전: 1막 `0.0.0-864e0611` (2026-12-25 23:03) · 2막 `0.0.0-a2-34bb726f` · 3막 `0.0.0-a3-521a31ae`
+지금 버전: 1막 `0.0.0-864e0611` (2026-12-25 23:49) · 2막 `0.0.0-a2-34bb726f` · 3막 `0.0.0-a3-521a31ae`
 
 ### 게임 진행 방법
 
@@ -110,9 +110,10 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 **세 막이 모두 새 파일입니다.** 함께 할 친구도 새 파일을 받거나 페이지를 새로 고쳐야 합니다. 하던 캐릭터는 그대로 이어집니다.
 
-- 내 캐릭터의 머리 위에 떠 있던 V를 없앴습니다
-- 3막의 마지막 보스: 10초 동안 수레를 한 번도 못 맞히면 요나가 수레를 밀라고 알려 줍니다
-- 종지기 둘이 함께 던전에 들어가면, 서로 고치는 양이 절반이라고 화면에 한 번 알려 줍니다
+- 캐릭터를 두르던 흰 테두리를 모두 없앴습니다. 받는 피해가 줄어드는 스킬을 쓸 때마다 몇 초씩 뜨던 것입니다
+- 몸에 오래 붙어 있던 고리와 글자도 없애거나, 켜질 때 잠깐만 번쩍이게 했습니다. 친구의 발밑에 늘 있던 색 고리도 없앴습니다
+- 울타리지기가 사방을 막는 동안에는 발밑 바닥에만 낮은 고리가 보입니다
+- 받는 피해가 줄어든 동안에는 체력 옆에 "피해 감소"라고 뜹니다
 
 ## English
 
@@ -126,7 +127,7 @@ You can play in Korean or English. Change it on the title screen or in the setti
 
 If you want the game as a file, download it, unzip it and double-click `asciigard.html`. The browser version and the file save separately, so characters do not move between them.
 
-Current version: Act 1 `0.0.0-864e0611` (2026-12-25 23:03) · Act 2 `0.0.0-a2-34bb726f` · Act 3 `0.0.0-a3-521a31ae`
+Current version: Act 1 `0.0.0-864e0611` (2026-12-25 23:49) · Act 2 `0.0.0-a2-34bb726f` · Act 3 `0.0.0-a3-521a31ae`
 
 ### How the game goes
 
@@ -220,8 +221,9 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### What's new
 
-**All three acts are new files.** A friend who plays with you needs the new file too, or has to refresh the page. Your characters carry over.
+**All three acts have new files.** A friend playing with you also needs the new file, or needs to refresh the page. Your characters carry over.
 
-- The V floating above your character is gone
-- Last boss of Act 3: if no cart has hit him after 10 seconds, Yona tells you to push one into him
-- When two Bellringers enter a dungeon together, a one-time message explains that each heals half as much
+- Removed the white outline around your character. It used to show for a few seconds with every skill that lowers the damage you take
+- Rings and letters that stayed on a character's body are gone, or now flash only for a moment when they start. The colored ring that was always under your friend's feet is gone too
+- While a Fencewarden blocks on every side, only a low ring on the floor shows it
+- While you take less damage, "Guarded" shows next to your HP
