@@ -14,7 +14,7 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 
 파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. [바로 하기]와 파일은 저장이 따로라서, 하던 캐릭터가 서로 이어지지 않습니다.
 
-지금 버전: 1막 `0.0.0-864e0611` (2026-12-25 23:49) · 2막 `0.0.0-a2-34bb726f` · 3막 `0.0.0-a3-521a31ae`
+지금 버전: 1막 `0.0.0-32e123b6` (2026-12-26 01:09) · 2막 `0.0.0-a2-ebfe1587` · 3막 `0.0.0-a3-c066ed81`
 
 ### 게임 진행 방법
 
@@ -108,12 +108,10 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### 이번에 바뀐 것
 
-**세 막이 모두 새 파일입니다.** 함께 할 친구도 새 파일을 받거나 페이지를 새로 고쳐야 합니다. 하던 캐릭터는 그대로 이어집니다.
-
-- 캐릭터를 두르던 흰 테두리를 모두 없앴습니다. 받는 피해가 줄어드는 스킬을 쓸 때마다 몇 초씩 뜨던 것입니다
-- 몸에 오래 붙어 있던 고리와 글자도 없애거나, 켜질 때 잠깐만 번쩍이게 했습니다. 친구의 발밑에 늘 있던 색 고리도 없앴습니다
-- 울타리지기가 사방을 막는 동안에는 발밑 바닥에만 낮은 고리가 보입니다
-- 받는 피해가 줄어든 동안에는 체력 옆에 "피해 감소"라고 뜹니다
+- 친구와 하기: 인터넷이 막히지 않았는데도 "직접 연결을 막고 있습니다"가 뜨던 경우를 고쳤습니다.
+- 친구와 하기: 연결에 실패하면 전보다 훨씬 빨리 스스로 다시 시도합니다.
+- 친구와 하기: 그래도 안 되면 무엇을 해 보면 되는지 더 정확하게 알려 줍니다. 두 사람 모두 새 판으로 열어야 합니다.
+- 금화 선반의 마른 빵이 체력을 14%가 아니라 12% 채웁니다.
 
 ## English
 
@@ -127,7 +125,7 @@ You can play in Korean or English. Change it on the title screen or in the setti
 
 If you want the game as a file, download it, unzip it and double-click `asciigard.html`. The browser version and the file save separately, so characters do not move between them.
 
-Current version: Act 1 `0.0.0-864e0611` (2026-12-25 23:49) · Act 2 `0.0.0-a2-34bb726f` · Act 3 `0.0.0-a3-521a31ae`
+Current version: Act 1 `0.0.0-32e123b6` (2026-12-26 01:09) · Act 2 `0.0.0-a2-ebfe1587` · Act 3 `0.0.0-a3-c066ed81`
 
 ### How the game goes
 
@@ -221,9 +219,7 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### What's new
 
-**All three acts have new files.** A friend playing with you also needs the new file, or needs to refresh the page. Your characters carry over.
-
-- Removed the white outline around your character. It used to show for a few seconds with every skill that lowers the damage you take
-- Rings and letters that stayed on a character's body are gone, or now flash only for a moment when they start. The colored ring that was always under your friend's feet is gone too
-- While a Fencewarden blocks on every side, only a low ring on the floor shows it
-- While you take less damage, "Guarded" shows next to your HP
+- Playing with a friend: fixed cases where the game said your networks block a direct link when they did not.
+- Playing with a friend: if the link fails, the game tries again by itself much sooner.
+- Playing with a friend: if it still fails, the message now tells you more clearly what to try. Both players need to open the new version.
+- Dry Bread from the gold shelf now restores 12% health instead of 14%.
