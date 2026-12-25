@@ -14,7 +14,7 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 
 파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. [바로 하기]와 파일은 저장이 따로라서, 하던 캐릭터가 서로 이어지지 않습니다.
 
-지금 버전: 1막 `0.0.0-32e123b6` (2026-12-26 01:09) · 2막 `0.0.0-a2-ebfe1587` · 3막 `0.0.0-a3-c066ed81`
+지금 버전: 1막 `0.0.0-cef5a2cd` (2026-12-26 01:57) · 2막 `0.0.0-a2-b34fbcb0` · 3막 `0.0.0-a3-a767ca4b`
 
 ### 게임 진행 방법
 
@@ -108,10 +108,9 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### 이번에 바뀐 것
 
-- 친구와 하기: 인터넷이 막히지 않았는데도 "직접 연결을 막고 있습니다"가 뜨던 경우를 고쳤습니다.
-- 친구와 하기: 연결에 실패하면 전보다 훨씬 빨리 스스로 다시 시도합니다.
-- 친구와 하기: 그래도 안 되면 무엇을 해 보면 되는지 더 정확하게 알려 줍니다. 두 사람 모두 새 판으로 열어야 합니다.
-- 금화 선반의 마른 빵이 체력을 14%가 아니라 12% 채웁니다.
+- 친구와 하기: 함께 하다가 방장이 다음 막으로 가면 친구도 저절로 따라가고, 새 막에서 같은 방으로 이어집니다. 2막과 3막 모두 됩니다.
+- 친구와 하기: 친구가 먼저 다음 막으로 가려고 하면 방장에게 함께 가자고 알립니다.
+- 캐릭터가 쓰러진 뒤 새로 시작하면 "가방이 가득 차 팔았습니다"가 잘못 뜨던 것을 고쳤습니다.
 
 ## English
 
@@ -125,7 +124,7 @@ You can play in Korean or English. Change it on the title screen or in the setti
 
 If you want the game as a file, download it, unzip it and double-click `asciigard.html`. The browser version and the file save separately, so characters do not move between them.
 
-Current version: Act 1 `0.0.0-32e123b6` (2026-12-26 01:09) · Act 2 `0.0.0-a2-ebfe1587` · Act 3 `0.0.0-a3-c066ed81`
+Current version: Act 1 `0.0.0-cef5a2cd` (2026-12-26 01:57) · Act 2 `0.0.0-a2-b34fbcb0` · Act 3 `0.0.0-a3-a767ca4b`
 
 ### How the game goes
 
@@ -219,7 +218,6 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### What's new
 
-- Playing with a friend: fixed cases where the game said your networks block a direct link when they did not.
-- Playing with a friend: if the link fails, the game tries again by itself much sooner.
-- Playing with a friend: if it still fails, the message now tells you more clearly what to try. Both players need to open the new version.
-- Dry Bread from the gold shelf now restores 12% health instead of 14%.
+- Playing with a friend: when the host moves on to the next act, the friend follows and you land in the same room there. Works for Act 2 and Act 3.
+- Playing with a friend: if the friend wants to move on first, the host is asked to go together.
+- Fixed a false "bag is full, sold" message after a character fell and you started a new one.

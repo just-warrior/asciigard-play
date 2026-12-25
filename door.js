@@ -89,16 +89,16 @@ function keepLang(store, lang) {
 
 // 웹에서 연 쪽이 마지막 링크를 적어 두는 자리. 새로 고침과 즐겨찾기는 이것으로 연다
 const keptAt = act => `asciigard.door.${act}`;
-/** 웹에서 여는 쪽이 무엇으로 열지 고른다. hash는 '#<링크>', '#join=<코드>&<링크>', '#join=<코드>' 또는 '', kept는 적어 둔 것.
+/** 웹에서 여는 쪽이 무엇으로 열지 고른다. hash는 '#<링크>', '#join=<코드>&<링크>', '#join=<코드>' 또는 ''이고, 앞 막에서 방째로 넘어온 것은 join 대신 host(방장)나 with(손님)다(as로 돌려준다). kept는 적어 둔 것.
  * 실린 것이 있는 링크가 적어 둔 것을 덮고, 이름 없는 링크는 적어 둔 것이 없을 때만 쓴다. keep은 새로 적을 것(없으면 null) */
 function pick(hash, kept, act) {
-  const [, code = '', first] = /^(?:join=([^&]*)&?)?(.*)$/.exec(hash.replace(/^#/, ''));
+  const [, way, code = '', first] = /^(?:(join|host|with)=([^&]*)&?)?(.*)$/.exec(hash.replace(/^#/, '')), as = way && way !== 'join' ? { as: way } : {};
   const here = readActLink('#' + first), old = readActLink(kept ?? '');
   const mine = here.ok && here.act === act, had = old.ok && old.act === act;
-  if (mine && (here.carried || !had)) return { link: '#' + first, code, keep: '#' + first };
-  if (had) return { link: kept, code, keep: null };
+  if (mine && (here.carried || !had)) return { link: '#' + first, code, keep: '#' + first, ...as };
+  if (had) return { link: kept, code, keep: null, ...as };
   // 방 링크(#join=)에 막의 링크가 없거나 잘려 있으면 방 링크가 잘린 것이다
-  const cut = /^#?join=/.test(hash) && (here.why === 'none' || here.why === 'broken');
+  const cut = /^#?(join|host|with)=/.test(hash) && (here.why === 'none' || here.why === 'broken');
   return { why: here.ok ? 'none' : cut ? 'room' : here.why };
 }
 /** 열쇠가 다르거나 덩어리가 상했으면 던진다 */
@@ -231,7 +231,7 @@ async function run(act) {
     const game = new TextDecoder().decode(engrave(html, loadOf(got.link)));
     let saved = !got.keep;
     if (got.keep) try { localStorage.setItem(keptAt(act), got.keep); saved = true; } catch { /* 적지 못하면 주소를 그대로 둔다: 새로 고침이 된다 */ }
-    if (saved) history.replaceState(null, '', `${location.pathname}${location.search}${got.code ? `#join=${got.code}` : ''}`);
+    if (saved) history.replaceState(null, '', `${location.pathname}${location.search}${got.code ? `#${got.as ?? 'join'}=${got.code}` : ''}`);
     document.open(); document.write(game); document.close();
   } catch { say('failed'); }
 }
