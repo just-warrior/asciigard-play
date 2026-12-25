@@ -1,0 +1,341 @@
+<!doctype html>
+<!-- site-src/dex.mjs가 content/에서 만든다. 손으로 고치지 않는다. 글은 site-src의 ko.mjs, en.mjs, dex-words.mjs에 있다 -->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>장비 | Asciigard (아스키가르드)</title>
+<meta name="description" content="1막에서 나오는 장비와 옵션, 유물을 적었습니다.">
+<meta name="theme-color" content="#04050a">
+<meta property="og:title" content="장비 | Asciigard (아스키가르드)">
+<meta property="og:description" content="1막에서 나오는 장비와 옵션, 유물을 적었습니다.">
+<meta property="og:image" content="https://just-warrior.github.io/asciigard-play/og.png">
+<link rel="alternate" hreflang="en" href="en/gear.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2304050a'/%3E%3Ctext x='16' y='25' font-family='monospace' font-size='28' font-weight='bold' text-anchor='middle' fill='%23ff9a3c'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="dex dex-gear">
+<header class="dexbar">
+  <a class="back" href="./">← 처음으로</a>
+  <nav aria-label="도감의 쪽"><a href="dex.html">도감</a><a href="classes.html">직업</a><a href="foes.html">적과 보스</a><a href="gear.html" aria-current="page">장비</a></nav>
+  <a class="other" href="en/gear.html" lang="en" hreflang="en">English</a>
+</header>
+<main>
+  <h1 class="page">1막의 장비</h1>
+  <p class="note center">그림에 마우스를 올리거나 누르면 그림이 빙 돕니다. 무기는 정해진 직업만 씁니다. 옷과 장신구는 누구나 입습니다.</p>
+  <div class="finder">
+  <p class="search"><input type="search" id="q" placeholder="이름이나 설명으로 찾기" aria-label="이름이나 설명으로 찾기" autocomplete="off"></p>
+  <p class="filters" role="group" aria-label="직업"><button type="button" data-filter="cls" data-value="" aria-pressed="true">전체</button><button type="button" data-filter="cls" data-value="bellringer" aria-pressed="false">종지기</button><button type="button" data-filter="cls" data-value="greatblade" aria-pressed="false">대검사</button><button type="button" data-filter="cls" data-value="typemage" aria-pressed="false">활자술사</button></p>
+  <p class="filters" role="group" aria-label="등급"><button type="button" data-filter="grade" data-value="" aria-pressed="true">전체</button><button type="button" data-filter="grade" data-value="plain" aria-pressed="false">노말</button><button type="button" data-filter="grade" data-value="carved" aria-pressed="false">레어</button><button type="button" data-filter="grade" data-value="twice-carved" aria-pressed="false">에픽</button><button type="button" data-filter="grade" data-value="storied" aria-pressed="false">전설</button></p>
+  <p class="count" aria-live="polite" data-count="{n}개">39개</p>
+  </div>
+  <div class="grid gears">
+    <article class="entry gear plain" id="dented-bellhammer" data-slot="weapon" data-cls="bellringer" data-grade="plain">
+      <canvas data-art="GEAR:dented-bellhammer" data-mode="hover" tabindex="0" role="img" aria-label="우그러진 종망치"></canvas>
+      <p class="tags"><span class="grade">노말</span><span>종망치</span><span>종지기</span></p>
+      <h2>우그러진 종망치</h2>
+      <p class="flavor">종을 하도 쳐서 머리가 우그러졌다.</p>
+    </article>
+    <article class="entry gear carved" id="schoolyard-bellhammer" data-slot="weapon" data-cls="bellringer" data-grade="carved">
+      <canvas data-art="GEAR:schoolyard-bellhammer" data-mode="hover" tabindex="0" role="img" aria-label="배움터 종망치"></canvas>
+      <p class="tags"><span class="grade">레어</span><span>종망치</span><span>종지기</span></p>
+      <h2>배움터 종망치</h2>
+      <p class="flavor">치고 나면 아이들이 먼저 뛰어나갔다.</p>
+      <p class="stats">피해 +1%</p>
+    </article>
+    <article class="entry gear twice-carved" id="wellside-bellhammer" data-slot="weapon" data-cls="bellringer" data-grade="twice-carved">
+      <canvas data-art="GEAR:wellside-bellhammer" data-mode="hover" tabindex="0" role="img" aria-label="우물가 종망치"></canvas>
+      <p class="tags"><span class="grade">에픽</span><span>종망치</span><span>종지기</span></p>
+      <h2>우물가 종망치</h2>
+      <p class="flavor">불이 났을 때만 쳤다. 자루에 손자국이 겹쳐 있다.</p>
+      <p class="stats">피해 +2%</p>
+    </article>
+    <article class="entry gear plain" id="notched-greataxe" data-slot="weapon" data-cls="greatblade" data-grade="plain">
+      <canvas data-art="GEAR:notched-greataxe" data-mode="hover" tabindex="0" role="img" aria-label="이 빠진 큰도끼"></canvas>
+      <p class="tags"><span class="grade">노말</span><span>큰도끼</span><span>대검사</span></p>
+      <h2>이 빠진 큰도끼</h2>
+      <p class="flavor">장작보다 덤불을 많이 팼다.</p>
+    </article>
+    <article class="entry gear carved" id="woodshed-greataxe" data-slot="weapon" data-cls="greatblade" data-grade="carved">
+      <canvas data-art="GEAR:woodshed-greataxe" data-mode="hover" tabindex="0" role="img" aria-label="장작광의 큰도끼"></canvas>
+      <p class="tags"><span class="grade">레어</span><span>큰도끼</span><span>대검사</span></p>
+      <h2>장작광의 큰도끼</h2>
+      <p class="flavor">겨울마다 장작을 패려고 날을 갈던 도끼다.</p>
+      <p class="stats">피해 +1%</p>
+    </article>
+    <article class="entry gear twice-carved" id="ford-greataxe" data-slot="weapon" data-cls="greatblade" data-grade="twice-carved">
+      <canvas data-art="GEAR:ford-greataxe" data-mode="hover" tabindex="0" role="img" aria-label="다리목의 큰도끼"></canvas>
+      <p class="tags"><span class="grade">에픽</span><span>큰도끼</span><span>대검사</span></p>
+      <h2>다리목의 큰도끼</h2>
+      <p class="flavor">다리를 끊으려던 도끼다. 건널 사람이 남아 못 끊었다.</p>
+      <p class="stats">피해 +2%</p>
+    </article>
+    <article class="entry gear plain" id="chipped-greatsword" data-slot="weapon" data-cls="greatblade" data-grade="plain">
+      <canvas data-art="GEAR:chipped-greatsword" data-mode="hover" tabindex="0" role="img" aria-label="이 빠진 대검"></canvas>
+      <p class="tags"><span class="grade">노말</span><span>대검</span><span>대검사</span></p>
+      <h2>이 빠진 대검</h2>
+      <p class="flavor">지워진 땅에서 나올 때 들고 있던 칼이다.</p>
+    </article>
+    <article class="entry gear carved" id="mason-greatsword" data-slot="weapon" data-cls="greatblade" data-grade="carved">
+      <canvas data-art="GEAR:mason-greatsword" data-mode="hover" tabindex="0" role="img" aria-label="석공의 대검"></canvas>
+      <p class="tags"><span class="grade">레어</span><span>대검</span><span>대검사</span></p>
+      <h2>석공의 대검</h2>
+      <p class="flavor">날로 돌을 떴다. 이가 고르게 나간 것이 솜씨다.</p>
+      <p class="stats">피해 +1%</p>
+    </article>
+    <article class="entry gear carved" id="watchman-greatsword" data-slot="weapon" data-cls="greatblade" data-grade="carved">
+      <canvas data-art="GEAR:watchman-greatsword" data-mode="hover" tabindex="0" role="img" aria-label="파수병의 대검"></canvas>
+      <p class="tags"><span class="grade">레어</span><span>대검</span><span>대검사</span></p>
+      <h2>파수병의 대검</h2>
+      <p class="flavor">파수병이 오래 쥐고 있어 손잡이가 닳았다.</p>
+      <p class="stats">피해 +1%</p>
+    </article>
+    <article class="entry gear twice-carved" id="rampart-greatsword" data-slot="weapon" data-cls="greatblade" data-grade="twice-carved">
+      <canvas data-art="GEAR:rampart-greatsword" data-mode="hover" tabindex="0" role="img" aria-label="성벽의 대검"></canvas>
+      <p class="tags"><span class="grade">에픽</span><span>대검</span><span>대검사</span></p>
+      <h2>성벽의 대검</h2>
+      <p class="flavor">벽이 무너지던 날, 기둥 대신 꽂혀 있었다.</p>
+      <p class="stats">피해 +2%</p>
+    </article>
+    <article class="entry gear twice-carved" id="wedding-greatsword" data-slot="weapon" data-cls="greatblade" data-grade="twice-carved">
+      <canvas data-art="GEAR:wedding-greatsword" data-mode="hover" tabindex="0" role="img" aria-label="혼례의 대검"></canvas>
+      <p class="tags"><span class="grade">에픽</span><span>대검</span><span>대검사</span></p>
+      <h2>혼례의 대검</h2>
+      <p class="flavor">춤출 때 들던 칼이다. 날을 세운 적이 없다.</p>
+      <p class="stats">피해 +2%</p>
+    </article>
+    <article class="entry gear storied" id="pruning-greatsword" data-slot="weapon" data-cls="greatblade" data-grade="storied">
+      <canvas data-art="GEAR:pruning-greatsword" data-mode="hover" tabindex="0" role="img" aria-label="브람의 가지치기 대검"></canvas>
+      <p class="tags"><span class="grade">전설</span><span>대검</span><span>대검사</span></p>
+      <h2>브람의 가지치기 대검</h2>
+      <p class="flavor">웃자란 것만 쳤다. 밑동은 건드리지 않았다.</p>
+      <p class="stats">피해 +3%</p>
+      <p class="effect">모아 베기가 0.4 m 더 넓게 닿습니다.</p>
+    </article>
+    <article class="entry gear storied" id="spine-crusher" data-slot="weapon" data-cls="greatblade" data-grade="storied">
+      <canvas data-art="GEAR:spine-crusher" data-mode="hover" tabindex="0" role="img" aria-label="트롤왕의 척추 분쇄자"></canvas>
+      <p class="tags"><span class="grade">전설</span><span>대검</span><span>대검사</span></p>
+      <h2>트롤왕의 척추 분쇄자</h2>
+      <p class="flavor">성문을 잠그던 빗장으로 만든 대검이다.</p>
+      <p class="stats">피해 +3%</p>
+      <p class="effect">구르면 출발한 자리에 빗장이 떨어져 적을 친다.</p>
+    </article>
+    <article class="entry gear plain" id="cracked-handbell" data-slot="weapon" data-cls="bellringer" data-grade="plain">
+      <canvas data-art="GEAR:cracked-handbell" data-mode="hover" tabindex="0" role="img" aria-label="금 간 손종"></canvas>
+      <p class="tags"><span class="grade">노말</span><span>손종</span><span>종지기</span></p>
+      <h2>금 간 손종</h2>
+      <p class="flavor">금이 가서 한 번 치면 두 번 울린다.</p>
+    </article>
+    <article class="entry gear carved" id="stable-handbell" data-slot="weapon" data-cls="bellringer" data-grade="carved">
+      <canvas data-art="GEAR:stable-handbell" data-mode="hover" tabindex="0" role="img" aria-label="마구간 종"></canvas>
+      <p class="tags"><span class="grade">레어</span><span>손종</span><span>종지기</span></p>
+      <h2>마구간 종</h2>
+      <p class="flavor">이 소리에 말 아홉 마리가 고개를 들었다.</p>
+      <p class="stats">피해 +1%</p>
+    </article>
+    <article class="entry gear carved" id="supper-handbell" data-slot="weapon" data-cls="bellringer" data-grade="carved">
+      <canvas data-art="GEAR:supper-handbell" data-mode="hover" tabindex="0" role="img" aria-label="식당 종"></canvas>
+      <p class="tags"><span class="grade">레어</span><span>손종</span><span>종지기</span></p>
+      <h2>식당 종</h2>
+      <p class="flavor">밥때를 알리던 종. 때가 되면 저절로 떨린다.</p>
+      <p class="stats">피해 +1%</p>
+    </article>
+    <article class="entry gear twice-carved" id="doorway-handbell" data-slot="weapon" data-cls="bellringer" data-grade="twice-carved">
+      <canvas data-art="GEAR:doorway-handbell" data-mode="hover" tabindex="0" role="img" aria-label="문간의 종"></canvas>
+      <p class="tags"><span class="grade">에픽</span><span>손종</span><span>종지기</span></p>
+      <h2>문간의 종</h2>
+      <p class="flavor">손님이 오면 치는 종이다. 스무 해 동안 안 울렸다.</p>
+      <p class="stats">피해 +2%</p>
+    </article>
+    <article class="entry gear storied" id="dusk-handbell" data-slot="weapon" data-cls="bellringer" data-grade="storied">
+      <canvas data-art="GEAR:dusk-handbell" data-mode="hover" tabindex="0" role="img" aria-label="브람의 저녁 종"></canvas>
+      <p class="tags"><span class="grade">전설</span><span>손종</span><span>종지기</span></p>
+      <h2>브람의 저녁 종</h2>
+      <p class="flavor">해가 지면 숲에서 나오라고 흔들던 종이다.</p>
+      <p class="stats">피해 +3%</p>
+      <p class="effect">튕기는 종소리가 1.5 m 더 멀리 튑니다.</p>
+    </article>
+    <article class="entry gear storied" id="marta-handbell" data-slot="weapon" data-cls="bellringer" data-grade="storied">
+      <canvas data-art="GEAR:marta-handbell" data-mode="hover" tabindex="0" role="img" aria-label="마르타의 밥종"></canvas>
+      <p class="tags"><span class="grade">전설</span><span>손종</span><span>종지기</span></p>
+      <h2>마르타의 밥종</h2>
+      <p class="flavor">그릇을 하나 더 놓는 날은 한 번 더 울렸다.</p>
+      <p class="stats">피해 +3%</p>
+      <p class="effect">걸어 두는 종이 한 번 더 울린다.</p>
+    </article>
+    <article class="entry gear plain" id="worn-typefolio" data-slot="weapon" data-cls="typemage" data-grade="plain">
+      <canvas data-art="GEAR:worn-typefolio" data-mode="hover" tabindex="0" role="img" aria-label="헐거운 활자첩"></canvas>
+      <p class="tags"><span class="grade">노말</span><span>활자첩</span><span>활자술사</span></p>
+      <h2>헐거운 활자첩</h2>
+      <p class="flavor">접으면 글자끼리 부딪쳐 잘그락거린다.</p>
+    </article>
+    <article class="entry gear carved" id="mill-typefolio" data-slot="weapon" data-cls="typemage" data-grade="carved">
+      <canvas data-art="GEAR:mill-typefolio" data-mode="hover" tabindex="0" role="img" aria-label="방앗간 활자첩"></canvas>
+      <p class="tags"><span class="grade">레어</span><span>활자첩</span><span>활자술사</span></p>
+      <h2>방앗간 활자첩</h2>
+      <p class="flavor">누구네 밀인지 자루마다 찍었다.</p>
+      <p class="stats">피해 +1%</p>
+    </article>
+    <article class="entry gear twice-carved" id="rollcall-typefolio" data-slot="weapon" data-cls="typemage" data-grade="twice-carved">
+      <canvas data-art="GEAR:rollcall-typefolio" data-mode="hover" tabindex="0" role="img" aria-label="아침 명단 활자첩"></canvas>
+      <p class="tags"><span class="grade">에픽</span><span>활자첩</span><span>활자술사</span></p>
+      <h2>아침 명단 활자첩</h2>
+      <p class="flavor">아침마다 부르던 사람들의 명단이다.</p>
+      <p class="stats">피해 +2%</p>
+    </article>
+    <article class="entry gear plain" id="worn-typestaff" data-slot="weapon" data-cls="typemage" data-grade="plain">
+      <canvas data-art="GEAR:worn-typestaff" data-mode="hover" tabindex="0" role="img" aria-label="닳은 활자 지팡이"></canvas>
+      <p class="tags"><span class="grade">노말</span><span>활자 지팡이</span><span>활자술사</span></p>
+      <h2>닳은 활자 지팡이</h2>
+      <p class="flavor">셋째 활자만 거꾸로 꽂혀 있다. 빠지지 않는다.</p>
+    </article>
+    <article class="entry gear carved" id="nameplate-typestaff" data-slot="weapon" data-cls="typemage" data-grade="carved">
+      <canvas data-art="GEAR:nameplate-typestaff" data-mode="hover" tabindex="0" role="img" aria-label="명패 지팡이"></canvas>
+      <p class="tags"><span class="grade">레어</span><span>활자 지팡이</span><span>활자술사</span></p>
+      <h2>명패 지팡이</h2>
+      <p class="flavor">문마다 이름을 찍어 달았다. 한 문만 비었다.</p>
+      <p class="stats">피해 +1%</p>
+    </article>
+    <article class="entry gear twice-carved" id="frame-typestaff" data-slot="weapon" data-cls="typemage" data-grade="twice-carved">
+      <canvas data-art="GEAR:frame-typestaff" data-mode="hover" tabindex="0" role="img" aria-label="액자 지팡이"></canvas>
+      <p class="tags"><span class="grade">에픽</span><span>활자 지팡이</span><span>활자술사</span></p>
+      <h2>액자 지팡이</h2>
+      <p class="flavor">초상화 밑에 이름을 찍던 지팡이다.</p>
+      <p class="stats">피해 +2%</p>
+    </article>
+    <article class="entry gear storied" id="tine-typestaff" data-slot="weapon" data-cls="typemage" data-grade="storied">
+      <canvas data-art="GEAR:tine-typestaff" data-mode="hover" tabindex="0" role="img" aria-label="티네의 빵 도장"></canvas>
+      <p class="tags"><span class="grade">전설</span><span>활자 지팡이</span><span>활자술사</span></p>
+      <h2>티네의 빵 도장</h2>
+      <p class="flavor">식은 빵에도 찍었다. 누구 몫인지 알아보게.</p>
+      <p class="stats">피해 +3%</p>
+      <p class="effect">글자가 터질 때 따라 터지는 거리가 1 m 늘어납니다.</p>
+    </article>
+    <article class="entry gear plain" id="quilted-coat" data-slot="body" data-cls="all" data-grade="plain">
+      <canvas data-art="GEAR:quilted-coat" data-mode="hover" tabindex="0" role="img" aria-label="누빈 웃옷"></canvas>
+      <p class="tags"><span class="grade">노말</span><span>몸</span><span>누구나</span></p>
+      <h2>누빈 웃옷</h2>
+      <p class="flavor">안쪽에 이름표를 꿰맬 자리가 있다. 비어 있다.</p>
+    </article>
+    <article class="entry gear carved" id="folded-mail" data-slot="body" data-cls="all" data-grade="carved">
+      <canvas data-art="GEAR:folded-mail" data-mode="hover" tabindex="0" role="img" aria-label="개켜 둔 사슬옷"></canvas>
+      <p class="tags"><span class="grade">레어</span><span>몸</span><span>누구나</span></p>
+      <h2>개켜 둔 사슬옷</h2>
+      <p class="flavor">누가 깨끗이 개켜 둔 사슬옷이다.</p>
+      <p class="stats">체력 +10</p>
+    </article>
+    <article class="entry gear carved" id="grass-cape" data-slot="body" data-cls="all" data-grade="carved">
+      <canvas data-art="GEAR:grass-cape" data-mode="hover" tabindex="0" role="img" aria-label="풀을 엮은 덧옷"></canvas>
+      <p class="tags"><span class="grade">레어</span><span>몸</span><span>누구나</span></p>
+      <h2>풀을 엮은 덧옷</h2>
+      <p class="flavor">엎드리면 풀밭과 똑같았다. 무릎만 해졌다.</p>
+      <p class="stats">체력 +10</p>
+    </article>
+    <article class="entry gear carved" id="oven-apron" data-slot="body" data-cls="all" data-grade="carved">
+      <canvas data-art="GEAR:oven-apron" data-mode="hover" tabindex="0" role="img" aria-label="화덕지기의 앞치마"></canvas>
+      <p class="tags"><span class="grade">레어</span><span>몸</span><span>누구나</span></p>
+      <h2>화덕지기의 앞치마</h2>
+      <p class="flavor">탄 자국은 모두 앞쪽이다. 등 뒤에 누가 있었다.</p>
+      <p class="stats">체력 +10</p>
+    </article>
+    <article class="entry gear twice-carved" id="inked-plate" data-slot="body" data-cls="all" data-grade="twice-carved">
+      <canvas data-art="GEAR:inked-plate" data-mode="hover" tabindex="0" role="img" aria-label="얼룩진 흰 갑옷"></canvas>
+      <p class="tags"><span class="grade">에픽</span><span>몸</span><span>누구나</span></p>
+      <h2>얼룩진 흰 갑옷</h2>
+      <p class="flavor">흰 갑옷에 붉은 잉크가 묻었다.</p>
+      <p class="stats">체력 +20</p>
+    </article>
+    <article class="entry gear twice-carved" id="leaning-coat" data-slot="body" data-cls="all" data-grade="twice-carved">
+      <canvas data-art="GEAR:leaning-coat" data-mode="hover" tabindex="0" role="img" aria-label="성벽지기의 덧옷"></canvas>
+      <p class="tags"><span class="grade">에픽</span><span>몸</span><span>누구나</span></p>
+      <h2>성벽지기의 덧옷</h2>
+      <p class="flavor">등판만 해졌다. 늘 벽에 기대 있었다.</p>
+      <p class="stats">체력 +20</p>
+    </article>
+    <article class="entry gear storied" id="clerk-coat" data-slot="body" data-cls="all" data-grade="storied">
+      <canvas data-art="GEAR:clerk-coat" data-mode="hover" tabindex="0" role="img" aria-label="서기의 외투"></canvas>
+      <p class="tags"><span class="grade">전설</span><span>몸</span><span>누구나</span></p>
+      <h2>서기의 외투</h2>
+      <p class="flavor">교대를 기다리며 밤마다 입던 옷이다. 오른쪽 팔꿈치만 닳았다.</p>
+      <p class="stats">체력 +20</p>
+      <p class="effect">맞으면 R의 남은 쿨타임이 1.5초 줄어든다.</p>
+    </article>
+    <article class="entry gear carved" id="milk-tooth-pouch" data-slot="trinket" data-cls="all" data-grade="carved">
+      <canvas data-art="GEAR:milk-tooth-pouch" data-mode="hover" tabindex="0" role="img" aria-label="젖니 주머니"></canvas>
+      <p class="tags"><span class="grade">레어</span><span>장신구</span><span>누구나</span></p>
+      <h2>젖니 주머니</h2>
+      <p class="flavor">젖니 여섯 개. 지붕에 던져 주기로 한 것이다.</p>
+    </article>
+    <article class="entry gear carved" id="peg-necklace" data-slot="trinket" data-cls="all" data-grade="carved">
+      <canvas data-art="GEAR:peg-necklace" data-mode="hover" tabindex="0" role="img" aria-label="빨래집게 목걸이"></canvas>
+      <p class="tags"><span class="grade">레어</span><span>장신구</span><span>누구나</span></p>
+      <h2>빨래집게 목걸이</h2>
+      <p class="flavor">아이가 만들어 어른에게 걸어 준 물건이다.</p>
+    </article>
+    <article class="entry gear twice-carved" id="kitchen-key" data-slot="trinket" data-cls="all" data-grade="twice-carved">
+      <canvas data-art="GEAR:kitchen-key" data-mode="hover" tabindex="0" role="img" aria-label="부엌 열쇠"></canvas>
+      <p class="tags"><span class="grade">에픽</span><span>장신구</span><span>누구나</span></p>
+      <h2>부엌 열쇠</h2>
+      <p class="flavor">성에서 매일 열린 부엌문의 열쇠다.</p>
+    </article>
+    <article class="entry gear twice-carved" id="knotted-string" data-slot="trinket" data-cls="all" data-grade="twice-carved">
+      <canvas data-art="GEAR:knotted-string" data-mode="hover" tabindex="0" role="img" aria-label="매듭 진 노끈"></canvas>
+      <p class="tags"><span class="grade">에픽</span><span>장신구</span><span>누구나</span></p>
+      <h2>매듭 진 노끈</h2>
+      <p class="flavor">낮게 매여 있었다. 잡고 가면 돌아올 수 있다.</p>
+    </article>
+    <article class="entry gear storied" id="bif-blindfold" data-slot="trinket" data-cls="all" data-grade="storied">
+      <canvas data-art="GEAR:bif-blindfold" data-mode="hover" tabindex="0" role="img" aria-label="꼬마 비프의 술래 띠"></canvas>
+      <p class="tags"><span class="grade">전설</span><span>장신구</span><span>누구나</span></p>
+      <h2>꼬마 비프의 술래 띠</h2>
+      <p class="flavor">술래는 늘 문지기였다. 한 번도 못 찾았다.</p>
+      <p class="effect">구르기가 0.8 m 더 간다.</p>
+    </article>
+    <article class="entry gear storied" id="dry-nib-necklace" data-slot="trinket" data-cls="all" data-grade="storied">
+      <canvas data-art="GEAR:dry-nib-necklace" data-mode="hover" tabindex="0" role="img" aria-label="마른 펜촉 목걸이"></canvas>
+      <p class="tags"><span class="grade">전설</span><span>장신구</span><span>누구나</span></p>
+      <h2>마른 펜촉 목걸이</h2>
+      <p class="flavor">잉크가 다 떨어진 뒤에도 쥐고 있던 펜의 촉이다.</p>
+      <p class="effect">구르고 2초 안의 첫 기본 공격이 마지막 공격이 된다.</p>
+    </article>
+  </div>
+  <p class="none" hidden>맞는 장비가 없습니다.</p>
+  <section class="band" aria-labelledby="h-affixes">
+    <h2 id="h-affixes">옵션</h2>
+    <p class="center">레어부터 장비에 옵션이 붙습니다. 옵션의 숫자는 장비가 떨어질 때 정해집니다.</p>
+    <table class="keys affixes">
+      <thead><tr><th>옵션</th><th></th><th>붙는 칸</th></tr></thead>
+      <tbody>
+      <tr><th scope="row">이름 부르는</th><td>동료를 일으키는 시간 -15~30%</td><td>몸, 장신구</td></tr>
+      <tr><th scope="row">문지기의</th><td>구른 뒤 잠깐 받는 피해 -8~15%</td><td>몸</td></tr>
+      <tr><th scope="row">묵직한</th><td>피해 +1~2%</td><td>무기</td></tr>
+      <tr><th scope="row">빈틈 찾는</th><td>치명타 확률 +1~1.5%</td><td>무기, 장신구</td></tr>
+      <tr><th scope="row">보살피는</th><td>종 회복량 +20~50%</td><td>종지기 무기</td></tr>
+      <tr><th scope="row">재촉하는</th><td>E R 쿨타임 -2~4%</td><td>무기, 몸, 장신구</td></tr>
+      <tr><th scope="row">숨 틔우는</th><td>피하면 자원 +2~6</td><td>몸, 장신구</td></tr>
+      <tr><th scope="row">마침표 찍는</th><td>화상·둔화·기절한 적에게 세 번째 공격 +10~20% (대검사: 대지 가르기 화상 더 오래)</td><td>무기</td></tr>
+      <tr><th scope="row">든든한</th><td>최대 체력 +10~20</td><td>몸</td></tr>
+      <tr><th scope="row">가뿐한</th><td>구르기 쿨타임 -5~12%</td><td>몸, 장신구</td></tr>
+      <tr><th scope="row">앙갚음하는</th><td>맞으면 분노 +0.5~1</td><td>대검사 무기</td></tr>
+      <tr><th scope="row">털어 내는</th><td>구르면 출혈·둔화 해제, 구를 때 무적 +0.015~0.025초</td><td>몸, 장신구</td></tr>
+      <tr><th scope="row">널리 닿는</th><td>Q 범위: 대검사 +25~62.5%, 종지기 +8~18%, 활자술사 +16~36%</td><td>무기</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="band center" aria-labelledby="h-items">
+    <h2 id="h-items">유물과 물약</h2>
+    <p>던전에서 얻습니다. 유물은 F를 눌러 쓰고, 한 번 쓰면 없어집니다.</p>
+    <ul class="paths mods items">
+      <li><kbd>F</kbd> <b>덤불 씨앗</b><span>6초 동안 덤불을 만든다. 안의 적은 이동하지 못하고 피해를 40% 더 받는다. 한 번 쓰면 사라진다.</span></li>
+      <li><b>치유 물약</b><span>주우면 체력을 7% 회복합니다.</span></li>
+      <li><kbd>F</kbd> <b>마지막 출석부</b><span>바닥의 빨간 공격 표시를 모두 없애고 적을 잠깐 멈춘다. 한 번 쓰면 사라진다.</span></li>
+      <li><kbd>F</kbd> <b>식지 않은 저녁</b><span>나와 아군의 체력을 60% 회복하고 쓰러진 아군을 일으킨다. 한 번 쓰면 사라진다.</span></li>
+    </ul>
+  </section>
+  <p class="note center">2막과 3막의 적과 장비는 앞 막을 깬 뒤에 만납니다.</p>
+  <p class="acts"><a class="btn go" href="asciigard.html" target="_blank" rel="noopener">바로 하기</a></p>
+</main>
+<script src="dex-gear.js"></script>
+<script src="dex.js"></script>
+</body>
+</html>

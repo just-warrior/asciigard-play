@@ -62,6 +62,7 @@ h2::before,h2::after{font:15px var(--mono);color:var(--line);vertical-align:3px;
 .card .kit kbd{min-width:2em;padding:0 6px;font-size:13px}
 .card .kit .how{font-size:12.5px;color:var(--dim);margin:1px 0 2px}
 .center{text-align:center}
+.todex{margin:24px 0 0}.todex .btn{font-size:17px}
 table.keys{margin:0 auto;border-collapse:collapse;max-width:720px;width:100%}
 .keys th,.keys td{border-bottom:1px solid #26231a;padding:10px 8px;vertical-align:middle;text-align:left}
 .keys th{width:1%;white-space:nowrap;padding-right:18px;font-weight:normal}
@@ -87,7 +88,9 @@ footer{max-width:1000px;margin:56px auto 0;padding:22px 18px 40px;border-top:1px
   body{font-size:16px}
   .cover{padding-top:52px;min-height:660px}
   .sub{font-size:14px}
-  .acts{flex-wrap:nowrap;gap:14px}
+  .acts{gap:12px}
+  .cover .acts .go{flex-basis:100%;max-width:372px}
+  .todex .btn{flex:none;max-width:none}
   .btn{flex:1 1 0;min-width:0;max-width:180px;font-size:18px;padding:11px 6px}
   h2::before,h2::after{content:" = "}
   .keys th{padding-right:8px;white-space:normal}
@@ -144,4 +147,94 @@ html.og .tag{display:none}
   .show{position:static}
   .show canvas{height:340px}
   .paths{grid-template-columns:1fr}
+}
+
+/* 도감 (site-src/dex.mjs) */
+.dexbar{display:flex;align-items:center;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;padding:12px 16px;border-bottom:1px solid #1d1b14}
+.dexbar nav{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;order:0}
+.dexbar a{font-weight:bold;font-size:15px;text-decoration:none;color:var(--ink);border:1px solid var(--line);padding:4px 12px}
+.dexbar a:hover{border-color:var(--gold);color:var(--gold)}
+.dexbar a[aria-current=page]{border-color:var(--gold);color:var(--gold);background:#1a160c}
+.dex .page{padding-top:28px}
+.dex main>.note{padding:0 16px}
+.dex main>.acts{margin:40px 0 0;padding-bottom:40px}
+.dex canvas{display:block}
+.tags{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin:6px 0 0;font-size:12.5px;line-height:1.4}
+.tags span{border:1px solid var(--line);padding:1px 8px;color:var(--dim)}
+.tags .rank.boss{border-color:var(--fire);color:var(--fire);font-weight:bold}
+
+/* 첫 쪽의 고르는 곳 */
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1000px;margin:26px auto 0;padding:0 18px}
+.tile{display:flex;flex-direction:column;align-items:center;text-align:center;text-decoration:none;color:var(--ink);background:radial-gradient(closest-side,#171a2b,#0b0d15);border:1px solid var(--line);outline:1px solid #241f14;outline-offset:3px;padding:16px 14px}
+.tile:hover{border-color:var(--gold);outline-color:var(--gold)}
+.tile canvas{width:100%;height:260px;object-fit:contain}
+.tile b{font-size:22px;color:#fff;margin-top:8px}
+.tile span{font-size:14.5px;color:var(--dim)}
+.tile em{font-style:normal;font-weight:bold;color:var(--gold);margin-top:8px}
+
+/* 직업 고르기 */
+.pick{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:1100px;margin:14px auto 0;padding:0 12px}
+.pick a{width:140px;display:flex;flex-direction:column;align-items:center;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);padding:8px 4px}
+.pick a:hover{border-color:var(--gold)}
+.pick a[aria-current=true]{border-color:var(--gold);background:#1a160c;outline:1px solid var(--gold);outline-offset:2px}
+.pick canvas{width:100%;height:120px;object-fit:contain}
+.pick b{font-size:15px}.pick small{font-size:11.5px;color:var(--dim)}
+html.js .klass:not(.chosen){display:none}
+.dex .klass{margin-top:18px}
+.dex .klass:nth-of-type(even) .show{order:0}
+.dex .about .tags{justify-content:flex-start;margin:0 0 4px}
+.drag{margin:0 0 10px;font-size:12.5px;color:var(--dim)}
+
+/* 거르는 단추와 찾는 칸 */
+.filters{display:flex;justify-content:center;flex-wrap:wrap;gap:6px;margin:12px auto 0;padding:0 12px;max-width:1100px}
+.filters button{font:bold 14px var(--text);color:var(--ink);background:#0b0d15;border:1px solid var(--line);padding:5px 12px;cursor:pointer}
+.filters button[aria-pressed=true]{border-color:var(--gold);color:var(--gold);background:#1a160c}
+.search{text-align:center;margin:12px 0 0;padding:0 12px}
+.search input{font:16px var(--text);color:var(--ink);background:#0b0d15;border:1px solid var(--line);padding:7px 12px;width:min(420px,100%)}
+.count,.none{text-align:center;color:var(--dim);font-size:14px;margin:10px 0 0}
+[hidden]{display:none!important}
+
+/* 적과 장비의 칸 */
+.grid{display:grid;gap:18px;max-width:1140px;margin:22px auto 0;padding:0 16px}
+.foes{grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
+.gears{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.entry{background:var(--card);border:1px solid var(--line);outline:1px solid #241f14;outline-offset:3px;padding:12px 14px 16px;scroll-margin-top:10px}
+.entry.boss{border-color:#7a4a1e}
+.entry.storied{border-color:#8a6a20}
+.entry canvas{width:100%;object-fit:contain;cursor:pointer;background:radial-gradient(closest-side,#171a2b,transparent)}
+.foe canvas{height:250px}.gear canvas{height:200px}
+.entry h2{margin:6px 0 2px;font-size:20px;color:#fff}
+.entry h2::before,.entry h2::after{content:none}
+.entry h3{margin:10px 0 2px;font-size:14px;color:var(--fire);text-align:left}
+.entry .hp,.entry .flavor{margin:0;font-size:14px;color:var(--dim);text-align:center}
+.entry .flavor{margin-top:4px}
+.entry .stats{margin:8px 0 0;text-align:center;font-weight:bold;color:var(--gold);font-size:15px}
+.entry .effect{margin:6px 0 0;text-align:center;font-size:15px}
+.gear .grade{color:var(--ink)}.gear.twice-carved .grade,.gear.storied .grade{color:var(--gold);border-color:var(--gold)}
+.attacks{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.attacks li{border:1px solid #5a2a22;padding:3px 9px;font-size:14px;text-align:center;line-height:1.35}
+.attacks small{display:block;font-size:11.5px;color:var(--dim)}
+.tips{margin:0;padding:0 0 0 18px;font-size:14.5px;line-height:1.55}
+.tips li{margin:2px 0}
+.mods{grid-template-columns:repeat(auto-fit,minmax(220px,1fr));max-width:40em;margin:12px auto 0}
+.band .paths{max-width:1000px}
+.band .mods:not(.items){grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+.mods small{display:block;margin-top:4px;font-size:12px;color:var(--dim)}
+.affixes{margin-top:8px;font-size:15px}
+.affixes th{color:#fff}
+
+@media (max-width:760px){
+  .tiles{grid-template-columns:1fr;max-width:380px}
+  .tile canvas{height:200px}
+  .pick a{width:calc(25% - 7px);min-width:78px}
+  .pick canvas{height:80px}
+  .pick b{font-size:13px}.pick small{font-size:10px}
+  .foes{grid-template-columns:minmax(0,1fr);max-width:420px}
+  .gears{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:0 10px}
+  .gear{padding:8px 8px 12px}
+  .gear canvas{height:150px}
+  .gear h2{font-size:16px}.gear .flavor,.gear .effect{font-size:13.5px}
+  .dexbar nav{order:3;width:100%}
+  .dexbar{padding:8px 10px}
+  .dexbar a{font-size:14px;padding:3px 10px}
 }

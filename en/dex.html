@@ -1,0 +1,46 @@
+<!doctype html>
+<!-- site-src/dex.mjs가 content/에서 만든다. 손으로 고치지 않는다. 글은 site-src의 ko.mjs, en.mjs, dex-words.mjs에 있다 -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Codex | Asciigard</title>
+<meta name="description" content="Look up the skills and weapons of all seven classes, and the enemies, bosses and gear of Act 1.">
+<meta name="theme-color" content="#04050a">
+<meta property="og:title" content="Codex | Asciigard">
+<meta property="og:description" content="Look up the skills and weapons of all seven classes, and the enemies, bosses and gear of Act 1.">
+<meta property="og:image" content="https://just-warrior.github.io/asciigard-play/og.png">
+<link rel="alternate" hreflang="ko" href="../dex.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2304050a'/%3E%3Ctext x='16' y='25' font-family='monospace' font-size='28' font-weight='bold' text-anchor='middle' fill='%23ff9a3c'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="dex dex-dex">
+<header class="dexbar">
+  <a class="back" href="./">← Home</a>
+  <nav aria-label="Codex pages"><a href="dex.html" aria-current="page">Codex</a><a href="classes.html">Classes</a><a href="foes.html">Enemies and bosses</a><a href="gear.html">Gear</a></nav>
+  <a class="other" href="../dex.html" lang="ko" hreflang="ko">한국어</a>
+</header>
+<main>
+  <h1 class="page">Codex</h1>
+  <p class="note center">Look up classes, enemies, bosses and gear. The pictures are the same letter art you see in the game.</p>
+  <div class="tiles">
+    <a class="tile" href="classes.html">
+      <canvas data-art="CLASSES:greatblade-0" data-mode="spin" aria-hidden="true"></canvas>
+      <b>Classes</b><span>7 classes · 81 skills</span><em>Open →</em>
+    </a>
+    <a class="tile" href="foes.html">
+      <canvas data-art="FOES:grumbach" data-mode="breathe" aria-hidden="true"></canvas>
+      <b>Enemies and bosses</b><span>6 enemies · 3 bosses</span><em>Open →</em>
+    </a>
+    <a class="tile" href="gear.html">
+      <canvas data-art="GEAR:spine-crusher" data-mode="spin" aria-hidden="true"></canvas>
+      <b>Gear</b><span>39 items · 13 affixes</span><em>Open →</em>
+    </a>
+  </div>
+  <p class="note center">You meet the enemies and gear of Acts 2 and 3 after you finish the act before.</p>
+  <p class="acts"><a class="btn go" href="../asciigard.html" target="_blank" rel="noopener">Play now</a></p>
+</main>
+<script src="../dex-tiles.js"></script>
+<script src="../dex.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!doctype html>
+<!-- site-src/dex.mjs가 content/에서 만든다. 손으로 고치지 않는다. 글은 site-src의 ko.mjs, en.mjs, dex-words.mjs에 있다 -->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>도감 | Asciigard (아스키가르드)</title>
+<meta name="description" content="직업 일곱의 스킬과 무기, 1막의 적과 보스, 1막의 장비를 찾아봅니다.">
+<meta name="theme-color" content="#04050a">
+<meta property="og:title" content="도감 | Asciigard (아스키가르드)">
+<meta property="og:description" content="직업 일곱의 스킬과 무기, 1막의 적과 보스, 1막의 장비를 찾아봅니다.">
+<meta property="og:image" content="https://just-warrior.github.io/asciigard-play/og.png">
+<link rel="alternate" hreflang="en" href="en/dex.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2304050a'/%3E%3Ctext x='16' y='25' font-family='monospace' font-size='28' font-weight='bold' text-anchor='middle' fill='%23ff9a3c'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="dex dex-dex">
+<header class="dexbar">
+  <a class="back" href="./">← 처음으로</a>
+  <nav aria-label="도감의 쪽"><a href="dex.html" aria-current="page">도감</a><a href="classes.html">직업</a><a href="foes.html">적과 보스</a><a href="gear.html">장비</a></nav>
+  <a class="other" href="en/dex.html" lang="en" hreflang="en">English</a>
+</header>
+<main>
+  <h1 class="page">도감</h1>
+  <p class="note center">직업, 적과 보스, 장비를 찾아봅니다. 그림은 게임에 나오는 글자 그림 그대로입니다.</p>
+  <div class="tiles">
+    <a class="tile" href="classes.html">
+      <canvas data-art="CLASSES:greatblade-0" data-mode="spin" aria-hidden="true"></canvas>
+      <b>직업</b><span>직업 7 · 스킬 81</span><em>보기 →</em>
+    </a>
+    <a class="tile" href="foes.html">
+      <canvas data-art="FOES:grumbach" data-mode="breathe" aria-hidden="true"></canvas>
+      <b>적과 보스</b><span>적 6 · 보스 3</span><em>보기 →</em>
+    </a>
+    <a class="tile" href="gear.html">
+      <canvas data-art="GEAR:spine-crusher" data-mode="spin" aria-hidden="true"></canvas>
+      <b>장비</b><span>장비 39 · 옵션 13</span><em>보기 →</em>
+    </a>
+  </div>
+  <p class="note center">2막과 3막의 적과 장비는 앞 막을 깬 뒤에 만납니다.</p>
+  <p class="acts"><a class="btn go" href="asciigard.html" target="_blank" rel="noopener">바로 하기</a></p>
+</main>
+<script src="dex-tiles.js"></script>
+<script src="dex.js"></script>
+</body>
+</html>

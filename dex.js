@@ -1,0 +1,173 @@
+// 도감의 그림과 고르기. 그림은 게임에서 읽은 글자 격자(dex-*.js)를 캔버스에 찍은 것이다
+'use strict';
+(() => {
+  const FONT = '"Cascadia Mono",Consolas,Menlo,"DejaVu Sans Mono",monospace';
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
+  document.documentElement.classList.add('js');
+
+  // ───────── 고르기와 거르기 (그림이 없어도 움직인다) ─────────
+  const sections = [...document.querySelectorAll('.klass')], picks = [...document.querySelectorAll('[data-pick]')];
+  function choose(scroll) {
+    if (!picks.length) return;
+    const found = sections.find(s => s.id === location.hash.slice(1)) ?? sections[0];
+    for (const s of sections) s.classList.toggle('chosen', s === found);
+    for (const a of picks) a.setAttribute('aria-current', String(a.dataset.pick === found.id));
+    if (scroll && location.hash.slice(1) === found.id) found.scrollIntoView({ behavior: still.matches ? 'auto' : 'smooth' });
+  }
+  addEventListener('hashchange', () => choose(true));
+  choose(true);
+
+  const entries = [...document.querySelectorAll('.entry')], search = document.querySelector('#q');
+  const count = document.querySelector('.count'), none = document.querySelector('.none'), active = {};
+  function filter() {
+    const q = (search?.value ?? '').trim().toLowerCase();
+    let shown = 0;
+    for (const e of entries) {
+      const ok = Object.entries(active).every(([kind, v]) => {
+        if (!v) return true;
+        // 옷과 장신구(all)는 어느 직업이나 입는다
+        const own = e.dataset[kind].split(' ');
+        return own.includes(v) || own.includes('all');
+      }) && (!q || e.textContent.toLowerCase().includes(q));
+      e.hidden = !ok;
+      if (ok) shown++;
+    }
+    if (count) count.textContent = count.dataset.count.replace('{n}', shown);
+    if (none) none.hidden = shown > 0;
+  }
+  for (const b of document.querySelectorAll('button[data-filter]')) b.addEventListener('click', () => {
+    active[b.dataset.filter] = b.dataset.value;
+    for (const other of b.parentElement.children) other.setAttribute('aria-pressed', String(other === b));
+    filter();
+  });
+  search?.addEventListener('input', filter);
+
+  // ───────── 그림 ─────────
+  if (!window.DecompressionStream) return;
+  async function inflate(b64) {
+    const bytes = Uint8Array.from(atob(b64), c => c.charCodeAt(0));
+    return new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer());
+  }
+  const sets = new Map();
+  /** 한 벌의 장들: 장마다 [x, y, 글자, 색]. 장은 앞 장과 XOR로 담겨 있다 */
+  function load(key) {
+    if (!sets.has(key)) sets.set(key, (async () => {
+      const [file, id] = key.split(':'), data = window[file], L = data.sets[id], n = L.cols * L.rows, frames = [];
+      let prev = null;
+      for (const f of L.f) {
+        const d = await inflate(f);
+        if (prev) for (let i = 0; i < d.length; i++) d[i] ^= prev[i];
+        prev = d;
+        const list = [];
+        for (let r = 0; r < L.rows; r++) for (let c = 0; c < L.cols; c++) {
+          const i = r * L.cols + c;
+          if (d[i]) list.push([c * L.cw - ((r + L.par) & 1) * (L.cw >> 1), (L.rows - 1 - r) * L.ch, d[i], d[n + i]]);
+        }
+        frames.push(list);
+      }
+      const colors = [null, ...data.pal.match(/.{6}/g).map(h => `#${h}`)];
+      return { frames, colors, cw: L.cw, ch: L.ch, w: L.cols * L.cw + (L.cw >> 1), h: L.rows * L.ch };
+    })());
+    return sets.get(key);
+  }
+  function bake(set, frame, k) {
+    const page = Object.assign(document.createElement('canvas'), { width: Math.ceil(set.w * k), height: Math.ceil(set.h * k) }), p = page.getContext('2d');
+    const { cw, ch } = set;
+    p.font = `bold ${Math.min(ch * .98, cw * 1.85) * k}px ${FONT}`; p.textAlign = 'center'; p.textBaseline = 'middle';
+    for (const [x, y, g, c] of set.frames[frame]) {
+      p.fillStyle = set.colors[c];
+      const text = String.fromCharCode(32 + g), X = (x + (cw >> 1) + cw / 2) * k, Y = (y + ch * .54) * k;
+      p.fillText(text, X, Y); p.fillText(text, X + k / 4, Y);
+    }
+    return page;
+  }
+
+  // 모드: still 그대로, spin 저절로 돈다, turn 돌고 끌면 손으로, breathe 숨 쉰다, hover 가리키면 돈다, foe 숨 쉬고 가리키면 공격
+  const PERIOD = { spin: 700, turn: 700, hover: 550, breathe: 450, foe: 450 };
+  const figures = [];
+  class Figure {
+    constructor(cv) {
+      this.cv = cv; this.mode = cv.dataset.mode; this.key = cv.dataset.art;
+      this.home = Number(cv.dataset.start ?? 0); this.frame = this.home; this.seen = false; this.on = false; this.held = false; this.due = 0; this.baked = new Map();
+    }
+    async paint() {
+      if (!this.seen) return;
+      const key = this.key, set = await load(key);
+      if (key !== this.key) return;
+      const count = set.frames.length, frame = this.mode === 'foe' && this.on ? count - 1 : this.frame % (this.mode === 'foe' ? count - 1 : count);
+      const k = Math.min(2, Math.max(1, (this.cv.clientHeight * devicePixelRatio) / set.h));
+      const id = `${key},${frame},${k.toFixed(2)}`;
+      if (!this.baked.has(id)) this.baked.set(id, bake(set, frame, k));
+      const page = this.baked.get(id), x = this.cv.getContext('2d');
+      if (this.cv.width !== page.width || this.cv.height !== page.height) { this.cv.width = page.width; this.cv.height = page.height; }
+      else x.clearRect(0, 0, page.width, page.height);
+      x.drawImage(page, 0, 0);
+    }
+    moving() {
+      if (!this.seen || still.matches || this.held) return false;
+      if (this.mode === 'hover') return this.on;
+      if (this.mode === 'foe') return !this.on;
+      return this.mode in PERIOD;
+    }
+    point(on) {
+      if (this.on === on) return;
+      this.on = on;
+      if (this.mode === 'hover' && !on) this.frame = this.home;
+      this.due = performance.now() + PERIOD.hover;
+      if (this.mode === 'hover' && on && !still.matches) this.frame = this.home + 1;
+      this.paint();
+    }
+  }
+
+  const watch = new IntersectionObserver(es => {
+    for (const e of es) {
+      const f = e.target.figure;
+      f.seen = e.isIntersecting;
+      f.paint();
+    }
+  }, { rootMargin: '200px' });
+
+  for (const cv of document.querySelectorAll('canvas[data-art]')) {
+    const f = new Figure(cv);
+    cv.figure = f;
+    figures.push(f);
+    watch.observe(cv);
+    // 고르는 칸의 그림은 칸(링크)을 가리키면 움직인다
+    const spot = cv.closest('[data-pick]') ?? cv;
+    if (f.mode === 'hover' || f.mode === 'foe') {
+      spot.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') f.point(true); });
+      spot.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') f.point(false); });
+      cv.addEventListener('focus', () => f.point(true));
+      cv.addEventListener('blur', () => f.point(false));
+      if (spot === cv) cv.addEventListener('pointerup', e => { if (e.pointerType !== 'mouse') f.point(!f.on); });
+    }
+    if (f.mode === 'turn') {
+      // 옆으로 끌면 돌아간다. 한 번 끈 뒤에는 저절로 돌지 않는다
+      let from = null;
+      cv.addEventListener('pointerdown', e => { from = e.clientX; f.held = true; cv.setPointerCapture(e.pointerId); });
+      cv.addEventListener('pointermove', e => {
+        if (from === null || Math.abs(e.clientX - from) < 36) return;
+        f.frame = (f.frame + (e.clientX > from ? 1 : 5)) % 6; from = e.clientX; f.paint();
+      });
+      for (const type of ['pointerup', 'pointercancel']) cv.addEventListener(type, () => { from = null; });
+      const buttons = [...cv.parentElement.querySelectorAll('button[data-hand]')];
+      for (const b of buttons) b.addEventListener('click', () => {
+        f.key = b.dataset.hand;
+        for (const other of buttons) other.setAttribute('aria-pressed', String(other === b));
+        f.paint();
+      });
+    }
+  }
+
+  setInterval(() => {
+    if (document.hidden) return;
+    const now = performance.now();
+    for (const f of figures) {
+      if (!f.moving() || now < f.due) continue;
+      f.due = now + PERIOD[f.mode];
+      f.frame++;
+      f.paint();
+    }
+  }, 100);
+  window.dexReady = true;
+})();

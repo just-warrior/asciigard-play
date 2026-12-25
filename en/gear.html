@@ -1,0 +1,341 @@
+<!doctype html>
+<!-- site-src/dex.mjs가 content/에서 만든다. 손으로 고치지 않는다. 글은 site-src의 ko.mjs, en.mjs, dex-words.mjs에 있다 -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Gear | Asciigard</title>
+<meta name="description" content="The gear, affixes and relics of Act 1.">
+<meta name="theme-color" content="#04050a">
+<meta property="og:title" content="Gear | Asciigard">
+<meta property="og:description" content="The gear, affixes and relics of Act 1.">
+<meta property="og:image" content="https://just-warrior.github.io/asciigard-play/og.png">
+<link rel="alternate" hreflang="ko" href="../gear.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2304050a'/%3E%3Ctext x='16' y='25' font-family='monospace' font-size='28' font-weight='bold' text-anchor='middle' fill='%23ff9a3c'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="dex dex-gear">
+<header class="dexbar">
+  <a class="back" href="./">← Home</a>
+  <nav aria-label="Codex pages"><a href="dex.html">Codex</a><a href="classes.html">Classes</a><a href="foes.html">Enemies and bosses</a><a href="gear.html" aria-current="page">Gear</a></nav>
+  <a class="other" href="../gear.html" lang="ko" hreflang="ko">한국어</a>
+</header>
+<main>
+  <h1 class="page">Act 1 gear</h1>
+  <p class="note center">Point at a picture or tap it to turn it. Only one class can use each weapon. Anyone can wear armor and trinkets.</p>
+  <div class="finder">
+  <p class="search"><input type="search" id="q" placeholder="Search by name or text" aria-label="Search by name or text" autocomplete="off"></p>
+  <p class="filters" role="group" aria-label="Class"><button type="button" data-filter="cls" data-value="" aria-pressed="true">All</button><button type="button" data-filter="cls" data-value="bellringer" aria-pressed="false">Bellringer</button><button type="button" data-filter="cls" data-value="greatblade" aria-pressed="false">Greatblade</button><button type="button" data-filter="cls" data-value="typemage" aria-pressed="false">Typemage</button></p>
+  <p class="filters" role="group" aria-label="Grade"><button type="button" data-filter="grade" data-value="" aria-pressed="true">All</button><button type="button" data-filter="grade" data-value="plain" aria-pressed="false">Normal</button><button type="button" data-filter="grade" data-value="carved" aria-pressed="false">Rare</button><button type="button" data-filter="grade" data-value="twice-carved" aria-pressed="false">Epic</button><button type="button" data-filter="grade" data-value="storied" aria-pressed="false">Legendary</button></p>
+  <p class="count" aria-live="polite" data-count="{n} items">39 items</p>
+  </div>
+  <div class="grid gears">
+    <article class="entry gear plain" id="dented-bellhammer" data-slot="weapon" data-cls="bellringer" data-grade="plain">
+      <canvas data-art="GEAR:dented-bellhammer" data-mode="hover" tabindex="0" role="img" aria-label="Dented Bell Hammer"></canvas>
+      <p class="tags"><span class="grade">Normal</span><span>Bell Hammer</span><span>Bellringer</span></p>
+      <h2>Dented Bell Hammer</h2>
+      <p class="flavor">It struck so many bells that its head is dented.</p>
+    </article>
+    <article class="entry gear carved" id="schoolyard-bellhammer" data-slot="weapon" data-cls="bellringer" data-grade="carved">
+      <canvas data-art="GEAR:schoolyard-bellhammer" data-mode="hover" tabindex="0" role="img" aria-label="Schoolyard Bell Hammer"></canvas>
+      <p class="tags"><span class="grade">Rare</span><span>Bell Hammer</span><span>Bellringer</span></p>
+      <h2>Schoolyard Bell Hammer</h2>
+      <p class="flavor">When it struck, the children were the first to run out.</p>
+      <p class="stats">+1% damage</p>
+    </article>
+    <article class="entry gear twice-carved" id="wellside-bellhammer" data-slot="weapon" data-cls="bellringer" data-grade="twice-carved">
+      <canvas data-art="GEAR:wellside-bellhammer" data-mode="hover" tabindex="0" role="img" aria-label="Wellside Bell Hammer"></canvas>
+      <p class="tags"><span class="grade">Epic</span><span>Bell Hammer</span><span>Bellringer</span></p>
+      <h2>Wellside Bell Hammer</h2>
+      <p class="flavor">It was struck only when there was a fire. Handprints overlap on the haft.</p>
+      <p class="stats">+2% damage</p>
+    </article>
+    <article class="entry gear plain" id="notched-greataxe" data-slot="weapon" data-cls="greatblade" data-grade="plain">
+      <canvas data-art="GEAR:notched-greataxe" data-mode="hover" tabindex="0" role="img" aria-label="Notched Greataxe"></canvas>
+      <p class="tags"><span class="grade">Normal</span><span>Greataxe</span><span>Greatblade</span></p>
+      <h2>Notched Greataxe</h2>
+      <p class="flavor">It chopped more brambles than firewood.</p>
+    </article>
+    <article class="entry gear carved" id="woodshed-greataxe" data-slot="weapon" data-cls="greatblade" data-grade="carved">
+      <canvas data-art="GEAR:woodshed-greataxe" data-mode="hover" tabindex="0" role="img" aria-label="Woodshed Greataxe"></canvas>
+      <p class="tags"><span class="grade">Rare</span><span>Greataxe</span><span>Greatblade</span></p>
+      <h2>Woodshed Greataxe</h2>
+      <p class="flavor">An axe that was sharpened every winter to split firewood.</p>
+      <p class="stats">+1% damage</p>
+    </article>
+    <article class="entry gear twice-carved" id="ford-greataxe" data-slot="weapon" data-cls="greatblade" data-grade="twice-carved">
+      <canvas data-art="GEAR:ford-greataxe" data-mode="hover" tabindex="0" role="img" aria-label="Bridgehead Greataxe"></canvas>
+      <p class="tags"><span class="grade">Epic</span><span>Greataxe</span><span>Greatblade</span></p>
+      <h2>Bridgehead Greataxe</h2>
+      <p class="flavor">An axe meant to cut the bridge. It could not, because people still had to cross.</p>
+      <p class="stats">+2% damage</p>
+    </article>
+    <article class="entry gear plain" id="chipped-greatsword" data-slot="weapon" data-cls="greatblade" data-grade="plain">
+      <canvas data-art="GEAR:chipped-greatsword" data-mode="hover" tabindex="0" role="img" aria-label="Chipped Greatsword"></canvas>
+      <p class="tags"><span class="grade">Normal</span><span>Greatsword</span><span>Greatblade</span></p>
+      <h2>Chipped Greatsword</h2>
+      <p class="flavor">The sword you were holding when you came out of the erased land.</p>
+    </article>
+    <article class="entry gear carved" id="mason-greatsword" data-slot="weapon" data-cls="greatblade" data-grade="carved">
+      <canvas data-art="GEAR:mason-greatsword" data-mode="hover" tabindex="0" role="img" aria-label="Mason’s Greatsword"></canvas>
+      <p class="tags"><span class="grade">Rare</span><span>Greatsword</span><span>Greatblade</span></p>
+      <h2>Mason’s Greatsword</h2>
+      <p class="flavor">Its edge was used to quarry stone. The notches are even, which shows the skill.</p>
+      <p class="stats">+1% damage</p>
+    </article>
+    <article class="entry gear carved" id="watchman-greatsword" data-slot="weapon" data-cls="greatblade" data-grade="carved">
+      <canvas data-art="GEAR:watchman-greatsword" data-mode="hover" tabindex="0" role="img" aria-label="Watchman’s Greatsword"></canvas>
+      <p class="tags"><span class="grade">Rare</span><span>Greatsword</span><span>Greatblade</span></p>
+      <h2>Watchman’s Greatsword</h2>
+      <p class="flavor">A watchman held it so long that the grip is worn down.</p>
+      <p class="stats">+1% damage</p>
+    </article>
+    <article class="entry gear twice-carved" id="rampart-greatsword" data-slot="weapon" data-cls="greatblade" data-grade="twice-carved">
+      <canvas data-art="GEAR:rampart-greatsword" data-mode="hover" tabindex="0" role="img" aria-label="Rampart Greatsword"></canvas>
+      <p class="tags"><span class="grade">Epic</span><span>Greatsword</span><span>Greatblade</span></p>
+      <h2>Rampart Greatsword</h2>
+      <p class="flavor">The day the wall fell, it was stuck there in place of a pillar.</p>
+      <p class="stats">+2% damage</p>
+    </article>
+    <article class="entry gear twice-carved" id="wedding-greatsword" data-slot="weapon" data-cls="greatblade" data-grade="twice-carved">
+      <canvas data-art="GEAR:wedding-greatsword" data-mode="hover" tabindex="0" role="img" aria-label="Wedding Greatsword"></canvas>
+      <p class="tags"><span class="grade">Epic</span><span>Greatsword</span><span>Greatblade</span></p>
+      <h2>Wedding Greatsword</h2>
+      <p class="flavor">A sword held while dancing. It was never sharpened.</p>
+      <p class="stats">+2% damage</p>
+    </article>
+    <article class="entry gear storied" id="pruning-greatsword" data-slot="weapon" data-cls="greatblade" data-grade="storied">
+      <canvas data-art="GEAR:pruning-greatsword" data-mode="hover" tabindex="0" role="img" aria-label="Bram’s Pruning Greatsword"></canvas>
+      <p class="tags"><span class="grade">Legendary</span><span>Greatsword</span><span>Greatblade</span></p>
+      <h2>Bram’s Pruning Greatsword</h2>
+      <p class="flavor">It cut only what had grown too long. It never touched the base.</p>
+      <p class="stats">+3% damage</p>
+      <p class="effect">All In reaches 0.4 m farther.</p>
+    </article>
+    <article class="entry gear storied" id="spine-crusher" data-slot="weapon" data-cls="greatblade" data-grade="storied">
+      <canvas data-art="GEAR:spine-crusher" data-mode="hover" tabindex="0" role="img" aria-label="Troll King’s Spine Crusher"></canvas>
+      <p class="tags"><span class="grade">Legendary</span><span>Greatsword</span><span>Greatblade</span></p>
+      <h2>Troll King’s Spine Crusher</h2>
+      <p class="flavor">A greatsword made from the bar that locked the castle gate.</p>
+      <p class="stats">+3% damage</p>
+      <p class="effect">When you roll, a door bar drops where you started and hits enemies.</p>
+    </article>
+    <article class="entry gear plain" id="cracked-handbell" data-slot="weapon" data-cls="bellringer" data-grade="plain">
+      <canvas data-art="GEAR:cracked-handbell" data-mode="hover" tabindex="0" role="img" aria-label="Cracked Handbell"></canvas>
+      <p class="tags"><span class="grade">Normal</span><span>Handbell</span><span>Bellringer</span></p>
+      <h2>Cracked Handbell</h2>
+      <p class="flavor">It is cracked, so one strike rings twice.</p>
+    </article>
+    <article class="entry gear carved" id="stable-handbell" data-slot="weapon" data-cls="bellringer" data-grade="carved">
+      <canvas data-art="GEAR:stable-handbell" data-mode="hover" tabindex="0" role="img" aria-label="Stable Bell"></canvas>
+      <p class="tags"><span class="grade">Rare</span><span>Handbell</span><span>Bellringer</span></p>
+      <h2>Stable Bell</h2>
+      <p class="flavor">At this sound, nine horses raised their heads.</p>
+      <p class="stats">+1% damage</p>
+    </article>
+    <article class="entry gear carved" id="supper-handbell" data-slot="weapon" data-cls="bellringer" data-grade="carved">
+      <canvas data-art="GEAR:supper-handbell" data-mode="hover" tabindex="0" role="img" aria-label="Dining Hall Bell"></canvas>
+      <p class="tags"><span class="grade">Rare</span><span>Handbell</span><span>Bellringer</span></p>
+      <h2>Dining Hall Bell</h2>
+      <p class="flavor">A bell that called people to eat. When mealtime comes, it shakes by itself.</p>
+      <p class="stats">+1% damage</p>
+    </article>
+    <article class="entry gear twice-carved" id="doorway-handbell" data-slot="weapon" data-cls="bellringer" data-grade="twice-carved">
+      <canvas data-art="GEAR:doorway-handbell" data-mode="hover" tabindex="0" role="img" aria-label="Doorway Bell"></canvas>
+      <p class="tags"><span class="grade">Epic</span><span>Handbell</span><span>Bellringer</span></p>
+      <h2>Doorway Bell</h2>
+      <p class="flavor">A bell to ring when a guest arrives. It has not rung for twenty years.</p>
+      <p class="stats">+2% damage</p>
+    </article>
+    <article class="entry gear storied" id="dusk-handbell" data-slot="weapon" data-cls="bellringer" data-grade="storied">
+      <canvas data-art="GEAR:dusk-handbell" data-mode="hover" tabindex="0" role="img" aria-label="Bram’s Evening Bell"></canvas>
+      <p class="tags"><span class="grade">Legendary</span><span>Handbell</span><span>Bellringer</span></p>
+      <h2>Bram’s Evening Bell</h2>
+      <p class="flavor">A bell shaken at sunset to call people out of the forest.</p>
+      <p class="stats">+3% damage</p>
+      <p class="effect">Skipping Toll jumps 1.5 m farther.</p>
+    </article>
+    <article class="entry gear storied" id="marta-handbell" data-slot="weapon" data-cls="bellringer" data-grade="storied">
+      <canvas data-art="GEAR:marta-handbell" data-mode="hover" tabindex="0" role="img" aria-label="Marta’s Mealtime Bell"></canvas>
+      <p class="tags"><span class="grade">Legendary</span><span>Handbell</span><span>Bellringer</span></p>
+      <h2>Marta’s Mealtime Bell</h2>
+      <p class="flavor">On days when one more bowl was set out, it rang one more time.</p>
+      <p class="stats">+3% damage</p>
+      <p class="effect">Hung Bell rings one more time.</p>
+    </article>
+    <article class="entry gear plain" id="worn-typefolio" data-slot="weapon" data-cls="typemage" data-grade="plain">
+      <canvas data-art="GEAR:worn-typefolio" data-mode="hover" tabindex="0" role="img" aria-label="Loose Type Folio"></canvas>
+      <p class="tags"><span class="grade">Normal</span><span>Type Folio</span><span>Typemage</span></p>
+      <h2>Loose Type Folio</h2>
+      <p class="flavor">When you fold it, the letters knock together and rattle.</p>
+    </article>
+    <article class="entry gear carved" id="mill-typefolio" data-slot="weapon" data-cls="typemage" data-grade="carved">
+      <canvas data-art="GEAR:mill-typefolio" data-mode="hover" tabindex="0" role="img" aria-label="Mill Type Folio"></canvas>
+      <p class="tags"><span class="grade">Rare</span><span>Type Folio</span><span>Typemage</span></p>
+      <h2>Mill Type Folio</h2>
+      <p class="flavor">It stamped every sack with whose wheat was inside.</p>
+      <p class="stats">+1% damage</p>
+    </article>
+    <article class="entry gear twice-carved" id="rollcall-typefolio" data-slot="weapon" data-cls="typemage" data-grade="twice-carved">
+      <canvas data-art="GEAR:rollcall-typefolio" data-mode="hover" tabindex="0" role="img" aria-label="Morning Roll Type Folio"></canvas>
+      <p class="tags"><span class="grade">Epic</span><span>Type Folio</span><span>Typemage</span></p>
+      <h2>Morning Roll Type Folio</h2>
+      <p class="flavor">The list of people whose names were called every morning.</p>
+      <p class="stats">+2% damage</p>
+    </article>
+    <article class="entry gear plain" id="worn-typestaff" data-slot="weapon" data-cls="typemage" data-grade="plain">
+      <canvas data-art="GEAR:worn-typestaff" data-mode="hover" tabindex="0" role="img" aria-label="Worn Type Staff"></canvas>
+      <p class="tags"><span class="grade">Normal</span><span>Type Staff</span><span>Typemage</span></p>
+      <h2>Worn Type Staff</h2>
+      <p class="flavor">Only the third letter is set upside down. It will not come out.</p>
+    </article>
+    <article class="entry gear carved" id="nameplate-typestaff" data-slot="weapon" data-cls="typemage" data-grade="carved">
+      <canvas data-art="GEAR:nameplate-typestaff" data-mode="hover" tabindex="0" role="img" aria-label="Nameplate Staff"></canvas>
+      <p class="tags"><span class="grade">Rare</span><span>Type Staff</span><span>Typemage</span></p>
+      <h2>Nameplate Staff</h2>
+      <p class="flavor">It stamped a name for every door. One door is still blank.</p>
+      <p class="stats">+1% damage</p>
+    </article>
+    <article class="entry gear twice-carved" id="frame-typestaff" data-slot="weapon" data-cls="typemage" data-grade="twice-carved">
+      <canvas data-art="GEAR:frame-typestaff" data-mode="hover" tabindex="0" role="img" aria-label="Picture Frame Staff"></canvas>
+      <p class="tags"><span class="grade">Epic</span><span>Type Staff</span><span>Typemage</span></p>
+      <h2>Picture Frame Staff</h2>
+      <p class="flavor">A staff that stamped names under portraits.</p>
+      <p class="stats">+2% damage</p>
+    </article>
+    <article class="entry gear storied" id="tine-typestaff" data-slot="weapon" data-cls="typemage" data-grade="storied">
+      <canvas data-art="GEAR:tine-typestaff" data-mode="hover" tabindex="0" role="img" aria-label="Tine’s Bread Stamp"></canvas>
+      <p class="tags"><span class="grade">Legendary</span><span>Type Staff</span><span>Typemage</span></p>
+      <h2>Tine’s Bread Stamp</h2>
+      <p class="flavor">It was stamped even on cold bread, to show whose share it was.</p>
+      <p class="stats">+3% damage</p>
+      <p class="effect">Letters chain from 1 m farther away.</p>
+    </article>
+    <article class="entry gear plain" id="quilted-coat" data-slot="body" data-cls="all" data-grade="plain">
+      <canvas data-art="GEAR:quilted-coat" data-mode="hover" tabindex="0" role="img" aria-label="Quilted Coat"></canvas>
+      <p class="tags"><span class="grade">Normal</span><span>Armor</span><span>Anyone</span></p>
+      <h2>Quilted Coat</h2>
+      <p class="flavor">There is a spot inside to sew a name tag. It is empty.</p>
+    </article>
+    <article class="entry gear carved" id="folded-mail" data-slot="body" data-cls="all" data-grade="carved">
+      <canvas data-art="GEAR:folded-mail" data-mode="hover" tabindex="0" role="img" aria-label="Folded Mail"></canvas>
+      <p class="tags"><span class="grade">Rare</span><span>Armor</span><span>Anyone</span></p>
+      <h2>Folded Mail</h2>
+      <p class="flavor">A mail shirt that someone folded neatly.</p>
+      <p class="stats">+10 health</p>
+    </article>
+    <article class="entry gear carved" id="grass-cape" data-slot="body" data-cls="all" data-grade="carved">
+      <canvas data-art="GEAR:grass-cape" data-mode="hover" tabindex="0" role="img" aria-label="Woven Grass Cape"></canvas>
+      <p class="tags"><span class="grade">Rare</span><span>Armor</span><span>Anyone</span></p>
+      <h2>Woven Grass Cape</h2>
+      <p class="flavor">Lying down, you looked just like the meadow. Only the knees are worn out.</p>
+      <p class="stats">+10 health</p>
+    </article>
+    <article class="entry gear carved" id="oven-apron" data-slot="body" data-cls="all" data-grade="carved">
+      <canvas data-art="GEAR:oven-apron" data-mode="hover" tabindex="0" role="img" aria-label="Oven Keeper’s Apron"></canvas>
+      <p class="tags"><span class="grade">Rare</span><span>Armor</span><span>Anyone</span></p>
+      <h2>Oven Keeper’s Apron</h2>
+      <p class="flavor">All the burn marks are on the front. Someone was behind them.</p>
+      <p class="stats">+10 health</p>
+    </article>
+    <article class="entry gear twice-carved" id="inked-plate" data-slot="body" data-cls="all" data-grade="twice-carved">
+      <canvas data-art="GEAR:inked-plate" data-mode="hover" tabindex="0" role="img" aria-label="Stained White Armor"></canvas>
+      <p class="tags"><span class="grade">Epic</span><span>Armor</span><span>Anyone</span></p>
+      <h2>Stained White Armor</h2>
+      <p class="flavor">Red ink got on the white armor.</p>
+      <p class="stats">+20 health</p>
+    </article>
+    <article class="entry gear twice-carved" id="leaning-coat" data-slot="body" data-cls="all" data-grade="twice-carved">
+      <canvas data-art="GEAR:leaning-coat" data-mode="hover" tabindex="0" role="img" aria-label="Wall Keeper’s Coat"></canvas>
+      <p class="tags"><span class="grade">Epic</span><span>Armor</span><span>Anyone</span></p>
+      <h2>Wall Keeper’s Coat</h2>
+      <p class="flavor">Only the back is worn out. Its owner was always leaning on the wall.</p>
+      <p class="stats">+20 health</p>
+    </article>
+    <article class="entry gear storied" id="clerk-coat" data-slot="body" data-cls="all" data-grade="storied">
+      <canvas data-art="GEAR:clerk-coat" data-mode="hover" tabindex="0" role="img" aria-label="Clerk’s Coat"></canvas>
+      <p class="tags"><span class="grade">Legendary</span><span>Armor</span><span>Anyone</span></p>
+      <h2>Clerk’s Coat</h2>
+      <p class="flavor">Worn every night while waiting for the shift change. Only the right elbow is worn out.</p>
+      <p class="stats">+20 health</p>
+      <p class="effect">When you are hit, the remaining cooldown of your R skill drops by 1.5s.</p>
+    </article>
+    <article class="entry gear carved" id="milk-tooth-pouch" data-slot="trinket" data-cls="all" data-grade="carved">
+      <canvas data-art="GEAR:milk-tooth-pouch" data-mode="hover" tabindex="0" role="img" aria-label="Baby Tooth Pouch"></canvas>
+      <p class="tags"><span class="grade">Rare</span><span>Trinket</span><span>Anyone</span></p>
+      <h2>Baby Tooth Pouch</h2>
+      <p class="flavor">Six baby teeth, meant to be thrown up onto the roof.</p>
+    </article>
+    <article class="entry gear carved" id="peg-necklace" data-slot="trinket" data-cls="all" data-grade="carved">
+      <canvas data-art="GEAR:peg-necklace" data-mode="hover" tabindex="0" role="img" aria-label="Clothes Peg Necklace"></canvas>
+      <p class="tags"><span class="grade">Rare</span><span>Trinket</span><span>Anyone</span></p>
+      <h2>Clothes Peg Necklace</h2>
+      <p class="flavor">A child made it and hung it on a grown-up.</p>
+    </article>
+    <article class="entry gear twice-carved" id="kitchen-key" data-slot="trinket" data-cls="all" data-grade="twice-carved">
+      <canvas data-art="GEAR:kitchen-key" data-mode="hover" tabindex="0" role="img" aria-label="Kitchen Key"></canvas>
+      <p class="tags"><span class="grade">Epic</span><span>Trinket</span><span>Anyone</span></p>
+      <h2>Kitchen Key</h2>
+      <p class="flavor">The key to a kitchen door in the castle that was opened every day.</p>
+    </article>
+    <article class="entry gear twice-carved" id="knotted-string" data-slot="trinket" data-cls="all" data-grade="twice-carved">
+      <canvas data-art="GEAR:knotted-string" data-mode="hover" tabindex="0" role="img" aria-label="Knotted Cord"></canvas>
+      <p class="tags"><span class="grade">Epic</span><span>Trinket</span><span>Anyone</span></p>
+      <h2>Knotted Cord</h2>
+      <p class="flavor">It was tied low. Hold it as you go and you can find your way back.</p>
+    </article>
+    <article class="entry gear storied" id="bif-blindfold" data-slot="trinket" data-cls="all" data-grade="storied">
+      <canvas data-art="GEAR:bif-blindfold" data-mode="hover" tabindex="0" role="img" aria-label="Little Bif’s Tag Blindfold"></canvas>
+      <p class="tags"><span class="grade">Legendary</span><span>Trinket</span><span>Anyone</span></p>
+      <h2>Little Bif’s Tag Blindfold</h2>
+      <p class="flavor">The one who was “it” was always the gatekeeper, and never found anyone.</p>
+      <p class="effect">Your roll goes 0.8 m farther.</p>
+    </article>
+    <article class="entry gear storied" id="dry-nib-necklace" data-slot="trinket" data-cls="all" data-grade="storied">
+      <canvas data-art="GEAR:dry-nib-necklace" data-mode="hover" tabindex="0" role="img" aria-label="Dry Nib Necklace"></canvas>
+      <p class="tags"><span class="grade">Legendary</span><span>Trinket</span><span>Anyone</span></p>
+      <h2>Dry Nib Necklace</h2>
+      <p class="flavor">The nib of a pen someone kept holding after the ink ran out.</p>
+      <p class="effect">Your first basic attack within 2s of a roll is the last hit of the combo.</p>
+    </article>
+  </div>
+  <p class="none" hidden>No gear matches.</p>
+  <section class="band" aria-labelledby="h-affixes">
+    <h2 id="h-affixes">Affixes</h2>
+    <p class="center">Gear gets affixes from Rare up. The numbers are rolled when the gear drops.</p>
+    <table class="keys affixes">
+      <thead><tr><th>Affixes</th><th></th><th>Goes on</th></tr></thead>
+      <tbody>
+      <tr><th scope="row">of Name-Calling</th><td>-15~30% time to raise an ally</td><td>Armor, Trinket</td></tr>
+      <tr><th scope="row">of the Gatekeeper</th><td>-8~15% damage taken for a moment after a roll</td><td>Armor</td></tr>
+      <tr><th scope="row">Weighty</th><td>+1~2% damage</td><td>Weapon</td></tr>
+      <tr><th scope="row">Gap-Finding</th><td>+1~1.5% critical chance</td><td>Weapon, Trinket</td></tr>
+      <tr><th scope="row">Tending</th><td>+20~50% bell healing</td><td>Bellringer weapon</td></tr>
+      <tr><th scope="row">Hurrying</th><td>-2~4% cooldown on E and R</td><td>Weapon, Armor, Trinket</td></tr>
+      <tr><th scope="row">Second-Wind</th><td>+2~6 resource when you dodge</td><td>Armor, Trinket</td></tr>
+      <tr><th scope="row">Punctuating</th><td>+10~20% third-hit damage on burning, slowed or stunned enemies (Ground Split burns longer)</td><td>Weapon</td></tr>
+      <tr><th scope="row">of Standing Firm</th><td>+10~20 max health</td><td>Armor</td></tr>
+      <tr><th scope="row">of Light Feet</th><td>-5~12% roll cooldown</td><td>Armor, Trinket</td></tr>
+      <tr><th scope="row">Avenging</th><td>+0.5~1 rage when you are hit</td><td>Greatblade weapon</td></tr>
+      <tr><th scope="row">of Shaking Off</th><td>Rolling removes bleeding and slow, +0.015~0.025s safe time</td><td>Armor, Trinket</td></tr>
+      <tr><th scope="row">Far-Reaching</th><td>Q range: Greatblade +25~62.5%, Bellringer +8~18%, Typemage +16~36%</td><td>Weapon</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="band center" aria-labelledby="h-items">
+    <h2 id="h-items">Relics and potions</h2>
+    <p>You find these in dungeons. Press F to use a relic. Each works once.</p>
+    <ul class="paths mods items">
+      <li><kbd>F</kbd> <b>Bramble Seed</b><span>Grow brambles for 6s. Enemies inside can't move and take 40% more damage. Single use.</span></li>
+      <li><b>Healing Potion</b><span>Picking it up restores 7% health.</span></li>
+      <li><kbd>F</kbd> <b>Last Roll Call</b><span>Clear every red attack marker and briefly stop enemies. Single use.</span></li>
+      <li><kbd>F</kbd> <b>Supper Still Warm</b><span>Restore 60% health to you and allies and revive the fallen. Single use.</span></li>
+    </ul>
+  </section>
+  <p class="note center">You meet the enemies and gear of Acts 2 and 3 after you finish the act before.</p>
+  <p class="acts"><a class="btn go" href="../asciigard.html" target="_blank" rel="noopener">Play now</a></p>
+</main>
+<script src="../dex-gear.js"></script>
+<script src="../dex.js"></script>
+</body>
+</html>

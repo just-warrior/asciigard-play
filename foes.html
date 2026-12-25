@@ -1,0 +1,127 @@
+<!doctype html>
+<!-- site-src/dex.mjs가 content/에서 만든다. 손으로 고치지 않는다. 글은 site-src의 ko.mjs, en.mjs, dex-words.mjs에 있다 -->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>적과 보스 | Asciigard (아스키가르드)</title>
+<meta name="description" content="1막의 던전 셋에 나오는 적과 보스가 무엇을 하고 어떻게 피하는지 적었습니다.">
+<meta name="theme-color" content="#04050a">
+<meta property="og:title" content="적과 보스 | Asciigard (아스키가르드)">
+<meta property="og:description" content="1막의 던전 셋에 나오는 적과 보스가 무엇을 하고 어떻게 피하는지 적었습니다.">
+<meta property="og:image" content="https://just-warrior.github.io/asciigard-play/og.png">
+<link rel="alternate" hreflang="en" href="en/foes.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2304050a'/%3E%3Ctext x='16' y='25' font-family='monospace' font-size='28' font-weight='bold' text-anchor='middle' fill='%23ff9a3c'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="dex dex-foes">
+<header class="dexbar">
+  <a class="back" href="./">← 처음으로</a>
+  <nav aria-label="도감의 쪽"><a href="dex.html">도감</a><a href="classes.html">직업</a><a href="foes.html" aria-current="page">적과 보스</a><a href="gear.html">장비</a></nav>
+  <a class="other" href="en/foes.html" lang="en" hreflang="en">English</a>
+</header>
+<main>
+  <h1 class="page">1막의 적과 보스</h1>
+  <p class="note center">그림 위에 마우스를 올리거나 누르면 공격하는 자세가 보입니다. 게임에서는 공격이 닿는 곳이 바닥에 먼저 빨갛게 뜹니다. ‘예고 1초’는 빨간 표시가 뜨고 1초 뒤에 맞는다는 뜻입니다.<br>체력은 레벨과 사람 수에 따라 늘어납니다.</p>
+  <p class="filters" role="group" aria-label="적과 보스"><button type="button" data-filter="dungeon" data-value="" aria-pressed="true">전체</button><button type="button" data-filter="dungeon" data-value="fadewood" aria-pressed="false">바랜숲</button><button type="button" data-filter="dungeon" data-value="whitetents" aria-pressed="false">성 밖 천막</button><button type="button" data-filter="dungeon" data-value="hargen" aria-pressed="false">하르겐 폐성</button></p>
+  <div class="grid foes">
+    <article class="entry foe normal" id="ash-crow" data-dungeon="fadewood whitetents">
+      <canvas data-art="FOES:ash-crow" data-mode="foe" tabindex="0" role="img" aria-label="재까마귀"></canvas>
+      <p class="tags"><span class="rank normal">적</span><span>바랜숲</span><span>성 밖 천막</span></p>
+      <h2>재까마귀</h2>
+      <p class="hp">기본 체력 110</p>
+      <ul class="attacks" aria-label="공격"><li>쪼기<small>앞 부채꼴 · 예고 0.6초</small></li></ul>
+      <h3>싸우는 법</h3>
+      <ul class="tips"><li>빠르게 날아다니며 둘레를 돕니다.</li><li>체력이 낮으니 넓게 치는 스킬로 한 번에 잡으세요.</li></ul>
+    </article>
+    <article class="entry foe normal" id="hollow-armorer" data-dungeon="fadewood">
+      <canvas data-art="FOES:hollow-armorer" data-mode="foe" tabindex="0" role="img" aria-label="빈 갑옷지기"></canvas>
+      <p class="tags"><span class="rank normal">적</span><span>바랜숲</span></p>
+      <h2>빈 갑옷지기</h2>
+      <p class="hp">기본 체력 400</p>
+      <ul class="attacks" aria-label="공격"><li>쇳조각 던지기<small>동그라미 · 예고 0.8초</small></li></ul>
+      <h3>싸우는 법</h3>
+      <ul class="tips"><li>쓰러진 녹슨 파수병을 3초에 걸쳐 다시 일으킵니다.</li><li>먼저 잡으세요.</li><li>일으키는 동안 피해를 120 넘게 주면 멈춥니다.</li></ul>
+    </article>
+    <article class="entry foe normal" id="red-clerk" data-dungeon="fadewood whitetents hargen">
+      <canvas data-art="FOES:red-clerk" data-mode="foe" tabindex="0" role="img" aria-label="붉은 서기"></canvas>
+      <p class="tags"><span class="rank normal">적</span><span>바랜숲</span><span>성 밖 천막</span><span>하르겐 폐성</span></p>
+      <h2>붉은 서기</h2>
+      <p class="hp">기본 체력 300</p>
+      <ul class="attacks" aria-label="공격"><li>붉은 줄 긋기<small>곧은 줄 · 예고 1초</small></li></ul>
+      <h3>싸우는 법</h3>
+      <ul class="tips"><li>멀리서 곧은 빨간 줄을 긋습니다.</li><li>벽 뒤에 서면 줄이 거기서 끊깁니다.</li><li>가까이 붙으면 뒤로 물러납니다. 5초가 지나면 또 물러납니다.</li></ul>
+    </article>
+    <article class="entry foe normal" id="roothand" data-dungeon="fadewood">
+      <canvas data-art="FOES:roothand" data-mode="foe" tabindex="0" role="img" aria-label="뿌리손"></canvas>
+      <p class="tags"><span class="rank normal">적</span><span>바랜숲</span></p>
+      <h2>뿌리손</h2>
+      <p class="hp">기본 체력 450</p>
+      <ul class="attacks" aria-label="공격"><li>뿌리 붙들기<small>동그라미 · 예고 0.95초</small></li></ul>
+      <h3>싸우는 법</h3>
+      <ul class="tips"><li>움직이지 않습니다.</li><li>내 발밑에 빨간 동그라미를 띄웁니다.</li><li>동그라미 밖으로 나가세요. 맞으면 1.5초 동안 아주 느려집니다. 구르면 풀립니다.</li></ul>
+    </article>
+    <article class="entry foe normal" id="rusted-watchman" data-dungeon="fadewood whitetents hargen">
+      <canvas data-art="FOES:rusted-watchman" data-mode="foe" tabindex="0" role="img" aria-label="녹슨 파수병"></canvas>
+      <p class="tags"><span class="rank normal">적</span><span>바랜숲</span><span>성 밖 천막</span><span>하르겐 폐성</span></p>
+      <h2>녹슨 파수병</h2>
+      <p class="hp">기본 체력 800</p>
+      <ul class="attacks" aria-label="공격"><li>방패 치기<small>앞 부채꼴 · 예고 0.95초</small></li></ul>
+      <h3>싸우는 법</h3>
+      <ul class="tips"><li>앞의 방패가 피해를 70% 막습니다.</li><li>옆이나 뒤에서 치세요.</li><li>대검이나 도끼의 연속 공격 마지막 타처럼 센 공격(무거운 공격)을 5초 안에 2번 맞히면 방패가 3초 동안 내려갑니다. 손종과 활자 무기의 기본 공격은 해당하지 않습니다.</li><li>내려친 뒤 1초 동안은 막지 못합니다.</li></ul>
+    </article>
+    <article class="entry foe normal" id="smeared-hound" data-dungeon="fadewood whitetents hargen">
+      <canvas data-art="FOES:smeared-hound" data-mode="foe" tabindex="0" role="img" aria-label="번진 들개"></canvas>
+      <p class="tags"><span class="rank normal">적</span><span>바랜숲</span><span>성 밖 천막</span><span>하르겐 폐성</span></p>
+      <h2>번진 들개</h2>
+      <p class="hp">기본 체력 260</p>
+      <ul class="attacks" aria-label="공격"><li>물기<small>앞 부채꼴 · 예고 0.6초</small></li></ul>
+      <h3>싸우는 법</h3>
+      <ul class="tips"><li>한 마리가 앞을 막는 동안 다른 들개가 뒤로 돕니다.</li><li>벽을 등지고 서면 뒤를 잡히지 않습니다.</li></ul>
+    </article>
+    <article class="entry foe boss" id="bram" data-dungeon="fadewood">
+      <canvas data-art="FOES:bram" data-mode="foe" tabindex="0" role="img" aria-label="정원사 브람"></canvas>
+      <p class="tags"><span class="rank boss">보스</span><span>바랜숲</span></p>
+      <h2>정원사 브람</h2>
+      <p class="hp">기본 체력 8,400</p>
+      <ul class="attacks" aria-label="공격"><li>가위질<small>앞 부채꼴 · 예고 0.8초</small></li><li>덩굴 채찍<small>곧은 줄 · 예고 1.05초</small></li><li>뿌리 솟기<small>여러 곳에 떨어짐 · 예고 1.15초</small></li><li>전지<small>동그라미 · 예고 0.95초</small></li><li>덤불 세우기<small>곧은 줄 · 예고 1.3초</small></li></ul>
+      <h3>싸우는 법</h3>
+      <ul class="tips"><li>체력이 절반 아래로 내려가면 빨라지고 몸을 고치로 감쌉니다.</li><li>덤불 울타리를 세워 길을 막습니다.</li><li>덤불 곁의 화로를 치면 덤불에 불이 붙고 브람이 2.5초 기절합니다.</li><li>고치 안에서는 피해를 60% 덜 받고 체력을 회복합니다. 덤불에 불을 붙이면 고치가 풀립니다.</li></ul>
+    </article>
+    <article class="entry foe boss" id="falk" data-dungeon="whitetents">
+      <canvas data-art="FOES:falk" data-mode="foe" tabindex="0" role="img" aria-label="교정회 서기 팔크"></canvas>
+      <p class="tags"><span class="rank boss">보스</span><span>성 밖 천막</span></p>
+      <h2>교정회 서기 팔크</h2>
+      <p class="hp">기본 체력 7,800</p>
+      <ul class="attacks" aria-label="공격"><li>붉은 줄<small>곧은 줄 · 예고 1초</small></li><li>먹물 떨어뜨리기<small>여러 곳에 떨어짐 · 예고 1.05초</small></li><li>빛에 걸리면 긋는 줄<small>곧은 줄 · 예고 0.95초</small></li></ul>
+      <h3>싸우는 법</h3>
+      <ul class="tips"><li>앉은 자리에서 움직이지 않습니다.</li><li>펜을 들고 앞을 비추면, 0.35초 뒤부터 빛 안에서 움직이거나 공격한 사람의 발밑에 줄을 긋습니다.</li><li>빛이 비치는 동안에는 가만히 있으세요.</li><li>체력이 절반 아래면 뒤로 돌아 뒤쪽도 비춥니다.</li></ul>
+    </article>
+    <article class="entry foe boss" id="grumbach" data-dungeon="hargen">
+      <canvas data-art="FOES:grumbach" data-mode="foe" tabindex="0" role="img" aria-label="폐성의 트롤왕 그룸바크"></canvas>
+      <p class="tags"><span class="rank boss">보스</span><span>하르겐 폐성</span></p>
+      <h2>폐성의 트롤왕 그룸바크</h2>
+      <p class="hp">기본 체력 7,920</p>
+      <ul class="attacks" aria-label="공격"><li>몽둥이 휘두르기<small>앞 부채꼴 · 예고 0.8초</small></li><li>내려치기<small>동그라미 · 예고 1.15초</small></li><li>발 구르기<small>동그라미 · 예고 0.78초</small></li><li>바위 던지기<small>던지기 · 예고 0.82초</small></li><li>돌진<small>곧은 줄 · 예고 1초</small></li><li>낙석<small>여러 곳에 떨어짐 · 예고 1.15초</small></li><li>포효</li></ul>
+      <h3>싸우는 법</h3>
+      <ul class="tips"><li>기둥 뒤에 서서 돌진을 받으세요. 그룸바크가 돌진하다 기둥에 부딪히면 3.8초 기절합니다.</li><li>벽에 부딪혀도 1.5초 기절합니다.</li><li>그룸바크가 발을 구르면 둘레로 충격이 퍼집니다. 퍼지는 고리를 구르기로 지나가세요.</li><li>체력이 절반 아래면 화를 내며 더 빨라지고 천장에서 돌이 떨어집니다.</li></ul>
+    </article>
+  </div>
+  <section class="band center" aria-labelledby="h-mods">
+    <h2 id="h-mods">정예의 특수 능력</h2>
+    <p>정예는 특수 능력을 하나 가지고 나옵니다. 이름 앞에 그 능력이 붙습니다.</p>
+    <ul class="paths mods">
+      <li><b>메아리치는</b><span>공격한 뒤 0.6초가 지나면 같은 자리를 한 번 더 칩니다. 두 번째 공격의 피해는 33%입니다.</span><small>바랜숲, 성 밖 천막, 하르겐 폐성</small></li>
+      <li><b>숨 없는</b><span>쉬지 않고 더 자주 공격합니다. 예고 시간은 같습니다.</span><small>하르겐 폐성</small></li>
+      <li><b>울타리 친</b><span>이 정예 곁 4 m의 다른 적은 피해를 60% 덜 받습니다. 정예를 먼저 잡거나 기절시키세요.</span><small>하르겐 폐성</small></li>
+      <li><b>겹친</b><span>체력을 다 깎아도 한 번은 체력 20%로 다시 일어납니다.</span><small>하르겐 폐성</small></li>
+      <li><b>붉은</b><span>지나간 자리에 빨간 동그라미를 남깁니다. 1초 뒤에 터지니 따라가지 마세요.</span><small>하르겐 폐성</small></li>
+    </ul>
+  </section>
+  <p class="note center">2막과 3막의 적과 장비는 앞 막을 깬 뒤에 만납니다.</p>
+  <p class="acts"><a class="btn go" href="asciigard.html" target="_blank" rel="noopener">바로 하기</a></p>
+</main>
+<script src="dex-foes.js"></script>
+<script src="dex.js"></script>
+</body>
+</html>

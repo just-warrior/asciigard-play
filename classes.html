@@ -1,64 +1,77 @@
 <!doctype html>
-<!-- site-src/content.mjs가 content/에서 만든다. 손으로 고치지 않는다. 글은 site-src의 ko.mjs와 en.mjs에 있다 -->
+<!-- site-src/dex.mjs가 content/에서 만든다. 손으로 고치지 않는다. 글은 site-src의 ko.mjs, en.mjs, dex-words.mjs에 있다 -->
 <html lang="ko">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>직업과 스킬 | Asciigard (아스키가르드)</title>
-<meta name="description" content="대검사, 종지기, 활자술사의 스킬과 무기, 특성을 모두 적었습니다.">
+<meta name="description" content="직업 일곱의 스킬, 무기, 타고난 것, 특성을 모두 적었습니다.">
 <meta name="theme-color" content="#04050a">
 <meta property="og:title" content="직업과 스킬 | Asciigard (아스키가르드)">
-<meta property="og:description" content="대검사, 종지기, 활자술사의 스킬과 무기, 특성을 모두 적었습니다.">
+<meta property="og:description" content="직업 일곱의 스킬, 무기, 타고난 것, 특성을 모두 적었습니다.">
 <meta property="og:image" content="https://just-warrior.github.io/asciigard-play/og.png">
 <link rel="alternate" hreflang="en" href="en/classes.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2304050a'/%3E%3Ctext x='16' y='25' font-family='monospace' font-size='28' font-weight='bold' text-anchor='middle' fill='%23ff9a3c'%3EA%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
 </head>
-<body class="classes">
-<a class="lang" href="en/classes.html" lang="en" hreflang="en">English</a>
-<a class="home" href="./">← 처음으로</a>
+<body class="dex dex-classes">
+<header class="dexbar">
+  <a class="back" href="./">← 처음으로</a>
+  <nav aria-label="도감의 쪽"><a href="dex.html">도감</a><a href="classes.html" aria-current="page">직업</a><a href="foes.html">적과 보스</a><a href="gear.html">장비</a></nav>
+  <a class="other" href="en/classes.html" lang="en" hreflang="en">English</a>
+</header>
 <main>
-  <h1 class="page">1막의 직업과 스킬</h1>
-  <p class="jump"><a href="#greatblade">대검사</a><a href="#bellringer">종지기</a><a href="#typemage">활자술사</a></p>
-  <p class="note center">스킬 키는 키보드로 이동할 때의 키입니다. 마우스로 이동할 때는 E, R, T 대신 W, E, R을 씁니다.<br>특성은 레벨이 오를 때 카드로 얻습니다. 세 종류가 있고, 섞어서 골라도 됩니다.<br>캐릭터 그림을 옆으로 끌면 그림이 돌아갑니다.</p>
+  <h1 class="page">직업과 스킬</h1>
+  <nav class="pick" aria-label="직업">
+    <a href="#greatblade" data-pick="greatblade"><canvas data-art="CLASSES:greatblade-0" data-mode="hover" aria-hidden="true"></canvas><b>대검사</b><small>1막부터</small></a>
+    <a href="#bellringer" data-pick="bellringer"><canvas data-art="CLASSES:bellringer-0" data-mode="hover" aria-hidden="true"></canvas><b>종지기</b><small>1막부터</small></a>
+    <a href="#typemage" data-pick="typemage"><canvas data-art="CLASSES:typemage-0" data-mode="hover" aria-hidden="true"></canvas><b>활자술사</b><small>1막부터</small></a>
+    <a href="#fencewarden" data-pick="fencewarden"><canvas data-art="CLASSES:fencewarden-0" data-mode="hover" data-start="3" aria-hidden="true"></canvas><b>울타리지기</b><small>2막과 3막</small></a>
+    <a href="#gapwalker" data-pick="gapwalker"><canvas data-art="CLASSES:gapwalker-0" data-mode="hover" aria-hidden="true"></canvas><b>틈새꾼</b><small>2막과 3막</small></a>
+    <a href="#knotter" data-pick="knotter"><canvas data-art="CLASSES:knotter-0" data-mode="hover" aria-hidden="true"></canvas><b>매듭꾼</b><small>2막과 3막</small></a>
+    <a href="#lamplighter" data-pick="lamplighter"><canvas data-art="CLASSES:lamplighter-0" data-mode="hover" aria-hidden="true"></canvas><b>등불지기</b><small>2막과 3막</small></a>
+  </nav>
+  <p class="note center">스킬 키는 키보드로 이동할 때의 키입니다. 마우스로 이동할 때는 E, R, T 대신 W, E, R을 씁니다.<br>특성은 레벨이 오를 때 카드로 얻습니다. 여러 갈래의 특성을 섞어 골라도 됩니다.</p>
   <section class="klass" id="greatblade" aria-labelledby="h-greatblade">
     <div class="show">
-      <canvas data-turn="0" role="img" aria-label="대검사의 모습"></canvas>
-      <p class="hands" role="group" aria-label="무기"><button type="button" data-hand="0" aria-pressed="true">대검</button><button type="button" data-hand="1" aria-pressed="false">큰도끼</button></p>
+      <canvas data-art="CLASSES:greatblade-0" data-mode="turn" role="img" aria-label="대검사의 모습"></canvas>
+      <p class="hands" role="group" aria-label="무기"><button type="button" data-hand="CLASSES:greatblade-0" aria-pressed="true">대검</button><button type="button" data-hand="CLASSES:greatblade-1" aria-pressed="false">큰도끼</button></p>
+      <p class="drag">캐릭터 그림을 옆으로 끌면 그림이 돌아갑니다.</p>
     </div>
     <div class="about">
+      <p class="tags"><span class="rank">1막부터</span></p>
       <h2 id="h-greatblade">대검사</h2>
       <p>적에게 붙어서 느리지만 큰 피해를 줍니다. 처음이면 이 직업이 쉽습니다.</p>
       <dl>
         <dt>자원</dt><dd><b>분노</b> (최대 100) 적을 때리거나 맞으면 찹니다.</dd>
-        <dt>패시브</dt><dd><b>굳힘</b> (레벨 4) 분노를 쓰는 스킬을 쓰면 1.5초 동안 받는 피해가 20% 줄어듭니다.</dd>
+        <dt>타고난 것</dt><dd><b>굳힘</b> (레벨 4) 분노를 쓰는 스킬을 쓰면 잠깐 받는 피해가 줄어든다.</dd>
       </dl>
       <h3>스킬</h3>
         <p class="slot"><kbd>Q</kbd> 처음부터 있습니다. 든 무기에 따라 다릅니다.</p>
         <ul class="kit" aria-label="대검사의 스킬: Q">
-          <li><p class="kit-h"><b>대지 가르기</b></p><p class="how">대검을 들었을 때 · 분노 20 사용 · 쿨타임 3.5초</p><p>땅을 내리쳐 앞으로 불길을 뿜습니다. 불길에 맞은 적은 불이 붙어 잠깐 동안 피해를 더 받습니다.</p></li>
-          <li><p class="kit-h"><b>돌아오는 도끼</b></p><p class="how">큰도끼를 들었을 때 · 분노 20 사용 · 쿨타임 4초</p><p>도끼를 앞으로 던져 피해를 줍니다. 도끼는 던진 자리로 돌아오면서 더 큰 피해를 한 번 더 줍니다.</p></li>
+          <li><p class="kit-h"><b>대지 가르기</b></p><p class="how">대검을 들었을 때 · 분노 20 사용 · 쿨타임 3.5초</p><p>땅을 내리쳐 앞으로 불길을 뿜는다. 맞은 적은 불이 붙는다.</p></li>
+          <li><p class="kit-h"><b>돌아오는 도끼</b></p><p class="how">큰도끼를 들었을 때 · 분노 20 사용 · 쿨타임 4초</p><p>도끼를 던져 피해를 준다. 돌아올 때 더 큰 피해를 한 번 더 준다.</p></li>
         </ul>
         <p class="slot"><kbd>E</kbd> 레벨 2에 셋 중 하나를 고릅니다.</p>
         <ul class="kit" aria-label="대검사의 스킬: E">
-          <li><p class="kit-h"><b>끊어 베기</b></p><p class="how">분노 25 사용 · 쿨타임 6초</p><p>앞으로 한 걸음 나가며 벱니다. 적의 공격 표시가 떠 있는 동안 그 적을 베면 피해가 2배가 되고, 그 공격이 끊기고, 분노 20이 돌아옵니다. 보스는 자주 끊기지 않습니다.</p></li>
-          <li><p class="kit-h"><b>모아 베기</b></p><p class="how">분노 20 사용 · 쿨타임 5초</p><p>남은 분노를 모두 써서 앞을 내리칩니다. 분노를 많이 쓸수록 더 넓게 닿고 피해가 큽니다. 분노가 20은 있어야 쓸 수 있습니다.</p></li>
-          <li><p class="kit-h"><b>쓸어 모으기</b></p><p class="how">분노 25 사용 · 쿨타임 7초</p><p>앞을 크게 휘둘러 적을 내 앞 한곳으로 끌어오고 0.5초 동안 이동하지 못하게 합니다. 보스는 끌려오지 않고 피해를 2배로 받습니다.</p></li>
+          <li><p class="kit-h"><b>끊어 베기</b></p><p class="how">분노 25 사용 · 쿨타임 6초</p><p>한 걸음 나가며 벤다. 빨간 표시를 띄운 적을 베면 피해가 2배이고 그 공격이 끊기고 분노 20이 돌아온다. 보스는 연달아 못 끊는다.</p></li>
+          <li><p class="kit-h"><b>모아 베기</b></p><p class="how">분노 20 사용 · 쿨타임 5초</p><p>분노를 모두 써서 내리친다. 분노를 많이 쓸수록 범위가 넓고 피해가 크다. 분노가 20은 있어야 한다.</p></li>
+          <li><p class="kit-h"><b>쓸어 모으기</b></p><p class="how">분노 25 사용 · 쿨타임 7초</p><p>앞을 크게 쓸어 적을 내 앞 한곳으로 끌어온다. 보스는 안 끌려오고 피해를 2배로 받는다.</p></li>
         </ul>
         <p class="slot"><kbd>R</kbd> 레벨 3에 셋 중 하나를 고릅니다.</p>
         <ul class="kit" aria-label="대검사의 스킬: R">
-          <li><p class="kit-h"><b>파고들기</b></p><p class="how">쿨타임 3초</p><p>앞으로 돌진하면서 지나간 길의 적에게 피해를 줍니다. 돌진하는 동안에는 피해를 받지 않습니다. 2초 안에 기본 공격을 하면 세 번째 베기가 바로 나갑니다.</p></li>
-          <li><p class="kit-h"><b>맞으며 걷기</b></p><p class="how">쿨타임 6.5초</p><p>2.5초 동안 받는 피해가 절반으로 줄고, 밀리거나 기절하지 않고, 빨리 걷습니다. 그동안 맞을 때마다 분노가 15 더 찹니다. 걸려 있던 느림과 묶임도 풀립니다.</p></li>
-          <li><p class="kit-h"><b>밟고 넘기</b></p><p class="how">쿨타임 4.5초</p><p>가까운 적을 밟고 뛰어넘어 그 적의 뒤에 내립니다. 밟힌 적은 1초 동안 기절하고, 보스는 2초 동안 느려집니다. 뛰는 동안에는 피해를 받지 않습니다.</p></li>
+          <li><p class="kit-h"><b>파고들기</b></p><p class="how">쿨타임 3초</p><p>피해를 안 받고 돌진한다. 2초 안에 기본 공격을 하면 바로 세 번째 베기가 나간다.</p></li>
+          <li><p class="kit-h"><b>맞으며 걷기</b></p><p class="how">쿨타임 6.5초</p><p>2.5초 동안 피해를 절반만 받고, 밀리지도 기절하지도 않고, 빨리 걷는다. 그동안 맞을 때마다 분노가 15 더 찬다. 느림과 묶임도 풀린다.</p></li>
+          <li><p class="kit-h"><b>밟고 넘기</b></p><p class="how">쿨타임 4.5초</p><p>가까운 적을 밟고 뛰어넘어 그 적의 뒤에 내린다. 밟힌 적은 1초 기절하고, 보스는 느려진다. 뛰는 동안 피해를 안 받는다.</p></li>
         </ul>
         <p class="slot"><kbd>T</kbd> 레벨 5에 둘 중 하나를 고릅니다.</p>
         <ul class="kit" aria-label="대검사의 스킬: T">
-          <li><p class="kit-h"><b>천벌의 대검</b></p><p class="how">분노 60 사용 · 쿨타임 18초</p><p>높이 뛰어올라 커서 위치를 내려찍습니다. 넓은 범위에 큰 피해를 주고 0.8초 동안 기절시킵니다. 쓰는 동안에는 피해를 받지 않습니다.</p></li>
-          <li><p class="kit-h"><b>멈추지 않는 대검</b></p><p class="how">분노 30 사용 · 쿨타임 20초</p><p>10초 동안 기본 공격이 모두 세 번째 베기가 되고 피해가 3.2배가 됩니다. 켜져 있는 동안 분노가 조금씩 빠지고, 분노가 다 떨어지면 끝납니다.</p></li>
+          <li><p class="kit-h"><b>천벌의 대검</b></p><p class="how">분노 60 사용 · 쿨타임 18초</p><p>높이 뛰어올라 내려찍는다. 넓은 범위에 큰 피해를 주고 기절시킨다. 뛰는 동안 피해를 안 받는다.</p></li>
+          <li><p class="kit-h"><b>멈추지 않는 대검</b></p><p class="how">분노 30 사용 · 쿨타임 20초</p><p>기본 공격이 모두 세 번째 베기가 되고 피해가 3.2배가 된다. 분노가 조금씩 빠지고, 다 떨어지거나 10초가 지나면 끝난다.</p></li>
         </ul>
         <p class="slot"><kbd>오른쪽 클릭</kbd> 처음부터 있습니다.</p>
         <ul class="kit" aria-label="대검사의 스킬: 오른쪽 클릭">
-          <li><p class="kit-h"><b>받아치기</b></p><p class="how">분노 25 사용 · 쿨타임 15초</p><p>맞기 직전에 쓰면 피해를 받지 않고, 주변 적에게 큰 피해를 주며 기절시킵니다. 쓴 분노도 돌려받습니다. 타이밍을 놓치면 잠깐 구르기를 못 씁니다.</p></li>
+          <li><p class="kit-h"><b>받아치기</b></p><p class="how">분노 25 사용 · 쿨타임 15초</p><p>맞기 직전에 쓰면 피해를 막고 주변 적에게 피해와 기절을 준다. 쓴 분노도 돌아온다. 놓치면 잠깐 구르기를 못 쓴다.</p></li>
         </ul>
       <h3>특성</h3>
       <ul class="paths">
@@ -70,43 +83,45 @@
   </section>
   <section class="klass" id="bellringer" aria-labelledby="h-bellringer">
     <div class="show">
-      <canvas data-turn="1" role="img" aria-label="종지기의 모습"></canvas>
-      <p class="hands" role="group" aria-label="무기"><button type="button" data-hand="0" aria-pressed="true">손종</button><button type="button" data-hand="1" aria-pressed="false">종망치</button></p>
+      <canvas data-art="CLASSES:bellringer-0" data-mode="turn" role="img" aria-label="종지기의 모습"></canvas>
+      <p class="hands" role="group" aria-label="무기"><button type="button" data-hand="CLASSES:bellringer-0" aria-pressed="true">손종</button><button type="button" data-hand="CLASSES:bellringer-1" aria-pressed="false">종망치</button></p>
+      <p class="drag">캐릭터 그림을 옆으로 끌면 그림이 돌아갑니다.</p>
     </div>
     <div class="about">
+      <p class="tags"><span class="rank">1막부터</span></p>
       <h2 id="h-bellringer">종지기</h2>
       <p>종을 쳐서 적에게 피해를 주고 아군의 체력을 회복합니다. 혼자 해도 됩니다.</p>
       <dl>
         <dt>자원</dt><dd><b>울림</b> (최대 100) 적을 때리면 찹니다. 여운이 남은 대상에게 스킬을 맞히면 더 많이 찹니다.</dd>
-        <dt>여운</dt><dd>종소리에 맞은 적과 아군에게 0.7초 동안 남는 표시입니다. 오래 남는 소리에 맞은 적에게는 4초 동안 남습니다. 표시가 남은 동안 일부 스킬을 쓰면 효과가 커집니다.</dd>
-        <dt>패시브</dt><dd><b>씻는 소리</b> (레벨 4) 여운 덕분에 회복이 2배가 되면, 그 아군의 출혈, 화상, 둔화도 없어집니다.</dd>
+        <dt>여운</dt><dd>종소리에 맞은 적과 아군에게 0.7초 동안 남는 표시입니다. 오래 남는 소리에 맞은 적에게는 4초 동안 남습니다. 표시가 남은 대상을 튕기는 종소리, 종 옮겨 타기, 여운 밟기, 뒤집어쓴 종, 세 번째 기본 공격으로 맞히면 효과가 커집니다. 이것을 ‘겹울림’이라고 합니다.</dd>
+        <dt>타고난 것</dt><dd><b>씻는 소리</b> (레벨 4) 튕기는 종소리, 종 옮겨 타기, 뒤집어쓴 종이 여운 남은 아군에게 닿으면 출혈, 화상, 둔화를 없앤다.</dd>
       </dl>
       <h3>스킬</h3>
         <p class="slot"><kbd>Q</kbd> 처음부터 있습니다. 든 무기에 따라 다릅니다.</p>
         <ul class="kit" aria-label="종지기의 스킬: Q">
-          <li><p class="kit-h"><b>걸어 두는 종</b></p><p class="how">손종을 들었을 때 · 쿨타임 9초</p><p>커서 위치에 종을 설치합니다. 종은 2초마다 한 번씩 다섯 번 울립니다. 울릴 때마다 주변 적에게 피해를 주고 아군의 체력을 회복하며, 맞은 대상에게 여운을 남깁니다.</p></li>
-          <li><p class="kit-h"><b>종 씌우기</b></p><p class="how">종망치를 들었을 때 · 쿨타임 9초</p><p>가까운 적 하나에게 종을 씌웁니다. 종은 2초마다 한 번씩 다섯 번 울립니다. 울릴 때마다 주변 적에게 피해를 주고 아군의 체력을 회복하며, 맞은 대상에게 여운을 남깁니다.</p></li>
+          <li><p class="kit-h"><b>걸어 두는 종</b></p><p class="how">손종을 들었을 때 · 쿨타임 9초</p><p>종을 설치한다. 2초마다 울려 주변 적에게 피해를 주고 아군을 회복한다.</p></li>
+          <li><p class="kit-h"><b>종 씌우기</b></p><p class="how">종망치를 들었을 때 · 쿨타임 9초</p><p>가까운 적 하나에게 종을 씌운다. 2초마다 울려 주변 적에게 피해를 주고 아군을 회복한다.</p></li>
         </ul>
         <p class="slot"><kbd>E</kbd> 레벨 2에 셋 중 하나를 고릅니다.</p>
         <ul class="kit" aria-label="종지기의 스킬: E">
-          <li><p class="kit-h"><b>튕기는 종소리</b></p><p class="how">울림 30 사용 · 쿨타임 6초</p><p>종소리가 겨눈 적부터 적, 아군, 설치한 종 사이를 네 번 튑니다. 적에게는 피해를 주고 아군은 체력을 회복합니다. 여운이 남은 대상에게는 피해가 3배, 회복이 2배이고, 한 번 더 튑니다. 많으면 여덟 번까지 튑니다.</p></li>
-          <li><p class="kit-h"><b>오래 남는 소리</b></p><p class="how">울림 10 사용 · 쿨타임 6초</p><p>앞으로 낮은 종소리를 보내 적에게 피해를 줍니다. 맞은 적에게는 여운이 4초 동안 남습니다.</p></li>
-          <li><p class="kit-h"><b>종 당겨 울리기</b></p><p class="how">울림 15 사용 · 쿨타임 4초</p><p>설치한 종을 바로 한 번 크게 울립니다. 종이 멀리 있어도 됩니다. 종 주변의 적에게 큰 피해를 주고 여운을 남깁니다. 설치한 종이 없으면 쓸 수 없습니다.</p></li>
+          <li><p class="kit-h"><b>튕기는 종소리</b></p><p class="how">울림 30 사용 · 쿨타임 6초</p><p>겨눈 적부터 적, 아군, 종을 네 번 튄다. 적은 피해, 아군은 회복. 여운이 남았으면 더 세고 한 번 더 튄다.</p></li>
+          <li><p class="kit-h"><b>오래 남는 소리</b></p><p class="how">울림 10 사용 · 쿨타임 6초</p><p>앞으로 낮은 종소리를 보내 적을 친다. 맞은 적에게 여운이 4초 남는다.</p></li>
+          <li><p class="kit-h"><b>종 당겨 울리기</b></p><p class="how">울림 15 사용 · 쿨타임 4초</p><p>걸어 둔 종을 멀리서도 바로 크게 울린다. 맞은 적에게 여운이 남는다. 종이 없으면 못 쓴다.</p></li>
         </ul>
         <p class="slot"><kbd>R</kbd> 레벨 3에 셋 중 하나를 고릅니다.</p>
         <ul class="kit" aria-label="종지기의 스킬: R">
-          <li><p class="kit-h"><b>종 옮겨 타기</b></p><p class="how">쿨타임 6초</p><p>설치한 종으로 날아갑니다. 떠난 자리와 내린 자리의 적에게 피해를 주고 아군의 체력을 회복합니다. 나는 동안에는 피해를 받지 않습니다. 가까이에 종이 없으면 겨눈 쪽으로 6 m 날아갑니다.</p></li>
-          <li><p class="kit-h"><b>여운 밟기</b></p><p class="how">쿨타임 5초</p><p>가까운 적에게 뛰어가 종으로 내려칩니다. 여운이 남은 적에게는 피해가 3배입니다. 뛰는 동안에는 피해를 받지 않고, 내려친 뒤 1.5초 동안 받는 피해가 40% 줄어듭니다.</p></li>
-          <li><p class="kit-h"><b>뒤집어쓴 종</b></p><p class="how">쿨타임 6초</p><p>종을 뒤집어써서 2.5초 동안 받는 피해를 40% 줄입니다. 종을 벗을 때 주변 적에게 피해를 주고 아군의 체력을 회복합니다. 여운이 남은 대상에게는 피해가 3배, 회복이 2배입니다.</p></li>
+          <li><p class="kit-h"><b>종 옮겨 타기</b></p><p class="how">쿨타임 6초</p><p>걸어 둔 종으로 날아간다. 떠나고 내린 곳의 적은 피해, 아군은 회복. 나는 동안 안 맞는다. 종이 없으면 겨눈 쪽 6 m.</p></li>
+          <li><p class="kit-h"><b>여운 밟기</b></p><p class="how">쿨타임 5초</p><p>겨눈 적에게 뛰어 종으로 내려친다. 여운이 남은 적은 피해 3배. 뛸 땐 안 맞고 그 뒤 1.5초는 덜 받는다.</p></li>
+          <li><p class="kit-h"><b>뒤집어쓴 종</b></p><p class="how">쿨타임 6초</p><p>종을 뒤집어써 받는 피해를 줄인다. 벗을 때 주변 적에게 피해, 아군 회복. 여운이 남은 대상에게는 더 세다.</p></li>
         </ul>
         <p class="slot"><kbd>T</kbd> 레벨 5에 둘 중 하나를 고릅니다.</p>
         <ul class="kit" aria-label="종지기의 스킬: T">
-          <li><p class="kit-h"><b>세 번 부름</b></p><p class="how">울림 60 사용 · 쿨타임 24초</p><p>종을 세 번 크게 울립니다. 울릴 때마다 넓은 범위의 적에게 피해를 주고 아군의 체력을 회복합니다. 세 번째에는 쓰러진 아군도 일어납니다.</p></li>
-          <li><p class="kit-h"><b>쉬지 않는 종</b></p><p class="how">울림 60 사용 · 쿨타임 24초</p><p>설치한 종이 3초 동안 여덟 번 연달아 울립니다. 울릴 때마다 종 주변의 적에게 피해를 주고 여운을 남깁니다. 설치한 종이 없으면 내가 서 있는 자리에서 울립니다.</p></li>
+          <li><p class="kit-h"><b>세 번 부름</b></p><p class="how">울림 60 사용 · 쿨타임 24초</p><p>종을 세 번 울려 적에게 피해를 주고 아군을 회복한다. 세 번째는 쓰러진 아군도 일으킨다.</p></li>
+          <li><p class="kit-h"><b>쉬지 않는 종</b></p><p class="how">울림 60 사용 · 쿨타임 24초</p><p>걸어 둔 종이 3초 동안 여덟 번 잇달아 울린다. 맞은 적에게 여운을 남긴다. 종이 없으면 내가 선 자리에서 울린다.</p></li>
         </ul>
         <p class="slot"><kbd>오른쪽 클릭</kbd> 처음부터 있습니다.</p>
         <ul class="kit" aria-label="종지기의 스킬: 오른쪽 클릭">
-          <li><p class="kit-h"><b>되부름</b></p><p class="how">울림 30 사용 · 쿨타임 15초</p><p>나와 주변 아군이 최근 2초 동안 잃은 체력의 절반을 회복합니다. 한 사람은 최대 체력의 20%까지입니다. 쓰러진 아군은 일으키지 못합니다.</p></li>
+          <li><p class="kit-h"><b>되부름</b></p><p class="how">울림 30 사용 · 쿨타임 15초</p><p>나와 주변 아군이 최근 2초 동안 잃은 체력의 절반을 회복한다(각자 최대 체력의 20%까지). 쓰러진 아군은 못 일으킨다.</p></li>
         </ul>
       <h3>특성</h3>
       <ul class="paths">
@@ -118,42 +133,45 @@
   </section>
   <section class="klass" id="typemage" aria-labelledby="h-typemage">
     <div class="show">
-      <canvas data-turn="2" role="img" aria-label="활자술사의 모습"></canvas>
-      <p class="hands" role="group" aria-label="무기"><button type="button" data-hand="0" aria-pressed="true">활자 지팡이</button><button type="button" data-hand="1" aria-pressed="false">활자첩</button></p>
+      <canvas data-art="CLASSES:typemage-0" data-mode="turn" role="img" aria-label="활자술사의 모습"></canvas>
+      <p class="hands" role="group" aria-label="무기"><button type="button" data-hand="CLASSES:typemage-0" aria-pressed="true">활자 지팡이</button><button type="button" data-hand="CLASSES:typemage-1" aria-pressed="false">활자첩</button></p>
+      <p class="drag">캐릭터 그림을 옆으로 끌면 그림이 돌아갑니다.</p>
     </div>
     <div class="about">
+      <p class="tags"><span class="rank">1막부터</span></p>
       <h2 id="h-typemage">활자술사</h2>
       <p>멀리서 싸웁니다. 바닥에 글자를 깔고, 적이 모이면 한꺼번에 터뜨립니다.</p>
       <dl>
-        <dt>자원</dt><dd><b>활자</b> (최대 12) 글자 하나를 깔 때 1개를 씁니다. 글자가 터지거나 사라지면 돌려받습니다.</dd>
-        <dt>글자</dt><dd>기본 공격과 스킬로 바닥에 깝니다. 글자 위에 있는 적은 느려집니다. 글자를 터뜨리면 주변 적이 피해를 받습니다. 12초가 지나면 사라집니다.</dd>
+        <dt>자원</dt><dd><b>활자</b> (최대 12) 바닥에 글자 하나를 깔 때 활자 1개를 씁니다. 그 글자가 터지거나 사라지면 돌려받습니다.</dd>
+        <dt>글자</dt><dd>기본 공격과 스킬로 바닥에 깝니다. 글자 위에 있는 적은 느려집니다. 글자를 터뜨리면 주변 적이 피해를 받습니다. 글자가 터지면 가까이 있는 글자도 따라 터집니다. 12초가 지나면 사라집니다.</dd>
+        <dt>타고난 것</dt><dd>(레벨 4) 내가 깐 글자 위에 서 있으면 받는 피해가 20% 줄어듭니다.</dd>
       </dl>
       <h3>스킬</h3>
         <p class="slot"><kbd>Q</kbd> 처음부터 있습니다. 든 무기에 따라 다릅니다.</p>
         <ul class="kit" aria-label="활자술사의 스킬: Q">
-          <li><p class="kit-h"><b>글줄 세우기</b></p><p class="how">활자 지팡이를 들었을 때 · 쿨타임 5초</p><p>겨눈 곳의 적에게 피해를 주고, 글자 다섯 개를 한 줄로 깝니다. 글자 위에 있는 적은 느려집니다.</p></li>
-          <li><p class="kit-h"><b>끌어모으기</b></p><p class="how">활자첩을 들었을 때 · 쿨타임 5초</p><p>바닥에 깔아 둔 글자를 겨눈 곳으로 모으고, 그 자리의 적에게 피해를 줍니다. 모인 글자는 하나만 터뜨려도 이어서 터집니다.</p></li>
+          <li><p class="kit-h"><b>글줄 세우기</b></p><p class="how">활자 지팡이를 들었을 때 · 쿨타임 5초</p><p>적에게 피해를 주고 글자를 한 줄로 깐다. 글자를 밟은 적은 느려진다.</p></li>
+          <li><p class="kit-h"><b>끌어모으기</b></p><p class="how">활자첩을 들었을 때 · 쿨타임 5초</p><p>깔아 둔 글자를 겨눈 곳으로 모으고 적에게 피해를 준다. 모인 글자는 이어서 터진다.</p></li>
         </ul>
         <p class="slot"><kbd>E</kbd> 레벨 2에 셋 중 하나를 고릅니다.</p>
         <ul class="kit" aria-label="활자술사의 스킬: E">
-          <li><p class="kit-h"><b>차례로 읽기</b></p><p class="how">쿨타임 6초</p><p>겨눈 곳의 적에게 피해를 주고, 그 주변에 깔아 둔 글자를 깐 순서대로 하나씩 터뜨립니다. 나중에 터지는 글자일수록 피해가 큽니다.</p></li>
-          <li><p class="kit-h"><b>밑줄 긋기</b></p><p class="how">쿨타임 4.5초</p><p>앞으로 긴 줄을 그어, 줄에 닿은 적에게 피해를 줍니다. 줄에 닿은 글자는 모두 터집니다.</p></li>
-          <li><p class="kit-h"><b>밟으면 터지기</b></p><p class="how">쿨타임 9초</p><p>겨눈 곳에 가까운 적 하나에게 피해를 주고 표시를 남깁니다. 6초 동안 그 적이 내 글자를 밟으면 글자가 저절로 터집니다.</p></li>
+          <li><p class="kit-h"><b>차례로 읽기</b></p><p class="how">쿨타임 6초</p><p>겨눈 곳을 치고, 그 7 m 안의 내 글자를 먼저 깐 것부터 하나씩 터뜨린다. 뒤에 터질수록 세다.</p></li>
+          <li><p class="kit-h"><b>밑줄 긋기</b></p><p class="how">쿨타임 4.5초</p><p>앞으로 긴 줄을 그어 닿은 적에게 피해를 준다. 줄에 닿은 글자가 모두 터진다.</p></li>
+          <li><p class="kit-h"><b>밟으면 터지기</b></p><p class="how">쿨타임 9초</p><p>겨눈 곳에 가까운 적에게 피해를 주고 표시한다. 6초 동안 그 적이 밟는 글자가 저절로 터진다.</p></li>
         </ul>
         <p class="slot"><kbd>R</kbd> 레벨 3에 셋 중 하나를 고릅니다.</p>
         <ul class="kit" aria-label="활자술사의 스킬: R">
-          <li><p class="kit-h"><b>길 따라 쓰기</b></p><p class="how">쿨타임 6초</p><p>겨눈 쪽으로 빠르게 달려가면서, 지나온 길에 글자 여섯 개를 한 줄로 깝니다. 달리는 동안에는 피해를 받지 않습니다.</p></li>
-          <li><p class="kit-h"><b>행간에 숨기</b></p><p class="how">쿨타임 7초</p><p>주변 적에게 피해를 주고 가까운 내 글자를 터뜨리면서, 겨눈 쪽으로 빠르게 비켜납니다. 비켜나는 동안에는 피해를 받지 않습니다. 그 뒤 0.9초 동안 적이 나를 노리지 못합니다.</p></li>
-          <li><p class="kit-h"><b>글자 데려가기</b></p><p class="how">쿨타임 6초</p><p>겨눈 곳으로 뛰어가 주변 적에게 피해를 줍니다. 깔아 둔 글자도 함께 따라와서 내린 자리에 다시 깔립니다. 뛰는 동안에는 피해를 받지 않습니다.</p></li>
+          <li><p class="kit-h"><b>길 따라 쓰기</b></p><p class="how">쿨타임 6초</p><p>피해를 안 받고 겨눈 쪽으로 달려간다. 지나온 길에 글자 여섯 개를 한 줄로 깐다.</p></li>
+          <li><p class="kit-h"><b>행간에 숨기</b></p><p class="how">쿨타임 7초</p><p>주변 적에게 피해를 주고 4 m 안의 글자를 터뜨리며 겨눈 쪽으로 비켜난다. 피해를 안 받고, 적은 0.9초 동안 나를 놓친다.</p></li>
+          <li><p class="kit-h"><b>글자 데려가기</b></p><p class="how">쿨타임 6초</p><p>피해를 안 받고 겨눈 곳으로 뛴다. 주변에 깔아 둔 글자가 따라와 내린 자리에 깔리고, 거기 있던 적은 피해를 받는다.</p></li>
         </ul>
         <p class="slot"><kbd>T</kbd> 레벨 5에 둘 중 하나를 고릅니다.</p>
         <ul class="kit" aria-label="활자술사의 스킬: T">
-          <li><p class="kit-h"><b>전체 찍기</b></p><p class="how">쿨타임 22초</p><p>겨눈 곳에 큰 피해를 주고, 바닥에 깔아 둔 글자를 전부 두 번씩 터뜨립니다.</p></li>
-          <li><p class="kit-h"><b>글자 날리기</b></p><p class="how">쿨타임 20초</p><p>겨눈 곳에 가까운 적 하나에게 큰 피해를 줍니다. 바닥에 깔아 둔 글자가 모두 그 적에게 날아가 하나씩 피해를 더 줍니다.</p></li>
+          <li><p class="kit-h"><b>전체 찍기</b></p><p class="how">쿨타임 22초</p><p>겨눈 곳에 큰 피해를 주고 깔아 둔 글자를 전부 두 번씩 터뜨린다.</p></li>
+          <li><p class="kit-h"><b>글자 날리기</b></p><p class="how">쿨타임 20초</p><p>겨눈 곳에 가까운 적에게 피해를 준다. 깔아 둔 글자가 모두 그 적에게 날아가 박힌다.</p></li>
         </ul>
         <p class="slot"><kbd>오른쪽 클릭</kbd> 처음부터 있습니다.</p>
         <ul class="kit" aria-label="활자술사의 스킬: 오른쪽 클릭">
-          <li><p class="kit-h"><b>괄호</b></p><p class="how">활자 2 사용 · 쿨타임 15초</p><p>겨눈 곳의 적에게 피해를 주고 2.5초 동안 이동하지 못하게 합니다. 묶인 적은 움직이지 못해도 공격은 하니 가까이 가지 마세요. 이 스킬에 쓴 활자 2개는 돌아오지 않고, 시간이 지나야 다시 찹니다.</p></li>
+          <li><p class="kit-h"><b>괄호</b></p><p class="how">활자 2 사용 · 쿨타임 15초</p><p>적을 2.5초 동안 못 움직이게 한다. 묶인 적도 공격은 한다. 쓴 활자 2개는 돌아오지 않고, 시간이 지나야 다시 찬다.</p></li>
         </ul>
       <h3>특성</h3>
       <ul class="paths">
@@ -163,22 +181,211 @@
       </ul>
     </div>
   </section>
+  <section class="klass" id="fencewarden" aria-labelledby="h-fencewarden">
+    <div class="show">
+      <canvas data-art="CLASSES:fencewarden-0" data-mode="turn" data-start="3" role="img" aria-label="울타리지기의 모습"></canvas>
+      <p class="hands" role="group" aria-label="무기"><button type="button" data-hand="CLASSES:fencewarden-0" aria-pressed="true">방패와 망치</button><button type="button" data-hand="CLASSES:fencewarden-1" aria-pressed="false">방패와 창</button></p>
+      <p class="drag">캐릭터 그림을 옆으로 끌면 그림이 돌아갑니다.</p>
+    </div>
+    <div class="about">
+      <p class="tags"><span class="rank">2막과 3막</span></p>
+      <h2 id="h-fencewarden">울타리지기</h2>
+      <p>기본 공격의 두 번째 타를 맞히거나 방패로 막으면 울타리가 1개 생깁니다. Q를 쓰면 모은 울타리를 모두 깨며 공격합니다.</p>
+      <dl>
+        <dt>자원</dt><dd><b>울타리</b> (최대 4) 많이 모아 Q로 깰수록 더 셉니다.</dd>
+        <dt>타고난 것</dt><dd><b>울타리 모으기</b> 서 있거나 걸을 때는 방패를 듭니다. 앞에서 온 공격을 방패로 막으면 피해가 57% 줄고 울타리가 1개 쌓입니다. 4개까지 쌓입니다.</dd>
+      </dl>
+      <h3>스킬</h3>
+        <p class="slot"><kbd>Q</kbd> 처음부터 있습니다. 든 무기에 따라 다릅니다.</p>
+        <ul class="kit" aria-label="울타리지기의 스킬: Q">
+          <li><p class="kit-h"><b>울타리 깨기</b></p><p class="how">방패와 망치를 들었을 때 · 쿨타임 3초</p><p>앞을 넓게 친다. 모은 울타리를 모두 깨며, 많이 깰수록 넓고 세다. 기본 공격의 두 번째 타를 맞히거나 방패로 막으면 울타리가 1개 생긴다.</p></li>
+          <li><p class="kit-h"><b>창살 밀기</b></p><p class="how">방패와 창을 들었을 때 · 쿨타임 3초</p><p>앞으로 길게 찌른다. 모은 울타리를 모두 깨며, 많이 깰수록 길고 세다. 기본 공격의 두 번째 타를 맞히거나 방패로 막으면 울타리가 1개 생긴다.</p></li>
+        </ul>
+        <p class="slot"><kbd>E</kbd> 레벨 2에 셋 중 하나를 고릅니다.</p>
+        <ul class="kit" aria-label="울타리지기의 스킬: E">
+          <li><p class="kit-h"><b>받은 만큼</b></p><p class="how">쿨타임 5초</p><p>방패로 막은 공격의 피해를 모아 둔다. 이 스킬을 쓰면 모은 만큼 앞의 적에게 피해를 준다.</p></li>
+          <li><p class="kit-h"><b>방패 들고 치기</b></p><p class="how">쿨타임 11초</p><p>앞을 짧게 친다. 그 뒤 4초 동안 때리는 중에도 방패가 안 내려간다.</p></li>
+          <li><p class="kit-h"><b>가둬 두기</b></p><p class="how">쿨타임 8초</p><p>모은 울타리를 모두 겨눈 곳에 박아 적을 친다. 많이 박을수록 넓고 세며, 보스가 아닌 적은 2초 묶인다. 울타리가 없으면 좁고 약하게 나간다.</p></li>
+        </ul>
+        <p class="slot"><kbd>R</kbd> 레벨 3에 셋 중 하나를 고릅니다.</p>
+        <ul class="kit" aria-label="울타리지기의 스킬: R">
+          <li><p class="kit-h"><b>맞으러 가기</b></p><p class="how">쿨타임 6초</p><p>겨눈 곳으로 달려가며 길의 적을 친다. 2.5초 동안 옆이나 뒤에서 맞아도 방패로 막는다.</p></li>
+          <li><p class="kit-h"><b>말뚝 벽 세우기</b></p><p class="how">쿨타임 18초</p><p>뒤로 물러서며 앞에 말뚝 벽을 4초 세운다. 적은 못 지나가고, 달려들던 적은 부딪혀 기절한다.</p></li>
+          <li><p class="kit-h"><b>비켜 막기</b></p><p class="how">쿨타임 3.5초</p><p>짧게 비켜 서고 2초 동안 받는 피해가 줄어든다. 그동안 방패로 막으면 울타리가 1개 더 생긴다.</p></li>
+        </ul>
+        <p class="slot"><kbd>T</kbd> 레벨 5에 셋 중 하나를 고릅니다.</p>
+        <ul class="kit" aria-label="울타리지기의 스킬: T">
+          <li><p class="kit-h"><b>나라의 울타리</b></p><p class="how">쿨타임 20초</p><p>둘레에 큰 말뚝 원을 세운다. 원 안의 모두는 6초 동안 받는 피해가 줄어들고, 적은 밀려나 기절한다.</p></li>
+          <li><p class="kit-h"><b>모두 받아 내기</b></p><p class="how">쿨타임 20초</p><p>4초 동안 걸으며 옆이나 뒤에서 맞아도 방패로 막고 받는 피해가 크게 줄어든다. 끝나면 둘레의 적 모두를 친다. 그동안 막아 낸 피해가 많을수록 더 세다.</p></li>
+          <li><p class="kit-h"><b>줄줄이 무너뜨리기</b></p><p class="how">쿨타임 18초</p><p>모은 울타리를 모두 앞으로 길게 무너뜨린다. 많이 무너뜨릴수록 길고 세다. 울타리가 없으면 짧고 약하게 나간다.</p></li>
+        </ul>
+        <p class="slot"><kbd>오른쪽 클릭</kbd> 처음부터 있습니다.</p>
+        <ul class="kit" aria-label="울타리지기의 스킬: 오른쪽 클릭">
+          <li><p class="kit-h"><b>사방 막기</b></p><p class="how">쿨타임 15초</p><p>울타리 2개를 쓴다. 나와 둘레의 동료는 3초 동안 받는 피해가 줄어들고, 밀리거나 기절하지 않는다.</p></li>
+        </ul>
+      <h3>특성</h3>
+      <ul class="paths">
+          <li><b>받기</b><span>방패로 막기를 강화합니다.</span></li>
+          <li><b>깨기</b><span>울타리를 깨는 공격을 강화합니다.</span></li>
+      </ul>
+    </div>
+  </section>
+  <section class="klass" id="gapwalker" aria-labelledby="h-gapwalker">
+    <div class="show">
+      <canvas data-art="CLASSES:gapwalker-0" data-mode="turn" role="img" aria-label="틈새꾼의 모습"></canvas>
+      <p class="hands" role="group" aria-label="무기"><button type="button" data-hand="CLASSES:gapwalker-0" aria-pressed="true">쌍단검</button><button type="button" data-hand="CLASSES:gapwalker-1" aria-pressed="false">석궁</button></p>
+      <p class="drag">캐릭터 그림을 옆으로 끌면 그림이 돌아갑니다.</p>
+    </div>
+    <div class="about">
+      <p class="tags"><span class="rank">2막과 3막</span></p>
+      <h2 id="h-gapwalker">틈새꾼</h2>
+      <p>다음 스킬을 강화해 두고 적 하나를 세게 때립니다.</p>
+      <dl>
+        <dt>자원</dt><dd><b>틈</b> (최대 5) 기본 공격을 맞히면 1씩 찹니다.</dd>
+        <dt>타고난 것</dt><dd><b>다음 스킬 강화</b> Q는 때리지 않습니다. 다음에 쓰는 E, R, T 스킬 하나에 Q의 효과를 붙입니다.</dd>
+      </dl>
+      <h3>스킬</h3>
+        <p class="slot"><kbd>Q</kbd> 처음부터 있습니다. 든 무기에 따라 다릅니다.</p>
+        <ul class="kit" aria-label="틈새꾼의 스킬: Q">
+          <li><p class="kit-h"><b>다시 붙이기</b></p><p class="how">쌍단검을 들었을 때 · 쿨타임 7초</p><p>다음 스킬을 강화한다. E, T를 쓰면 잠시 뒤 절반의 힘으로 한 번 더 때린다. R을 쓰면 3초 안에 한 번 더 쓸 수 있다.</p></li>
+          <li><p class="kit-h"><b>묶어서 붙이기</b></p><p class="how">석궁을 들었을 때 · 쿨타임 7초</p><p>다음 스킬을 강화한다. E, T를 쓰면 맞은 적이 잠시 움직이지 못한다. R을 쓰면 출발한 자리 둘레의 적이 움직이지 못한다. 보스는 느려지기만 한다.</p></li>
+        </ul>
+        <p class="slot"><kbd>E</kbd> 레벨 2에 셋 중 하나를 고릅니다.</p>
+        <ul class="kit" aria-label="틈새꾼의 스킬: E">
+          <li><p class="kit-h"><b>등 찌르기</b></p><p class="how">틈 1 사용 · 쿨타임 5초</p><p>앞의 좁은 자리를 찌른다. 적의 등을 찌르면 피해가 2배이고 틈 1이 돌아온다.</p></li>
+          <li><p class="kit-h"><b>솎아 내기</b></p><p class="how">틈 1 사용 · 쿨타임 5초</p><p>내 둘레를 벤다. 체력이 3분의 1보다 적은 적은 피해를 3배로 받고 틈 1이 돌아온다. 보스는 2배로 받는다.</p></li>
+          <li><p class="kit-h"><b>늦게 떨어지는 송곳</b></p><p class="how">틈 1 사용 · 쿨타임 6초</p><p>송곳 여러 개를 높이 던진다. 1.2초 뒤 겨눈 곳에 한꺼번에 떨어져 큰 피해를 준다.</p></li>
+        </ul>
+        <p class="slot"><kbd>R</kbd> 레벨 3에 셋 중 하나를 고릅니다.</p>
+        <ul class="kit" aria-label="틈새꾼의 스킬: R">
+          <li><p class="kit-h"><b>꿰뚫고 가기</b></p><p class="how">쿨타임 3초</p><p>앞으로 돌진하며 지나간 적을 베고 잠깐 느리게 한다. 느려지거나 묶인 적을 지나가면 훨씬 세게 벤다. 돌진하는 동안 피해를 받지 않는다.</p></li>
+          <li><p class="kit-h"><b>분신 남기기</b></p><p class="how">쿨타임 3초</p><p>피해를 안 받고 비켜난다. 서 있던 자리에 나와 똑같이 생긴 분신이 4초 남아, 다음에 쓰는 E, T를 그 자리에서 약하게 따라 한다.</p></li>
+          <li><p class="kit-h"><b>자리 바꾸기</b></p><p class="how">쿨타임 3초</p><p>겨눈 적과 자리를 맞바꾸고 그 적을 친다. 보스, 정예, 빨간 표시를 띄운 적은 바꾸지 않고 등 뒤로 가서 친다.</p></li>
+        </ul>
+        <p class="slot"><kbd>T</kbd> 레벨 5에 셋 중 하나를 고릅니다.</p>
+        <ul class="kit" aria-label="틈새꾼의 스킬: T">
+          <li><p class="kit-h"><b>마침표 찍기</b></p><p class="how">틈 3 사용 · 쿨타임 10초</p><p>겨눈 곳을 잠시 뒤 아주 세게 찌른다. 묶이거나 기절한 적은 더 큰 피해를 받는다.</p></li>
+          <li><p class="kit-h"><b>분신 몰려들기</b></p><p class="how">틈 3 사용 · 쿨타임 18초</p><p>둘레의 적마다 등 뒤에 분신이 하나씩 나타나 찌른다. 분신은 여섯이고, 적이 적으면 남는 분신이 같은 적을 또 찌른다.</p></li>
+          <li><p class="kit-h"><b>자취 감추기</b></p><p class="how">틈 3 사용 · 쿨타임 14초</p><p>둘레를 세게 베고 2초 동안 사라진다. 적은 나를 못 보고 멈춰 선다. 사라져 있는 동안 적을 때려도 다시 보이지 않는다.</p></li>
+        </ul>
+        <p class="slot"><kbd>오른쪽 클릭</kbd> 처음부터 있습니다.</p>
+        <ul class="kit" aria-label="틈새꾼의 스킬: 오른쪽 클릭">
+          <li><p class="kit-h"><b>발 걸기</b></p><p class="how">틈 2 사용 · 쿨타임 15초</p><p>둘레의 적 모두의 발을 걸어 3초 동안 못 움직이게 한다. 걸린 적은 그동안 피해를 1.2배로 받는다. 보스는 묶이지 않고 느려진다.</p></li>
+        </ul>
+      <h3>특성</h3>
+      <ul class="paths">
+          <li><b>몸놀림</b><span>기본 공격과 살아남기를 강화합니다.</span></li>
+          <li><b>붙이는 법</b><span>Q의 강화를 자주 쓰거나 세게 씁니다.</span></li>
+      </ul>
+    </div>
+  </section>
+  <section class="klass" id="knotter" aria-labelledby="h-knotter">
+    <div class="show">
+      <canvas data-art="CLASSES:knotter-0" data-mode="turn" role="img" aria-label="매듭꾼의 모습"></canvas>
+      <p class="hands" role="group" aria-label="무기"><button type="button" data-hand="CLASSES:knotter-0" aria-pressed="true">작살</button><button type="button" data-hand="CLASSES:knotter-1" aria-pressed="false">갈고리 밧줄</button></p>
+      <p class="drag">캐릭터 그림을 옆으로 끌면 그림이 돌아갑니다.</p>
+    </div>
+    <div class="about">
+      <p class="tags"><span class="rank">2막과 3막</span></p>
+      <h2 id="h-knotter">매듭꾼</h2>
+      <p>Q로 땅에 매듭을 묶습니다. 다시 누르면 매듭으로 돌아가며 적을 끌어옵니다.</p>
+      <dl>
+        <dt>자원</dt><dd><b>밧줄</b> (최대 100) 매듭으로 돌아가면 40이 찹니다.</dd>
+        <dt>타고난 것</dt><dd><b>매듭으로 돌아가기</b> Q로 매듭을 묶고, 6초 안에 Q를 다시 누르면 매듭으로 빠르게 돌아갑니다. 지나는 길의 적은 피해를 받고 끌려옵니다.</dd>
+      </dl>
+      <h3>스킬</h3>
+        <p class="slot"><kbd>Q</kbd> 처음부터 있습니다. 든 무기에 따라 다릅니다.</p>
+        <ul class="kit" aria-label="매듭꾼의 스킬: Q">
+          <li><p class="kit-h"><b>작살 꽂기</b></p><p class="how">작살을 들었을 때 · 쿨타임 5초</p><p>앞의 땅에 작살을 꽂아 매듭을 묶는다. 다시 누르면 매듭으로 돌아가며 길 위의 적을 치고 끌어온다. 멀리서 돌아올수록 피해가 크다.</p></li>
+          <li><p class="kit-h"><b>발밑 매듭</b></p><p class="how">갈고리 밧줄을 들었을 때 · 쿨타임 5초</p><p>둘레의 적을 치고 선 자리에 매듭을 묶는다. 다시 누르면 매듭으로 돌아가며 길 위의 적을 치고 끌어온다. 멀리서 돌아올수록 피해가 크다.</p></li>
+        </ul>
+        <p class="slot"><kbd>E</kbd> 레벨 2에 셋 중 하나를 고릅니다.</p>
+        <ul class="kit" aria-label="매듭꾼의 스킬: E">
+          <li><p class="kit-h"><b>둘 묶기</b></p><p class="how">밧줄 15 사용 · 쿨타임 9초</p><p>적 둘을 6초 동안 줄로 묶는다. 하나가 맞으면 다른 하나도 절반의 피해를 받는다. 매듭으로 돌아가며 하나를 끌어오면 다른 하나도 끌려온다. 적이 하나뿐이면 그 적이 1.3배의 피해를 받는다.</p></li>
+          <li><p class="kit-h"><b>갈고리 걸기</b></p><p class="how">밧줄 15 사용 · 쿨타임 7초</p><p>앞의 먼 적들을 매듭과 나를 잇는 줄 위로 끌어온다. 매듭이 없으면 내 앞으로 끌어온다. 보스는 안 끌려오고, 2배의 피해를 받고 느려진다.</p></li>
+          <li><p class="kit-h"><b>구명줄 매기</b></p><p class="how">밧줄 15 사용 · 쿨타임 12초</p><p>4초 동안 구명줄을 맨다. 그동안 처음 맞을 때 받는 피해가 50% 줄고 바로 매듭으로 돌아간다. 매듭이 없으면 피해만 줄어든다.</p></li>
+        </ul>
+        <p class="slot"><kbd>R</kbd> 레벨 3에 셋 중 하나를 고릅니다.</p>
+        <ul class="kit" aria-label="매듭꾼의 스킬: R">
+          <li><p class="kit-h"><b>끝까지 풀기</b></p><p class="how">밧줄 15 사용 · 쿨타임 7초</p><p>피해를 안 받고 아주 멀리 달려간다. 멀리서 매듭으로 돌아올수록 피해가 크다.</p></li>
+          <li><p class="kit-h"><b>크게 돌기</b></p><p class="how">밧줄 15 사용 · 쿨타임 7초</p><p>매듭을 가운데 두고 줄 끝을 잡은 채 반 바퀴 돈다. 줄이 지나간 자리의 적이 모두 피해를 받는다. 도는 동안 받는 피해가 40% 줄고 맞아도 멈추지 않는다. 매듭이 없으면 앞으로 달리기만 한다.</p></li>
+          <li><p class="kit-h"><b>줄 걸고 넘기</b></p><p class="how">밧줄 15 사용 · 쿨타임 6초</p><p>겨눈 적을 뛰어넘으며 줄을 건다. 넘는 동안은 맞지 않는다. 3초 안에 매듭으로 돌아가면 돌아오는 길 밖에 있어도 그 적이 피해를 받는다.</p></li>
+        </ul>
+        <p class="slot"><kbd>T</kbd> 레벨 5에 셋 중 하나를 고릅니다.</p>
+        <ul class="kit" aria-label="매듭꾼의 스킬: T">
+          <li><p class="kit-h"><b>줄줄이 엮기</b></p><p class="how">밧줄 60 사용 · 쿨타임 18초</p><p>둘레의 적 여섯까지 8초 동안 한 줄로 엮는다. 하나가 맞으면 나머지도 그 4분의 1씩 피해를 받는다. 적이 하나뿐이면 그 적이 1.3배의 피해를 받는다.</p></li>
+          <li><p class="kit-h"><b>쉬지 않고 오가기</b></p><p class="how">밧줄 60 사용 · 쿨타임 22초</p><p>6초 동안 네 번까지, 매듭으로 돌아갈 때마다 떠난 자리에 새 매듭이 묶인다. 이때 돌아오는 피해는 60%이고 밧줄은 안 찬다.</p></li>
+          <li><p class="kit-h"><b>칭칭 감기</b></p><p class="how">밧줄 60 사용 · 쿨타임 18초</p><p>가까운 적에게 줄을 감는다. 5초 동안 그 적과 2.5 m 안의 적이 계속 피해를 받고 느려진다.</p></li>
+        </ul>
+        <p class="slot"><kbd>오른쪽 클릭</kbd> 처음부터 있습니다.</p>
+        <ul class="kit" aria-label="매듭꾼의 스킬: 오른쪽 클릭">
+          <li><p class="kit-h"><b>떨쳐 내기</b></p><p class="how">밧줄 30 사용 · 쿨타임 15초</p><p>둘레의 적을 쳐서 기절시키고 느리게 한다. 나에게 걸린 둔화·묶임·휘감김·출혈·화상이 풀리고 2초 동안 받는 피해가 줄어든다.</p></li>
+        </ul>
+      <h3>특성</h3>
+      <ul class="paths">
+          <li><b>줄 다루기</b><span>매듭으로 돌아가기를 강화합니다.</span></li>
+          <li><b>돌아온 뒤</b><span>끌어온 적을 치는 힘을 강화합니다.</span></li>
+      </ul>
+    </div>
+  </section>
+  <section class="klass" id="lamplighter" aria-labelledby="h-lamplighter">
+    <div class="show">
+      <canvas data-art="CLASSES:lamplighter-0" data-mode="turn" role="img" aria-label="등불지기의 모습"></canvas>
+      <p class="hands" role="group" aria-label="무기"><button type="button" data-hand="CLASSES:lamplighter-0" aria-pressed="true">긴 등불</button><button type="button" data-hand="CLASSES:lamplighter-1" aria-pressed="false">손등불</button></p>
+      <p class="drag">캐릭터 그림을 옆으로 끌면 그림이 돌아갑니다.</p>
+    </div>
+    <div class="about">
+      <p class="tags"><span class="rank">2막과 3막</span></p>
+      <h2 id="h-lamplighter">등불지기</h2>
+      <p>바닥에 불을 놓고, 불에 들어가 회복하며 적을 태웁니다.</p>
+      <dl>
+        <dt>자원</dt><dd><b>기름</b> (최대 100) 1초에 8씩 저절로 찹니다.</dd>
+        <dt>타고난 것</dt><dd><b>불 받기</b> Q로 놓은 불에 나나 동료가 들어서면 체력이 차고 둘레의 적이 탑니다. 적이 밟으면 그 적이 탑니다. 불은 3개까지 둡니다.</dd>
+      </dl>
+      <h3>스킬</h3>
+        <p class="slot"><kbd>Q</kbd> 처음부터 있습니다. 든 무기에 따라 다릅니다.</p>
+        <ul class="kit" aria-label="등불지기의 스킬: Q">
+          <li><p class="kit-h"><b>불 세우기</b></p><p class="how">긴 등불을 들었을 때 · 기름 10 사용 · 쿨타임 4초</p><p>겨눈 곳에 불을 하나 놓는다. 적이 밟으면 그 적이 탄다. 나나 동료가 들어서면 체력을 회복하고 둘레의 적이 더 크게 탄다. 불은 셋까지 놓는다.</p></li>
+          <li><p class="kit-h"><b>불씨 뿌리기</b></p><p class="how">손등불을 들었을 때 · 기름 10 사용 · 쿨타임 4초</p><p>발 앞에 작은 불을 둘 놓는다. 적이 밟으면 그 적이 탄다. 나나 동료가 들어서면 체력을 회복하고 둘레의 적이 더 크게 탄다. 불은 셋까지 놓는다.</p></li>
+        </ul>
+        <p class="slot"><kbd>E</kbd> 레벨 2에 셋 중 하나를 고릅니다.</p>
+        <ul class="kit" aria-label="등불지기의 스킬: E">
+          <li><p class="kit-h"><b>불 잇기</b></p><p class="how">기름 15 사용 · 쿨타임 8초</p><p>놓인 불 사이에 4초 동안 불길이 이어진다. 적이 닿으면 타고, 나와 동료가 지나가면 빨라진다. 불이 하나면 나와 그 불을 잇는다. 불이 없으면 내 둘레가 절반의 힘으로 탄다.</p></li>
+          <li><p class="kit-h"><b>불가로 모으기</b></p><p class="how">기름 15 사용 · 쿨타임 8초</p><p>놓인 불마다 둘레의 적을 태우며 불 곁으로 끌어와 잠깐 묶는다. 보스는 안 끌려오고 피해를 2배로 받는다. 불이 없으면 내 둘레의 적을 절반의 힘으로 태우며 끌어온다.</p></li>
+          <li><p class="kit-h"><b>대신 꺼지기</b></p><p class="how">기름 25 사용 · 쿨타임 18초</p><p>쓸 때 불에서 3.5 m 안에 있던 나와 동료는 3초 동안 맞아도 불 하나가 대신 꺼지고 피해를 받지 않는다. 한 사람마다 두 번까지 막는다. 놓인 불이 없으면 쓸 수 없다.</p></li>
+        </ul>
+        <p class="slot"><kbd>R</kbd> 레벨 3에 셋 중 하나를 고릅니다.</p>
+        <ul class="kit" aria-label="등불지기의 스킬: R">
+          <li><p class="kit-h"><b>불빛 타기</b></p><p class="how">기름 10 사용 · 쿨타임 6초</p><p>멀리 곧게 날아간다. 날아가는 동안 피해를 안 받는다. 지나는 길에 놓인 불을 모두 받는다.</p></li>
+          <li><p class="kit-h"><b>불길 남기기</b></p><p class="how">기름 10 사용 · 쿨타임 5초</p><p>짧게 달려가고, 지나온 자리가 2초 동안 탄다. 밟은 적은 느려진다.</p></li>
+          <li><p class="kit-h"><b>불 붙이기</b></p><p class="how">기름 15 사용 · 쿨타임 7초</p><p>가까운 적에게 뛰어가 새 불을 붙인다. 불은 3초 동안 그 적을 따라다니며 곁의 적도 태운다. 이 불은 못 받는다. 뛰어든 뒤 잠깐 피해를 덜 받는다.</p></li>
+        </ul>
+        <p class="slot"><kbd>T</kbd> 레벨 5에 셋 중 하나를 고릅니다.</p>
+        <ul class="kit" aria-label="등불지기의 스킬: T">
+          <li><p class="kit-h"><b>온 마을의 불</b></p><p class="how">기름 45 사용 · 쿨타임 16초</p><p>놓인 불이 저마다 세 번 크게 타오른다. 곁의 적은 타고 나와 동료는 체력을 회복한다. 쓰러진 동료는 일어난다. 놓인 불이 없으면 내 둘레에서 절반의 힘으로 타오른다.</p></li>
+          <li><p class="kit-h"><b>큰 불</b></p><p class="how">기름 60 사용 · 쿨타임 16초</p><p>놓인 불을 모두 겨눈 곳에 모아 큰 불 하나로 만든다. 큰 불에 들어서면 체력을 회복하고 둘레의 적이 탄다. 모은 불이 많을수록 더 회복하고 더 넓게, 더 세게 탄다. 적이 밟아도 안 꺼진다. 놓인 불이 없어도 큰 불 하나가 놓인다.</p></li>
+          <li><p class="kit-h"><b>밤새 켜기</b></p><p class="how">기름 55 사용 · 쿨타임 26초</p><p>6초 동안 내 스킬의 쿨타임이 세 배 빨리 줄어든다. 구르기는 그대로다.</p></li>
+        </ul>
+        <p class="slot"><kbd>오른쪽 클릭</kbd> 처음부터 있습니다.</p>
+        <ul class="kit" aria-label="등불지기의 스킬: 오른쪽 클릭">
+          <li><p class="kit-h"><b>불빛 가리기</b></p><p class="how">기름 30 사용 · 쿨타임 15초</p><p>둘레의 적을 태우고 1.5초 기절시킨다. 나와 곁의 동료는 잠깐 적의 눈에서 사라진다.</p></li>
+        </ul>
+      <h3>특성</h3>
+      <ul class="paths">
+          <li><b>불 놓기</b><span>놓는 불을 강화합니다.</span></li>
+          <li><b>지키는 법</b><span>버티기와 기본 공격을 강화합니다.</span></li>
+      </ul>
+    </div>
+  </section>
   <section class="band center" aria-labelledby="h-all">
     <h2 id="h-all">모든 직업 공통</h2>
     <p><b><kbd>Space</kbd> 구르기</b><br>빠르게 굴러 공격을 피합니다. 구르기 시작한 뒤 0.19초 동안만 피해를 받지 않으니 맞기 직전에 쓰세요. 몸에 붙은 불이 꺼지고, 이동을 막는 효과도 풀립니다. 쿨타임 5초.</p>
     <p><b><kbd>Tab</kbd> 무기 바꾸기</b><br>레벨 6에 둘째 무기 카드를 고르면 쓸 수 있습니다. 무기를 바꾸면 Q 스킬도 바뀝니다. 바꾸고 2초 안에 기본 공격을 하면 연속 공격의 마지막 타가 바로 나갑니다. 쿨타임 4초.</p>
     <p><b>보스와 싸울 때</b><br>보스는 기절에서 풀린 뒤 10초 동안 다시 기절하지 않습니다. 이동을 막는 스킬은 보스를 느리게만 합니다.</p>
-    <h3>유물</h3>
-    <p>던전에서 얻는 아이템입니다. F를 누르면 쓰고, 한 번 쓰면 없어집니다.</p>
-        <ul class="kit relics" aria-label="유물">
-          <li><p class="kit-h"><kbd>F</kbd><b>덤불 씨앗</b></p><p>서 있는 자리에 6초 동안 덤불을 만듭니다. 덤불 안의 적은 이동하지 못하고 40% 더 큰 피해를 받습니다.</p></li>
-          <li><p class="kit-h"><kbd>F</kbd><b>마지막 출석부</b></p><p>바닥에 뜬 빨간 공격 표시를 모두 없애고, 적을 잠깐 멈추게 합니다.</p></li>
-          <li><p class="kit-h"><kbd>F</kbd><b>식지 않은 저녁</b></p><p>나와 아군의 체력을 60% 회복하고, 쓰러진 아군을 일으킵니다.</p></li>
-        </ul>
-    <p class="acts"><a class="btn go" href="asciigard.html" target="_blank" rel="noopener">바로 하기</a></p>
   </section>
+  <p class="acts"><a class="btn go" href="asciigard.html" target="_blank" rel="noopener">바로 하기</a></p>
 </main>
-<script src="heroes.js"></script>
-<script src="classes.js"></script>
+<script src="dex-classes.js"></script>
+<script src="dex.js"></script>
 </body>
 </html>

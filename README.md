@@ -12,7 +12,7 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 
 파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. [바로 하기]와 파일은 저장이 따로라서, 하던 캐릭터가 서로 이어지지 않습니다.
 
-지금 버전: 1막 `0.0.0-f4bde96f` (2026-12-25 14:38) · 2막 `0.0.0-a2-9f035f1b` · 3막 `0.0.0-a3-950386e3`
+지금 버전: 1막 `0.0.0-4dd4a43b` (2026-12-25 16:02) · 2막 `0.0.0-a2-cff49286` · 3막 `0.0.0-a3-c64a37f7`
 
 ### 게임 진행 방법
 
@@ -108,20 +108,14 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 **세 막이 모두 새 파일입니다.** 함께 할 친구도 새 파일을 받거나 페이지를 새로 고쳐야 합니다. 하던 캐릭터는 그대로 이어집니다.
 
-- 1막과 3막: 종지기의 새 스킬이 여섯 개 생겼습니다. 쓰던 옛 스킬은 비슷한 새 스킬로 바뀌어 있습니다. 이제 일곱 직업의 스킬이 모두 새것입니다
-  - 여운: 종소리에 맞은 대상에게 잠깐 남는 표시입니다. 여운이 남은 대상에게는 몇몇 스킬이 더 세집니다
-  - E 키
-    - 튕기는 종소리: 종소리가 적, 아군, 걸어 둔 종 사이를 네 번 튑니다. 적은 다치고 아군은 회복합니다
-    - 종 당겨 울리기: 걸어 둔 종을 멀리서도 바로 크게 울립니다. 종이 없으면 못 씁니다
-    - 오래 남는 소리: 앞의 적을 칩니다. 맞은 적에게 여운이 4초 남습니다
-  - R 키
-    - 종 옮겨 타기: 걸어 둔 종으로 날아갑니다. 떠난 자리와 내린 자리의 적은 다치고 아군은 회복합니다
-    - 여운 밟기: 겨눈 적에게 뛰어가 내려칩니다. 여운이 남은 적이면 피해가 3배입니다
-  - T 키
-    - 쉬지 않는 종: 걸어 둔 종이 3초 동안 여덟 번 울립니다. 종이 없으면 내가 선 자리에서 울립니다
-- 활자술사: 휴대폰에서도 스킬 설명이 "커서"라고 하던 것을 "겨눈 곳"으로 고쳤습니다
-- 종지기의 특성 "마지막 한 모금": 전에는 혼자 하면 아무 일도 없었습니다. 이제 세 번째 기본 공격이 적을 맞히면 나도 체력을 조금 회복합니다
-- 2막: 얼어붙은 나루에서 방과 정예를 이겨도 금화가 안 나오던 것을 고쳤습니다
+- 휴대폰: 레벨이 올라 카드를 고를 때, 카드가 스킬 단추를 덮던 것을 고쳤습니다
+- 종지기
+  - 종 옮겨 타기: 벽이나 천막 너머에 걸어 둔 종으로도 날아갑니다. 전에는 벽 앞에서 멈췄습니다
+  - 튕기는 종소리: 맞을 적도 아군도 종도 없으면 "대상 없음"이 뜨고, 울림과 쿨타임을 쓰지 않습니다
+  - "종 없음" 표시는 이제 종이 있어야만 쓸 수 있는 종 당겨 울리기에만 뜹니다
+  - 카드 아래의 여운과 겹울림 설명을 알아보기 쉽게 고쳤습니다
+- 스킬 설명에서 어색하던 말을 고쳤습니다. "덜 아프다"는 "받는 피해가 줄어든다"로, "헛것"은 "분신"으로 적습니다
+- 홈페이지에 [도감](https://just-warrior.github.io/asciigard-play/dex.html)이 생겼습니다. 일곱 직업의 스킬, 1막의 적과 보스, 1막의 장비를 볼 수 있습니다
 
 ## English
 
@@ -133,7 +127,7 @@ Play on a PC in Chrome or Edge, or on a phone in Chrome or Safari. Open Play now
 
 If you want the game as a file, download it, unzip it and double-click `asciigard.html`. The browser version and the file save separately, so characters do not move between them.
 
-Current version: Act 1 `0.0.0-f4bde96f` (2026-12-25 14:38) · Act 2 `0.0.0-a2-9f035f1b` · Act 3 `0.0.0-a3-950386e3`
+Current version: Act 1 `0.0.0-4dd4a43b` (2026-12-25 16:02) · Act 2 `0.0.0-a2-cff49286` · Act 3 `0.0.0-a3-c64a37f7`
 
 ### How the game goes
 
@@ -229,17 +223,11 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 **All three acts are new files.** Friends who play with you need the new file too, or need to reload the page. Your characters carry over.
 
-- Acts 1 and 3: the Bellringer has six new skills. If you had an old one, it is now a similar new one. All seven classes now have their new skills
-  - Echo: a mark your bell leaves for a moment on whoever it reaches. Some skills are stronger on a target with an echo
-  - E key
-    - Skipping Toll: the toll bounces four times between enemies, allies and your placed bell. It damages enemies and heals allies
-    - Pull the Rope: rings your placed bell right away, hard, from any distance. You need a bell placed
-    - Long Hum: hits enemies ahead and leaves an echo on them for 4 seconds
-  - R key
-    - Ride the Bell: you fly to your placed bell. Where you leave and where you land, enemies take damage and allies heal
-    - Step on the Echo: you leap to the enemy you aim at and slam it. An enemy with an echo takes triple damage
-  - T key
-    - Ring Wild: your placed bell rings eight times in 3 seconds. With no bell placed, it rings where you stand
-- Typemage: skill descriptions no longer say "cursor" on phones
-- Bellringer trait "Last Sip": it used to do nothing when you played alone. Now, when your third basic attack hits an enemy, you heal a little too
-- Act 2: rooms and elites in the second dungeon now drop gold. They gave none before
+- Phones: level-up cards no longer cover the skill buttons
+- Bellringer
+  - Ride the Bell: you can now fly to a bell on the other side of a wall or tent. You used to stop at the wall
+  - Skipping Toll: with no enemy, ally or bell in reach, it no longer uses up your Resonance or its cooldown
+  - The "no bell" note now shows only on Pull the Rope, the one skill that needs a bell
+  - The card notes on echoes are clearer
+- Some awkward skill descriptions are rewritten in Korean
+- The website has a new [guide](https://just-warrior.github.io/asciigard-play/en/dex.html): skills for all seven classes, and the enemies, bosses and gear of Act 1

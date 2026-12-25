@@ -1,64 +1,77 @@
 <!doctype html>
-<!-- site-src/content.mjs가 content/에서 만든다. 손으로 고치지 않는다. 글은 site-src의 ko.mjs와 en.mjs에 있다 -->
+<!-- site-src/dex.mjs가 content/에서 만든다. 손으로 고치지 않는다. 글은 site-src의 ko.mjs, en.mjs, dex-words.mjs에 있다 -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Classes and skills | Asciigard</title>
-<meta name="description" content="Every skill, weapon and trait type of the Greatblade, Bellringer and Typemage.">
+<meta name="description" content="Every skill, weapon, innate ability and trait of all seven classes.">
 <meta name="theme-color" content="#04050a">
 <meta property="og:title" content="Classes and skills | Asciigard">
-<meta property="og:description" content="Every skill, weapon and trait type of the Greatblade, Bellringer and Typemage.">
+<meta property="og:description" content="Every skill, weapon, innate ability and trait of all seven classes.">
 <meta property="og:image" content="https://just-warrior.github.io/asciigard-play/og.png">
 <link rel="alternate" hreflang="ko" href="../classes.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2304050a'/%3E%3Ctext x='16' y='25' font-family='monospace' font-size='28' font-weight='bold' text-anchor='middle' fill='%23ff9a3c'%3EA%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="../style.css">
 </head>
-<body class="classes">
-<a class="lang" href="../classes.html" lang="ko" hreflang="ko">한국어</a>
-<a class="home" href="./">← Home</a>
+<body class="dex dex-classes">
+<header class="dexbar">
+  <a class="back" href="./">← Home</a>
+  <nav aria-label="Codex pages"><a href="dex.html">Codex</a><a href="classes.html" aria-current="page">Classes</a><a href="foes.html">Enemies and bosses</a><a href="gear.html">Gear</a></nav>
+  <a class="other" href="../classes.html" lang="ko" hreflang="ko">한국어</a>
+</header>
 <main>
-  <h1 class="page">Act 1 classes and skills</h1>
-  <p class="jump"><a href="#greatblade">Greatblade</a><a href="#bellringer">Bellringer</a><a href="#typemage">Typemage</a></p>
-  <p class="note center">Skill keys are for keyboard movement. With mouse movement, use W, E, R instead of E, R, T.<br>You get traits from cards when you level up. There are three types, and you can mix them.<br>Drag a character sideways to turn it.</p>
+  <h1 class="page">Classes and skills</h1>
+  <nav class="pick" aria-label="Classes">
+    <a href="#greatblade" data-pick="greatblade"><canvas data-art="CLASSES:greatblade-0" data-mode="hover" aria-hidden="true"></canvas><b>Greatblade</b><small>From Act 1</small></a>
+    <a href="#bellringer" data-pick="bellringer"><canvas data-art="CLASSES:bellringer-0" data-mode="hover" aria-hidden="true"></canvas><b>Bellringer</b><small>From Act 1</small></a>
+    <a href="#typemage" data-pick="typemage"><canvas data-art="CLASSES:typemage-0" data-mode="hover" aria-hidden="true"></canvas><b>Typemage</b><small>From Act 1</small></a>
+    <a href="#fencewarden" data-pick="fencewarden"><canvas data-art="CLASSES:fencewarden-0" data-mode="hover" data-start="3" aria-hidden="true"></canvas><b>Fencewarden</b><small>Acts 2 and 3</small></a>
+    <a href="#gapwalker" data-pick="gapwalker"><canvas data-art="CLASSES:gapwalker-0" data-mode="hover" aria-hidden="true"></canvas><b>Gapwalker</b><small>Acts 2 and 3</small></a>
+    <a href="#knotter" data-pick="knotter"><canvas data-art="CLASSES:knotter-0" data-mode="hover" aria-hidden="true"></canvas><b>Knotter</b><small>Acts 2 and 3</small></a>
+    <a href="#lamplighter" data-pick="lamplighter"><canvas data-art="CLASSES:lamplighter-0" data-mode="hover" aria-hidden="true"></canvas><b>Lamplighter</b><small>Acts 2 and 3</small></a>
+  </nav>
+  <p class="note center">Skill keys are for keyboard movement. With mouse movement, use W, E, R instead of E, R, T.<br>You get traits from cards when you level up. You can mix traits from different paths.</p>
   <section class="klass" id="greatblade" aria-labelledby="h-greatblade">
     <div class="show">
-      <canvas data-turn="0" role="img" aria-label="The Greatblade"></canvas>
-      <p class="hands" role="group" aria-label="Weapon"><button type="button" data-hand="0" aria-pressed="true">Greatsword</button><button type="button" data-hand="1" aria-pressed="false">Greataxe</button></p>
+      <canvas data-art="CLASSES:greatblade-0" data-mode="turn" role="img" aria-label="The Greatblade"></canvas>
+      <p class="hands" role="group" aria-label="Weapon"><button type="button" data-hand="CLASSES:greatblade-0" aria-pressed="true">Greatsword</button><button type="button" data-hand="CLASSES:greatblade-1" aria-pressed="false">Greataxe</button></p>
+      <p class="drag">Drag a character sideways to turn it.</p>
     </div>
     <div class="about">
+      <p class="tags"><span class="rank">From Act 1</span></p>
       <h2 id="h-greatblade">Greatblade</h2>
       <p>Fights up close with slow, heavy hits. The easiest class if you are new.</p>
       <dl>
         <dt>Resource</dt><dd><b>Rage</b> (up to 100) Fills when you hit enemies or get hit.</dd>
-        <dt>Passive</dt><dd><b>Hardening</b> (Level 4) After you use a skill that costs rage, you take 20% less damage for 1.5 seconds.</dd>
+        <dt>Innate</dt><dd><b>Hardening</b> (Level 4) After you use a skill that costs rage, you take 20% less damage for 1.5 seconds.</dd>
       </dl>
       <h3>Skills</h3>
         <p class="slot"><kbd>Q</kbd> You have this from the start. It depends on the weapon in your hands.</p>
         <ul class="kit" aria-label="Greatblade skills: Q">
-          <li><p class="kit-h"><b>Ground Split</b></p><p class="how">with the greatsword · costs 20 rage · 3.5s cooldown</p><p>Slams the ground and sends a line of fire forward. Enemies it hits catch fire and take extra damage for a moment.</p></li>
-          <li><p class="kit-h"><b>Returning Axe</b></p><p class="how">with the greataxe · costs 20 rage · 4s cooldown</p><p>Throws your axe forward. It then flies back to where you threw it from and hits again for more damage.</p></li>
+          <li><p class="kit-h"><b>Ground Split</b></p><p class="how">with the greatsword · costs 20 rage · 3.5s cooldown</p><p>Slam the ground and send fire forward. Enemies hit catch fire.</p></li>
+          <li><p class="kit-h"><b>Returning Axe</b></p><p class="how">with the greataxe · costs 20 rage · 4s cooldown</p><p>Throw an axe for damage. It comes back and hits again, harder.</p></li>
         </ul>
         <p class="slot"><kbd>E</kbd> At level 2 you pick one of three.</p>
         <ul class="kit" aria-label="Greatblade skills: E">
-          <li><p class="kit-h"><b>Cut Short</b></p><p class="how">costs 25 rage · 6s cooldown</p><p>You step forward and cut. If a foe is showing an attack mark when you hit it, it takes double damage, its attack is interrupted and you get 20 rage back. Bosses cannot be interrupted often.</p></li>
-          <li><p class="kit-h"><b>All In</b></p><p class="how">costs 20 rage · 5s cooldown</p><p>Spend all your rage on one blow in front of you. The more you spend, the farther it reaches and the harder it hits. You need at least 20 rage.</p></li>
-          <li><p class="kit-h"><b>Drag In</b></p><p class="how">costs 25 rage · 7s cooldown</p><p>A wide sweep that drags enemies to one spot in front of you and holds them there for 0.5 seconds. Bosses are not dragged and take double damage.</p></li>
+          <li><p class="kit-h"><b>Cut Short</b></p><p class="how">costs 25 rage · 6s cooldown</p><p>Step in and cut. A foe showing a red zone takes double damage and is interrupted, and you regain 20 rage. Bosses can't be interrupted back to back.</p></li>
+          <li><p class="kit-h"><b>All In</b></p><p class="how">costs 20 rage · 5s cooldown</p><p>Spend all your rage on one heavy blow. The more you spend, the wider and harder it hits. Needs at least 20 rage.</p></li>
+          <li><p class="kit-h"><b>Drag In</b></p><p class="how">costs 25 rage · 7s cooldown</p><p>Sweep wide and drag foes to one spot in front of you. Bosses aren't dragged and take double damage.</p></li>
         </ul>
         <p class="slot"><kbd>R</kbd> At level 3 you pick one of three.</p>
         <ul class="kit" aria-label="Greatblade skills: R">
-          <li><p class="kit-h"><b>Dig In</b></p><p class="how">3s cooldown</p><p>You dash forward and damage every enemy in your path. You take no damage while dashing. Your next basic attack within 2 seconds is the third cut of your combo.</p></li>
-          <li><p class="kit-h"><b>Take It</b></p><p class="how">6.5s cooldown</p><p>For 2.5 seconds you take half damage, cannot be knocked back or stunned, and walk faster. Each hit you take gives 15 more rage. It also removes slow and root.</p></li>
-          <li><p class="kit-h"><b>Step Over</b></p><p class="how">4.5s cooldown</p><p>You step on a nearby enemy, leap over it and land behind it. The enemy is stunned for 1 second. A boss is slowed for 2 seconds instead. You take no damage while leaping.</p></li>
+          <li><p class="kit-h"><b>Dig In</b></p><p class="how">3s cooldown</p><p>Charge without taking damage. Your next basic attack within 2s is the third hit of your combo.</p></li>
+          <li><p class="kit-h"><b>Take It</b></p><p class="how">6.5s cooldown</p><p>For 2.5s take half damage, can't be knocked back or stunned, and walk faster. Each hit you take gives 15 more rage. Also clears slow and root.</p></li>
+          <li><p class="kit-h"><b>Step Over</b></p><p class="how">4.5s cooldown</p><p>Step on a nearby foe and land behind it. The foe is stunned for 1s; bosses are slowed. You take no damage while leaping.</p></li>
         </ul>
         <p class="slot"><kbd>T</kbd> At level 5 you pick one of two.</p>
         <ul class="kit" aria-label="Greatblade skills: T">
-          <li><p class="kit-h"><b>Heaven’s Blade</b></p><p class="how">costs 60 rage · 18s cooldown</p><p>You jump high and slam down at the cursor. Deals heavy damage in a large area and stuns enemies for 0.8 seconds. You take no damage while using it.</p></li>
-          <li><p class="kit-h"><b>Keep Swinging</b></p><p class="how">costs 30 rage · 20s cooldown</p><p>For 10 seconds every basic attack is the third cut of your combo and deals 3.2x damage. Your rage slowly drains while it is on, and it ends when the rage runs out.</p></li>
+          <li><p class="kit-h"><b>Heaven’s Blade</b></p><p class="how">costs 60 rage · 18s cooldown</p><p>Leap high and crash down. Heavy damage and stun over a wide area. You take no damage while leaping.</p></li>
+          <li><p class="kit-h"><b>Keep Swinging</b></p><p class="how">costs 30 rage · 20s cooldown</p><p>Every basic attack becomes the third hit and deals 3.2x damage. Your rage slowly drains; it ends when rage runs out or after 10s.</p></li>
         </ul>
         <p class="slot"><kbd>Right click</kbd> You have this from the start.</p>
         <ul class="kit" aria-label="Greatblade skills: Right click">
-          <li><p class="kit-h"><b>Counter</b></p><p class="how">costs 25 rage · 15s cooldown</p><p>Use it just before you get hit. You take no damage, and enemies around you take heavy damage and are stunned. You also get the rage back. If you mistime it, you cannot roll for a moment.</p></li>
+          <li><p class="kit-h"><b>Counter</b></p><p class="how">costs 25 rage · 15s cooldown</p><p>Use just before a hit to block it, damaging and stunning nearby enemies. The rage is refunded. Miss and you can't roll for a moment.</p></li>
         </ul>
       <h3>Traits</h3>
       <ul class="paths">
@@ -70,43 +83,45 @@
   </section>
   <section class="klass" id="bellringer" aria-labelledby="h-bellringer">
     <div class="show">
-      <canvas data-turn="1" role="img" aria-label="The Bellringer"></canvas>
-      <p class="hands" role="group" aria-label="Weapon"><button type="button" data-hand="0" aria-pressed="true">Handbell</button><button type="button" data-hand="1" aria-pressed="false">Bell Hammer</button></p>
+      <canvas data-art="CLASSES:bellringer-0" data-mode="turn" role="img" aria-label="The Bellringer"></canvas>
+      <p class="hands" role="group" aria-label="Weapon"><button type="button" data-hand="CLASSES:bellringer-0" aria-pressed="true">Handbell</button><button type="button" data-hand="CLASSES:bellringer-1" aria-pressed="false">Bell Hammer</button></p>
+      <p class="drag">Drag a character sideways to turn it.</p>
     </div>
     <div class="about">
+      <p class="tags"><span class="rank">From Act 1</span></p>
       <h2 id="h-bellringer">Bellringer</h2>
       <p>Rings a bell to damage enemies and heal allies. Works solo too.</p>
       <dl>
         <dt>Resource</dt><dd><b>Resonance</b> (up to 100) Fills when you hit enemies. Fills faster when a skill hits a target that has an echo.</dd>
-        <dt>Echo</dt><dd>A mark that stays for 0.7 seconds on enemies and allies reached by a bell. Long Hum leaves it on enemies for 4 seconds. Some skills are stronger on a target that has it.</dd>
-        <dt>Passive</dt><dd><b>Cleansing Toll</b> (Level 4) When an echo doubles your healing on an ally, it also removes bleeding, burning and slows from them.</dd>
+        <dt>Echo</dt><dd>A mark that stays for 0.7 seconds on enemies and allies reached by a bell. Long Hum leaves it on enemies for 4 seconds. Skipping Toll, Ride the Bell, Step on the Echo, Under the Bell and your third basic attack are stronger on a target that has it.</dd>
+        <dt>Innate</dt><dd><b>Cleansing Toll</b> (Level 4) When Skipping Toll, Ride the Bell or Under the Bell reaches an ally who has an echo, it also removes bleeding, burning and slows from them.</dd>
       </dl>
       <h3>Skills</h3>
         <p class="slot"><kbd>Q</kbd> You have this from the start. It depends on the weapon in your hands.</p>
         <ul class="kit" aria-label="Bellringer skills: Q">
-          <li><p class="kit-h"><b>Hung Bell</b></p><p class="how">with the handbell · 9s cooldown</p><p>Places a bell at the cursor. It rings five times, once every 2 seconds. Each ring damages nearby enemies, heals allies and leaves an echo on everyone it reaches.</p></li>
-          <li><p class="kit-h"><b>Bell Brand</b></p><p class="how">with the bell hammer · 9s cooldown</p><p>Puts a bell on one nearby enemy. It rings five times, once every 2 seconds. Each ring damages nearby enemies, heals allies and leaves an echo on everyone it reaches.</p></li>
+          <li><p class="kit-h"><b>Hung Bell</b></p><p class="how">with the handbell · 9s cooldown</p><p>Set down a bell. Every 2s it damages nearby enemies and heals allies.</p></li>
+          <li><p class="kit-h"><b>Bell Brand</b></p><p class="how">with the bell hammer · 9s cooldown</p><p>Put a bell on a nearby enemy. Every 2s it damages enemies around it and heals allies.</p></li>
         </ul>
         <p class="slot"><kbd>E</kbd> At level 2 you pick one of three.</p>
         <ul class="kit" aria-label="Bellringer skills: E">
-          <li><p class="kit-h"><b>Skipping Toll</b></p><p class="how">costs 30 resonance · 6s cooldown</p><p>The sound bounces four times, starting with the enemy you aim at, between enemies, allies and your placed bell. It damages enemies and heals allies. Targets with an echo take 3x damage or get 2x healing, and the sound bounces once more, up to eight times.</p></li>
-          <li><p class="kit-h"><b>Long Hum</b></p><p class="how">costs 10 resonance · 6s cooldown</p><p>Sends a low toll forward and damages enemies. The echo it leaves on them lasts 4 seconds.</p></li>
-          <li><p class="kit-h"><b>Pull the Rope</b></p><p class="how">costs 15 resonance · 4s cooldown</p><p>Your placed bell rings once right away, no matter how far it is. It deals heavy damage to enemies near the bell and leaves an echo on them. You cannot use it without a placed bell.</p></li>
+          <li><p class="kit-h"><b>Skipping Toll</b></p><p class="how">costs 30 resonance · 6s cooldown</p><p>The toll bounces four times between enemies, allies and your bell. Damages enemies, heals allies. Stronger on targets with an echo, and bounces once more.</p></li>
+          <li><p class="kit-h"><b>Long Hum</b></p><p class="how">costs 10 resonance · 6s cooldown</p><p>Send a low toll forward. Enemies it hits keep an echo for 4s.</p></li>
+          <li><p class="kit-h"><b>Pull the Rope</b></p><p class="how">costs 15 resonance · 4s cooldown</p><p>Ring your bell once right now, hard, from any distance. Leaves an echo on enemies it hits. Needs a bell.</p></li>
         </ul>
         <p class="slot"><kbd>R</kbd> At level 3 you pick one of three.</p>
         <ul class="kit" aria-label="Bellringer skills: R">
-          <li><p class="kit-h"><b>Ride the Bell</b></p><p class="how">6s cooldown</p><p>You fly to your placed bell. Damages enemies and heals allies both where you leave and where you land. You take no damage while flying. If no bell is close enough, you fly 6 m toward your aim.</p></li>
-          <li><p class="kit-h"><b>Step on the Echo</b></p><p class="how">5s cooldown</p><p>You leap to a nearby enemy and slam it with your bell. Enemies with an echo take 3x damage. You take no damage while leaping, and 40% less damage for 1.5 seconds after the slam.</p></li>
-          <li><p class="kit-h"><b>Under the Bell</b></p><p class="how">6s cooldown</p><p>You cover yourself with the bell and take 40% less damage for 2.5 seconds. When you lift it off, it damages nearby enemies and heals allies. Targets with an echo take 3x damage or get 2x healing.</p></li>
+          <li><p class="kit-h"><b>Ride the Bell</b></p><p class="how">6s cooldown</p><p>Fly to your bell. Damages enemies and heals allies where you leave and land. You take no damage in flight. Without a bell, you fly 6 m toward your aim.</p></li>
+          <li><p class="kit-h"><b>Step on the Echo</b></p><p class="how">5s cooldown</p><p>Leap to the target and slam it with the bell. 3x damage to enemies with an echo. You take no damage while leaping and less for 1.5s after.</p></li>
+          <li><p class="kit-h"><b>Under the Bell</b></p><p class="how">6s cooldown</p><p>Hide under the bell to take less damage. Coming out damages enemies and heals allies. Stronger on targets with an echo.</p></li>
         </ul>
         <p class="slot"><kbd>T</kbd> At level 5 you pick one of two.</p>
         <ul class="kit" aria-label="Bellringer skills: T">
-          <li><p class="kit-h"><b>Three Calls</b></p><p class="how">costs 60 resonance · 24s cooldown</p><p>You ring three loud tolls. Each one damages enemies and heals allies in a large area. The third also revives fallen allies.</p></li>
-          <li><p class="kit-h"><b>Ring Wild</b></p><p class="how">costs 60 resonance · 24s cooldown</p><p>Your placed bell rings eight times in a row over 3 seconds. Each ring damages enemies near the bell and leaves an echo on them. Without a placed bell, it rings where you stand.</p></li>
+          <li><p class="kit-h"><b>Three Calls</b></p><p class="how">costs 60 resonance · 24s cooldown</p><p>Ring three times, damaging enemies and healing allies. The third also revives fallen allies.</p></li>
+          <li><p class="kit-h"><b>Ring Wild</b></p><p class="how">costs 60 resonance · 24s cooldown</p><p>Your bell rings eight times over 3s and leaves echoes on enemies it hits. Without a bell, it rings where you stand.</p></li>
         </ul>
         <p class="slot"><kbd>Right click</kbd> You have this from the start.</p>
         <ul class="kit" aria-label="Bellringer skills: Right click">
-          <li><p class="kit-h"><b>Call Back</b></p><p class="how">costs 30 resonance · 15s cooldown</p><p>You and nearby allies recover half of the health you lost in the last 2 seconds, up to 20% of max health each. It does not revive fallen allies.</p></li>
+          <li><p class="kit-h"><b>Call Back</b></p><p class="how">costs 30 resonance · 15s cooldown</p><p>Restore half the health you and nearby allies lost in the last 2s, up to 20% of max health each. Doesn't revive the fallen.</p></li>
         </ul>
       <h3>Traits</h3>
       <ul class="paths">
@@ -118,42 +133,45 @@
   </section>
   <section class="klass" id="typemage" aria-labelledby="h-typemage">
     <div class="show">
-      <canvas data-turn="2" role="img" aria-label="The Typemage"></canvas>
-      <p class="hands" role="group" aria-label="Weapon"><button type="button" data-hand="0" aria-pressed="true">Type Staff</button><button type="button" data-hand="1" aria-pressed="false">Type Folio</button></p>
+      <canvas data-art="CLASSES:typemage-0" data-mode="turn" role="img" aria-label="The Typemage"></canvas>
+      <p class="hands" role="group" aria-label="Weapon"><button type="button" data-hand="CLASSES:typemage-0" aria-pressed="true">Type Staff</button><button type="button" data-hand="CLASSES:typemage-1" aria-pressed="false">Type Folio</button></p>
+      <p class="drag">Drag a character sideways to turn it.</p>
     </div>
     <div class="about">
+      <p class="tags"><span class="rank">From Act 1</span></p>
       <h2 id="h-typemage">Typemage</h2>
       <p>Fights from a distance. Places letters on the ground and explodes them all at once when enemies gather.</p>
       <dl>
         <dt>Resource</dt><dd><b>Type</b> (up to 12) Each letter you place costs 1. You get it back when the letter explodes or disappears.</dd>
-        <dt>Letters</dt><dd>You place them on the ground with basic attacks and skills. Enemies standing on them are slowed. When a letter explodes, it damages enemies near it. Letters disappear after 12 seconds.</dd>
+        <dt>Letters</dt><dd>You place them on the ground with basic attacks and skills. Enemies standing on them are slowed. When a letter explodes, it damages enemies near it, and letters close to it explode too. Letters disappear after 12 seconds.</dd>
+        <dt>Innate</dt><dd>(Level 4) While you stand on your own letter, you take 20% less damage.</dd>
       </dl>
       <h3>Skills</h3>
         <p class="slot"><kbd>Q</kbd> You have this from the start. It depends on the weapon in your hands.</p>
         <ul class="kit" aria-label="Typemage skills: Q">
-          <li><p class="kit-h"><b>Set the Line</b></p><p class="how">with the type staff · 5s cooldown</p><p>Damages enemies where you aim and places five letters in a row. Enemies standing on letters are slowed.</p></li>
-          <li><p class="kit-h"><b>Gather Type</b></p><p class="how">with the type folio · 5s cooldown</p><p>Pulls the letters you placed to where you aim and damages enemies there. Set off one of the gathered letters and the rest explode too.</p></li>
+          <li><p class="kit-h"><b>Set the Line</b></p><p class="how">with the type staff · 5s cooldown</p><p>Damage enemies and lay a row of letters. Enemies standing on letters are slowed.</p></li>
+          <li><p class="kit-h"><b>Gather Type</b></p><p class="how">with the type folio · 5s cooldown</p><p>Pull your letters to where you aim and damage enemies there. Gathered letters chain-explode.</p></li>
         </ul>
         <p class="slot"><kbd>E</kbd> At level 2 you pick one of three.</p>
         <ul class="kit" aria-label="Typemage skills: E">
-          <li><p class="kit-h"><b>Read Along</b></p><p class="how">6s cooldown</p><p>Damages enemies where you aim, then explodes the letters you placed around it one by one, in the order you placed them. Later letters deal more damage.</p></li>
-          <li><p class="kit-h"><b>Underline</b></p><p class="how">4.5s cooldown</p><p>Draws a long line in front of you and damages enemies it touches. Every letter the line touches explodes.</p></li>
-          <li><p class="kit-h"><b>Trip Letters</b></p><p class="how">9s cooldown</p><p>Damages one enemy near your aim and marks it. For 6 seconds, your letters explode by themselves when that enemy steps on them.</p></li>
+          <li><p class="kit-h"><b>Read Along</b></p><p class="how">6s cooldown</p><p>Strike where you aim, then your letters within 7 m of it explode one by one in the order you laid them. Later ones hit harder.</p></li>
+          <li><p class="kit-h"><b>Underline</b></p><p class="how">4.5s cooldown</p><p>Draw a long line forward that damages enemies. Every letter it touches explodes.</p></li>
+          <li><p class="kit-h"><b>Trip Letters</b></p><p class="how">9s cooldown</p><p>Damage and mark the enemy nearest your aim. For 6s, letters it steps on explode by themselves.</p></li>
         </ul>
         <p class="slot"><kbd>R</kbd> At level 3 you pick one of three.</p>
         <ul class="kit" aria-label="Typemage skills: R">
-          <li><p class="kit-h"><b>Write the Path</b></p><p class="how">6s cooldown</p><p>You dash toward your aim and leave six letters in a row along your path. You take no damage while dashing.</p></li>
-          <li><p class="kit-h"><b>Between the Lines</b></p><p class="how">7s cooldown</p><p>Damages nearby enemies, explodes your letters close to you and slips you toward your aim. You take no damage while moving. After that, enemies cannot target you for 0.9 seconds.</p></li>
-          <li><p class="kit-h"><b>Bring Along</b></p><p class="how">6s cooldown</p><p>You leap to where you aim and damage enemies there. The letters you placed come with you and settle where you land. You take no damage while leaping.</p></li>
+          <li><p class="kit-h"><b>Write the Path</b></p><p class="how">6s cooldown</p><p>Dash toward your aim without taking damage, leaving six letters in a row behind you.</p></li>
+          <li><p class="kit-h"><b>Between the Lines</b></p><p class="how">7s cooldown</p><p>Damage nearby enemies, detonate your letters within 4 m and slip toward your aim. You take no damage, and enemies lose sight of you for 0.9s.</p></li>
+          <li><p class="kit-h"><b>Bring Along</b></p><p class="how">6s cooldown</p><p>Leap to where you aim without taking damage. Your letters nearby follow and settle where you land, and enemies there take damage.</p></li>
         </ul>
         <p class="slot"><kbd>T</kbd> At level 5 you pick one of two.</p>
         <ul class="kit" aria-label="Typemage skills: T">
-          <li><p class="kit-h"><b>Full Press</b></p><p class="how">22s cooldown</p><p>Deals heavy damage where you aim and explodes every letter you have on the ground, twice.</p></li>
-          <li><p class="kit-h"><b>Fly, Letters</b></p><p class="how">20s cooldown</p><p>Deals heavy damage to one enemy near your aim. Every letter you have on the ground flies into that enemy, and each one deals more damage.</p></li>
+          <li><p class="kit-h"><b>Full Press</b></p><p class="how">22s cooldown</p><p>Heavy damage where you aim, and every letter you laid explodes twice.</p></li>
+          <li><p class="kit-h"><b>Fly, Letters</b></p><p class="how">20s cooldown</p><p>Damage the enemy nearest your aim. Every letter you laid flies into it.</p></li>
         </ul>
         <p class="slot"><kbd>Right click</kbd> You have this from the start.</p>
         <ul class="kit" aria-label="Typemage skills: Right click">
-          <li><p class="kit-h"><b>Bracket</b></p><p class="how">costs 2 type · 15s cooldown</p><p>Damages enemies where you aim and stops them from moving for 2.5 seconds. They can still attack, so stay out of reach. The 2 type this skill costs come back only over time.</p></li>
+          <li><p class="kit-h"><b>Bracket</b></p><p class="how">costs 2 type · 15s cooldown</p><p>Stop enemies for 2.5s. They can still attack. Spent type only refills with time.</p></li>
         </ul>
       <h3>Traits</h3>
       <ul class="paths">
@@ -163,22 +181,211 @@
       </ul>
     </div>
   </section>
+  <section class="klass" id="fencewarden" aria-labelledby="h-fencewarden">
+    <div class="show">
+      <canvas data-art="CLASSES:fencewarden-0" data-mode="turn" data-start="3" role="img" aria-label="The Fencewarden"></canvas>
+      <p class="hands" role="group" aria-label="Weapon"><button type="button" data-hand="CLASSES:fencewarden-0" aria-pressed="true">Shield and Maul</button><button type="button" data-hand="CLASSES:fencewarden-1" aria-pressed="false">Shield and Spear</button></p>
+      <p class="drag">Drag a character sideways to turn it.</p>
+    </div>
+    <div class="about">
+      <p class="tags"><span class="rank">Acts 2 and 3</span></p>
+      <h2 id="h-fencewarden">Fencewarden</h2>
+      <p>Hit with the second basic attack or block with the shield to build a fence. Q breaks every fence you have built to attack.</p>
+      <dl>
+        <dt>Resource</dt><dd><b>Fences</b> (up to 4) The more you break with Q, the stronger the hit.</dd>
+        <dt>Innate</dt><dd><b>Building fences</b> Your shield is up while you stand or walk. A blocked hit from the front does 57% less damage and builds 1 fence, up to 4.</dd>
+      </dl>
+      <h3>Skills</h3>
+        <p class="slot"><kbd>Q</kbd> You have this from the start. It depends on the weapon in your hands.</p>
+        <ul class="kit" aria-label="Fencewarden skills: Q">
+          <li><p class="kit-h"><b>Break Fence</b></p><p class="how">with the shield and maul · 3s cooldown</p><p>A wide hit in front. It breaks every fence you have; the more you break, the wider and stronger it is. You gain 1 fence when the second basic attack hits or the shield blocks.</p></li>
+          <li><p class="kit-h"><b>Spear Push</b></p><p class="how">with the shield and spear · 3s cooldown</p><p>A long thrust forward. It breaks every fence you have; the more you break, the longer and stronger it is. You gain 1 fence when the second basic attack hits or the shield blocks.</p></li>
+        </ul>
+        <p class="slot"><kbd>E</kbd> At level 2 you pick one of three.</p>
+        <ul class="kit" aria-label="Fencewarden skills: E">
+          <li><p class="kit-h"><b>Pay Back</b></p><p class="how">5s cooldown</p><p>Damage from blocked attacks is saved up. Use this to deal it all back to foes in front.</p></li>
+          <li><p class="kit-h"><b>Shield Up</b></p><p class="how">11s cooldown</p><p>Strike just ahead. For 4s, your shield stays up even while you attack.</p></li>
+          <li><p class="kit-h"><b>Pen In</b></p><p class="how">8s cooldown</p><p>Drive all your fences into the ground where you aim. More fences hit wider and harder. Foes other than bosses are rooted for 2s. With no fences, it is small and weak.</p></li>
+        </ul>
+        <p class="slot"><kbd>R</kbd> At level 3 you pick one of three.</p>
+        <ul class="kit" aria-label="Fencewarden skills: R">
+          <li><p class="kit-h"><b>Meet the Blow</b></p><p class="how">6s cooldown</p><p>Run to where you aim, hitting foes on the way. For 2.5s, your shield blocks hits from every side.</p></li>
+          <li><p class="kit-h"><b>Raise Wall</b></p><p class="how">18s cooldown</p><p>Step back and raise a stake wall ahead for 4s. Foes can't pass, and charging foes crash into it and are stunned.</p></li>
+          <li><p class="kit-h"><b>Side Guard</b></p><p class="how">3.5s cooldown</p><p>Take a short step aside and take less damage for 2s. Block in that time to gain 1 extra fence.</p></li>
+        </ul>
+        <p class="slot"><kbd>T</kbd> At level 5 you pick one of three.</p>
+        <ul class="kit" aria-label="Fencewarden skills: T">
+          <li><p class="kit-h"><b>Fence of the Land</b></p><p class="how">20s cooldown</p><p>Raises a wide ring of stakes around you. For 6s everyone inside takes less damage, and enemies are pushed back and stunned.</p></li>
+          <li><p class="kit-h"><b>Take It All</b></p><p class="how">20s cooldown</p><p>Walk for 4s while your shield blocks hits from every side and cuts far more damage. When it ends, strike every foe around you; the more damage you blocked, the harder it hits.</p></li>
+          <li><p class="kit-h"><b>Topple</b></p><p class="how">18s cooldown</p><p>Topple all your fences forward in a long line. More fences reach farther and hit harder. With no fences, it is short and weak.</p></li>
+        </ul>
+        <p class="slot"><kbd>Right click</kbd> You have this from the start.</p>
+        <ul class="kit" aria-label="Fencewarden skills: Right click">
+          <li><p class="kit-h"><b>All-Round</b></p><p class="how">15s cooldown</p><p>Costs 2 fences. For 3s, you and nearby allies take less damage and can't be pushed or stunned.</p></li>
+        </ul>
+      <h3>Traits</h3>
+      <ul class="paths">
+          <li><b>Guard</b><span>Improves blocking with your shield.</span></li>
+          <li><b>Break</b><span>Improves your fence-breaking hits.</span></li>
+      </ul>
+    </div>
+  </section>
+  <section class="klass" id="gapwalker" aria-labelledby="h-gapwalker">
+    <div class="show">
+      <canvas data-art="CLASSES:gapwalker-0" data-mode="turn" role="img" aria-label="The Gapwalker"></canvas>
+      <p class="hands" role="group" aria-label="Weapon"><button type="button" data-hand="CLASSES:gapwalker-0" aria-pressed="true">Daggers</button><button type="button" data-hand="CLASSES:gapwalker-1" aria-pressed="false">Crossbow</button></p>
+      <p class="drag">Drag a character sideways to turn it.</p>
+    </div>
+    <div class="about">
+      <p class="tags"><span class="rank">Acts 2 and 3</span></p>
+      <h2 id="h-gapwalker">Gapwalker</h2>
+      <p>Empowers the next skill, then hits one enemy very hard.</p>
+      <dl>
+        <dt>Resource</dt><dd><b>Gap</b> (up to 5) Fills by 1 when a basic attack hits.</dd>
+        <dt>Innate</dt><dd><b>Empowering the next skill</b> Q does not attack. It adds its effect to the next E, R or T skill you use.</dd>
+      </dl>
+      <h3>Skills</h3>
+        <p class="slot"><kbd>Q</kbd> You have this from the start. It depends on the weapon in your hands.</p>
+        <ul class="kit" aria-label="Gapwalker skills: Q">
+          <li><p class="kit-h"><b>Paste Again</b></p><p class="how">with the daggers · 7s cooldown</p><p>Empowers your next skill. With E or T, it hits once more at half strength a moment later. With R, you can use it once more within 3s.</p></li>
+          <li><p class="kit-h"><b>Bind and Paste</b></p><p class="how">with the crossbow · 7s cooldown</p><p>Empowers your next skill. With E or T, enemies it hits cannot move for a moment. With R, enemies around where you started cannot move. Bosses are only slowed.</p></li>
+        </ul>
+        <p class="slot"><kbd>E</kbd> At level 2 you pick one of three.</p>
+        <ul class="kit" aria-label="Gapwalker skills: E">
+          <li><p class="kit-h"><b>Back Stab</b></p><p class="how">costs 1 gap · 5s cooldown</p><p>Stab a narrow spot ahead. Hitting a foe in the back deals double damage and returns 1 gap.</p></li>
+          <li><p class="kit-h"><b>Thin Out</b></p><p class="how">costs 1 gap · 5s cooldown</p><p>Slash all around you. Foes below a third of their health take triple damage and return 1 gap. Bosses take double.</p></li>
+          <li><p class="kit-h"><b>Late Awls</b></p><p class="how">costs 1 gap · 6s cooldown</p><p>Throw several awls high up. After 1.2s they all drop on the spot you aimed at and hurt foes badly.</p></li>
+        </ul>
+        <p class="slot"><kbd>R</kbd> At level 3 you pick one of three.</p>
+        <ul class="kit" aria-label="Gapwalker skills: R">
+          <li><p class="kit-h"><b>Pass Through</b></p><p class="how">3s cooldown</p><p>Dash forward, cutting and briefly slowing the enemies you pass. Slowed or held enemies are cut much harder. You take no damage while dashing.</p></li>
+          <li><p class="kit-h"><b>Leave a Double</b></p><p class="how">3s cooldown</p><p>Step away without taking damage. A double that looks like you stays where you stood for 4s and copies your next E or T from there, softer.</p></li>
+          <li><p class="kit-h"><b>Swap Places</b></p><p class="how">3s cooldown</p><p>Trade places with the foe you aim at and strike it. Against a boss, an elite or a foe showing a red area, you go behind it and strike.</p></li>
+        </ul>
+        <p class="slot"><kbd>T</kbd> At level 5 you pick one of three.</p>
+        <ul class="kit" aria-label="Gapwalker skills: T">
+          <li><p class="kit-h"><b>Full Stop</b></p><p class="how">costs 3 gap · 10s cooldown</p><p>After a moment, a very strong stab lands where you aim. Held or stunned enemies take even more damage.</p></li>
+          <li><p class="kit-h"><b>All Doubles</b></p><p class="how">costs 3 gap · 18s cooldown</p><p>A double appears behind each nearby foe and stabs it. There are six; with fewer foes, the rest stab the same ones again.</p></li>
+          <li><p class="kit-h"><b>Go Unseen</b></p><p class="how">costs 3 gap · 14s cooldown</p><p>Slash hard around you and vanish for 2s. Foes lose sight of you and stop. Attacking does not reveal you.</p></li>
+        </ul>
+        <p class="slot"><kbd>Right click</kbd> You have this from the start.</p>
+        <ul class="kit" aria-label="Gapwalker skills: Right click">
+          <li><p class="kit-h"><b>Leg Trip</b></p><p class="how">costs 2 gap · 15s cooldown</p><p>Trip every nearby foe and root them for 3s. They take 1.2x damage meanwhile. Bosses are slowed instead.</p></li>
+        </ul>
+      <h3>Traits</h3>
+      <ul class="paths">
+          <li><b>Footwork</b><span>Improves basic attacks and survival.</span></li>
+          <li><b>Mark</b><span>Use your Q boost more often, or make it stronger.</span></li>
+      </ul>
+    </div>
+  </section>
+  <section class="klass" id="knotter" aria-labelledby="h-knotter">
+    <div class="show">
+      <canvas data-art="CLASSES:knotter-0" data-mode="turn" role="img" aria-label="The Knotter"></canvas>
+      <p class="hands" role="group" aria-label="Weapon"><button type="button" data-hand="CLASSES:knotter-0" aria-pressed="true">Harpoon</button><button type="button" data-hand="CLASSES:knotter-1" aria-pressed="false">Hook and Rope</button></p>
+      <p class="drag">Drag a character sideways to turn it.</p>
+    </div>
+    <div class="about">
+      <p class="tags"><span class="rank">Acts 2 and 3</span></p>
+      <h2 id="h-knotter">Knotter</h2>
+      <p>Q ties a knot in the ground. Press it again to go back to the knot and drag enemies with you.</p>
+      <dl>
+        <dt>Resource</dt><dd><b>Rope</b> (up to 100) Fills by 40 when you go back to your knot.</dd>
+        <dt>Innate</dt><dd><b>Going back to the knot</b> Q ties a knot. Press Q again within 6s to rush back to it. Enemies on the way take damage and are dragged along.</dd>
+      </dl>
+      <h3>Skills</h3>
+        <p class="slot"><kbd>Q</kbd> You have this from the start. It depends on the weapon in your hands.</p>
+        <ul class="kit" aria-label="Knotter skills: Q">
+          <li><p class="kit-h"><b>Plant the Harpoon</b></p><p class="how">with the harpoon · 5s cooldown</p><p>Plant the harpoon in the ground ahead to tie a knot. Press again to go back to the knot, hitting and dragging the enemies on the way. The farther you come from, the more damage.</p></li>
+          <li><p class="kit-h"><b>Knot Underfoot</b></p><p class="how">with the hook and rope · 5s cooldown</p><p>Hit the enemies around you and tie a knot where you stand. Press again to go back to the knot, hitting and dragging the enemies on the way. The farther you come from, the more damage.</p></li>
+        </ul>
+        <p class="slot"><kbd>E</kbd> At level 2 you pick one of three.</p>
+        <ul class="kit" aria-label="Knotter skills: E">
+          <li><p class="kit-h"><b>Tie Two</b></p><p class="how">costs 15 rope · 9s cooldown</p><p>Tie two foes together for 6s. When one is hit, the other takes half the damage. Drag one back to your knot and the other comes too. A lone foe takes 1.3x damage instead.</p></li>
+          <li><p class="kit-h"><b>Hook In</b></p><p class="how">costs 15 rope · 7s cooldown</p><p>Drag far foes ahead onto the line between you and your knot, or in front of you if you have no knot. Bosses are not dragged: they take double damage and are slowed.</p></li>
+          <li><p class="kit-h"><b>Life Line</b></p><p class="how">costs 15 rope · 12s cooldown</p><p>Wear a life line for 4s. The first hit hurts 50% less and pulls you back to your knot at once. With no knot, it only hurts less.</p></li>
+        </ul>
+        <p class="slot"><kbd>R</kbd> At level 3 you pick one of three.</p>
+        <ul class="kit" aria-label="Knotter skills: R">
+          <li><p class="kit-h"><b>Pay Out</b></p><p class="how">costs 15 rope · 7s cooldown</p><p>Dash very far unharmed. The farther you return to your knot from, the harder you hit.</p></li>
+          <li><p class="kit-h"><b>Swing Round</b></p><p class="how">costs 15 rope · 7s cooldown</p><p>Hold the rope and swing half a circle around your knot, hitting every foe the rope sweeps over. You take 40% less damage and hits do not stop you. With no knot, you only dash forward.</p></li>
+          <li><p class="kit-h"><b>Cross Over</b></p><p class="how">costs 15 rope · 6s cooldown</p><p>Leap over a foe and hook a rope to it. You cannot be hit while leaping. Return to your knot within 3s and it is hit even off your path.</p></li>
+        </ul>
+        <p class="slot"><kbd>T</kbd> At level 5 you pick one of three.</p>
+        <ul class="kit" aria-label="Knotter skills: T">
+          <li><p class="kit-h"><b>String Up</b></p><p class="how">costs 60 rope · 18s cooldown</p><p>String up to six nearby foes together for 8s. When one is hit, each of the rest takes a quarter of the damage. A lone foe takes 1.3x damage instead.</p></li>
+          <li><p class="kit-h"><b>Back and Forth</b></p><p class="how">costs 60 rope · 22s cooldown</p><p>For 6s, up to four times, each return ties a new knot where you left. These returns deal 60% damage and refill no rope.</p></li>
+          <li><p class="kit-h"><b>Wind Around</b></p><p class="how">costs 60 rope · 18s cooldown</p><p>Wind rope around a nearby foe. For 5s, it and foes within 2.5 m keep taking damage and are slowed.</p></li>
+        </ul>
+        <p class="slot"><kbd>Right click</kbd> You have this from the start.</p>
+        <ul class="kit" aria-label="Knotter skills: Right click">
+          <li><p class="kit-h"><b>Shake Off</b></p><p class="how">costs 30 rope · 15s cooldown</p><p>Hit, stun and slow nearby foes. Clears slow, root, bind, bleed and burn from you, and you take less damage for 2s.</p></li>
+        </ul>
+      <h3>Traits</h3>
+      <ul class="paths">
+          <li><b>Ropework</b><span>Improves going back to the knot.</span></li>
+          <li><b>After the Return</b><span>Improves hitting the enemies you pull in.</span></li>
+      </ul>
+    </div>
+  </section>
+  <section class="klass" id="lamplighter" aria-labelledby="h-lamplighter">
+    <div class="show">
+      <canvas data-art="CLASSES:lamplighter-0" data-mode="turn" role="img" aria-label="The Lamplighter"></canvas>
+      <p class="hands" role="group" aria-label="Weapon"><button type="button" data-hand="CLASSES:lamplighter-0" aria-pressed="true">Long Lamp</button><button type="button" data-hand="CLASSES:lamplighter-1" aria-pressed="false">Hand Lamp</button></p>
+      <p class="drag">Drag a character sideways to turn it.</p>
+    </div>
+    <div class="about">
+      <p class="tags"><span class="rank">Acts 2 and 3</span></p>
+      <h2 id="h-lamplighter">Lamplighter</h2>
+      <p>Sets fires on the ground, then steps into them to heal and burn enemies.</p>
+      <dl>
+        <dt>Resource</dt><dd><b>Oil</b> (up to 100) Fills by 8 every second.</dd>
+        <dt>Innate</dt><dd><b>Catching fire</b> When you or an ally steps into a fire set with Q, they heal and nearby enemies burn. An enemy that steps on it burns. Up to 3 fires.</dd>
+      </dl>
+      <h3>Skills</h3>
+        <p class="slot"><kbd>Q</kbd> You have this from the start. It depends on the weapon in your hands.</p>
+        <ul class="kit" aria-label="Lamplighter skills: Q">
+          <li><p class="kit-h"><b>Set a Fire</b></p><p class="how">with the long lamp · costs 10 oil · 4s cooldown</p><p>Place a fire where you aim. An enemy that steps on it burns. When you or an ally step in, you heal and nearby enemies burn harder. Up to three fires.</p></li>
+          <li><p class="kit-h"><b>Scatter Embers</b></p><p class="how">with the hand lamp · costs 10 oil · 4s cooldown</p><p>Place two small fires at your feet. An enemy that steps on one burns. When you or an ally step in, you heal and nearby enemies burn harder. Up to three fires.</p></li>
+        </ul>
+        <p class="slot"><kbd>E</kbd> At level 2 you pick one of three.</p>
+        <ul class="kit" aria-label="Lamplighter skills: E">
+          <li><p class="kit-h"><b>Link the Fires</b></p><p class="how">costs 15 oil · 8s cooldown</p><p>Flames join your lamps for 4s. Foes who touch them burn; you and allies who cross them speed up. A single lamp is joined to you. With no lamps, the ground around you burns at half strength.</p></li>
+          <li><p class="kit-h"><b>Draw to the Fire</b></p><p class="how">costs 15 oil · 8s cooldown</p><p>Each lamp burns nearby foes, drags them to its side and holds them briefly. Bosses aren't dragged and take double damage. With no lamps, it works around you at half strength.</p></li>
+          <li><p class="kit-h"><b>Burn Out for Me</b></p><p class="how">costs 25 oil · 18s cooldown</p><p>You and allies within 3.5 m of a lamp are warded for 3s: when one is hit, a lamp goes out instead and no damage is taken. Blocks up to twice each. Needs a lamp.</p></li>
+        </ul>
+        <p class="slot"><kbd>R</kbd> At level 3 you pick one of three.</p>
+        <ul class="kit" aria-label="Lamplighter skills: R">
+          <li><p class="kit-h"><b>Ride the Light</b></p><p class="how">costs 10 oil · 6s cooldown</p><p>Fly far in a straight line without taking damage. Catch every lamp along the way.</p></li>
+          <li><p class="kit-h"><b>Leave Flames</b></p><p class="how">costs 10 oil · 5s cooldown</p><p>Dash a short way. The ground behind you burns for 2s and slows foes who step on it.</p></li>
+          <li><p class="kit-h"><b>Set Alight</b></p><p class="how">costs 15 oil · 7s cooldown</p><p>Leap to a nearby foe and light a new fire on it. It follows the foe for 3s and burns foes beside it. No one can catch this fire. You take less damage for a moment.</p></li>
+        </ul>
+        <p class="slot"><kbd>T</kbd> At level 5 you pick one of three.</p>
+        <ul class="kit" aria-label="Lamplighter skills: T">
+          <li><p class="kit-h"><b>Lights of the Village</b></p><p class="how">costs 45 oil · 16s cooldown</p><p>Each lamp flares three times, burning foes and healing you and allies. Fallen allies get up. With no lamps, it flares around you at half strength.</p></li>
+          <li><p class="kit-h"><b>Great Fire</b></p><p class="how">costs 60 oil · 16s cooldown</p><p>Gather all your lamps into one great fire where you aim. The more lamps, the more it heals and the wider and harder it burns. Foes can't put it out. With no lamps down, one great fire is still placed.</p></li>
+          <li><p class="kit-h"><b>Keep It Lit</b></p><p class="how">costs 55 oil · 26s cooldown</p><p>For 6s your skills come back three times as fast. Rolling is unchanged.</p></li>
+        </ul>
+        <p class="slot"><kbd>Right click</kbd> You have this from the start.</p>
+        <ul class="kit" aria-label="Lamplighter skills: Right click">
+          <li><p class="kit-h"><b>Shade the Lamp</b></p><p class="how">costs 30 oil · 15s cooldown</p><p>Burn nearby foes and stun them for 1.5s. You and nearby allies vanish from their sight for a moment.</p></li>
+        </ul>
+      <h3>Traits</h3>
+      <ul class="paths">
+          <li><b>Lamp Craft</b><span>Improves the fires you set.</span></li>
+          <li><b>Keeping</b><span>Improves survival and basic attacks.</span></li>
+      </ul>
+    </div>
+  </section>
   <section class="band center" aria-labelledby="h-all">
     <h2 id="h-all">For every class</h2>
     <p><b><kbd>Space</kbd> Dodge roll</b><br>A quick roll to avoid attacks. You take no damage only for the first 0.19s, so roll just before you get hit. It also puts out fire on you and frees you if you cannot move. 5s cooldown.</p>
     <p><b><kbd>Tab</kbd> Weapon swap</b><br>Available if you pick the second weapon card at level 6. Your Q skill changes with the weapon. If you attack within 2s of swapping, you go straight to the last hit of the combo. 4s cooldown.</p>
     <p><b>Against bosses</b><br>After a stun ends, a boss cannot be stunned again for 10s. Skills that stop enemies from moving only slow bosses down.</p>
-    <h3>Relics</h3>
-    <p>Items you find in dungeons. Press F to use one. Each works once.</p>
-        <ul class="kit relics" aria-label="Relics">
-          <li><p class="kit-h"><kbd>F</kbd><b>Bramble Seed</b></p><p>Grows brambles where you stand for 6 seconds. Enemies inside cannot move and take 40% more damage.</p></li>
-          <li><p class="kit-h"><kbd>F</kbd><b>Last Roll Call</b></p><p>Removes every red attack marker on the ground and stops enemies for a moment.</p></li>
-          <li><p class="kit-h"><kbd>F</kbd><b>Supper Still Warm</b></p><p>Restores 60% health to you and your allies, and revives fallen allies.</p></li>
-        </ul>
-    <p class="acts"><a class="btn go" href="../asciigard.html" target="_blank" rel="noopener">Play now</a></p>
   </section>
+  <p class="acts"><a class="btn go" href="../asciigard.html" target="_blank" rel="noopener">Play now</a></p>
 </main>
-<script src="../heroes.js"></script>
-<script src="../classes.js"></script>
+<script src="../dex-classes.js"></script>
+<script src="../dex.js"></script>
 </body>
 </html>
