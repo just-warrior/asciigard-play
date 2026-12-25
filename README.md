@@ -12,7 +12,7 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 
 파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. [바로 하기]와 파일은 저장이 따로라서, 하던 캐릭터가 서로 이어지지 않습니다.
 
-지금 버전: 1막 `0.0.0-978a808a` (2026-12-25 12:53) · 2막 `0.0.0-a2-5424d1f6` · 3막 `0.0.0-a3-924a6485`
+지금 버전: 1막 `0.0.0-6a7bf760` (2026-12-25 13:43) · 2막 `0.0.0-a2-41b451b7` · 3막 `0.0.0-a3-7f44bdc1`
 
 ### 게임 진행 방법
 
@@ -21,7 +21,7 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 1. **시작**: [클릭하여 시작하기]를 누르면 캐릭터 카드가 세 장 나옵니다. 하나를 고르면 마을에서 시작합니다. 마음에 드는 카드가 없으면 두 번까지 새로 뽑을 수 있습니다. 1막을 처음 하면 마을 비석 앞의 오딜에게 말을 걸어 종을 받으세요. 종이 있어야 던전으로 출발할 수 있습니다. 종은 한 번만 받으면 됩니다. 종탑 옆 빈자리에 서면 출발합니다.
 2. **던전**: 방에 있는 적을 모두 잡으면 다음 방으로 가는 문이 열립니다. 방은 던전에 들어갈 때마다 바뀝니다.
 3. **전투**: 적이 공격할 자리는 바닥에 빨갛게 표시됩니다. 빨간 자리에서 벗어나세요. 적의 공격이 끝나면 스킬로 공격하세요.
-4. **성장**: 적을 잡으면 경험치를 얻습니다. 던전에서는 장비도 나옵니다. 레벨이 오르면 카드가 세 장 나옵니다. 하나를 골라 새 스킬이나 능력을 얻습니다. 보스 앞의 쉼터에 있는 선반에서는 금화를 내고 배운 스킬 하나를 같은 키의 다른 스킬로 바꿉니다.
+4. **성장**: 적을 잡으면 경험치를 얻습니다. 던전에서는 장비도 나옵니다. 레벨이 오르면 카드가 세 장 나옵니다. 하나를 골라 새 스킬이나 능력을 얻습니다. 보스 앞의 쉼터에 있는 선반에서는 금화를 내고 배운 스킬 하나를 같은 키의 다른 스킬로 바꿉니다. 체력이 적을 때 한 번 채워 주는 빵이나, 끼고 있는 장비에 붙는 옵션 한 줄도 살 수 있습니다.
 5. **보스**: 던전 끝에는 보스가 있습니다. 막마다 던전이 셋, 보스가 셋입니다. 보스를 잡으면 다음 던전이 열립니다. 1막의 마지막 보스를 잡으면 마을에서 2막으로 가는 링크를 받습니다.
 6. **2막**: 눈 덮인 산입니다. 1막에 없던 직업 넷 가운데 셋이 카드로 나옵니다. 스킬, 적, 장비, 음악도 1막과 다르고 더 어렵습니다. 링크를 열면 PC나 휴대폰의 브라우저에서 바로 할 수 있습니다. PC에서는 파일로 받아도 됩니다. 링크를 잃어버리면 마을의 비석에서 다시 받습니다.
 7. **3막**: 문 닫은 광산입니다. 2막의 마지막 보스를 잡으면 링크를 받습니다. 1막과 2막의 직업 일곱 가운데 셋이 카드로 나옵니다.
@@ -108,25 +108,16 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 **세 막이 모두 새 파일입니다.** 함께 할 친구도 새 파일을 받거나 페이지를 새로 고쳐야 합니다. 하던 캐릭터는 그대로 이어집니다.
 
-- 3막: 던전이 셋이 됐습니다. 붉은 돌 폐광 다음에 승강기 굴이 생겼습니다. 굴 끝의 보스는 사슬장이 마그다입니다
-  - 마그다가 사슬로 묶으면 기둥을 한 바퀴 도세요. 사슬이 기둥에 감겨 마그다가 멈춥니다
-  - 이미 넷손 대장간에 갈 수 있던 캐릭터는 그대로 갈 수 있습니다. 승강기 굴에도 갈 수 있습니다
-  - 마그다를 이기면 아래 장비가 나올 수 있습니다
-  - 사슬 외투: 최대 체력이 20 늘어납니다. 구르고 2초 동안 맞아도 밀려나지 않고 피해를 10% 덜 받습니다
-  - 고리 목걸이: 기절하거나 발이 묶인 적에게 연속 공격의 마지막 타가 25% 더 아픕니다
-- 2막과 3막: 틈새꾼의 새 스킬이 일곱 개 생겼습니다. 쓰던 옛 스킬은 비슷한 새 스킬로 바뀌어 있습니다
-  - E 키
-    - 등 찌르기: 앞을 찌릅니다. 적의 등을 찌르면 피해가 2배입니다
-    - 솎아 내기: 둘레를 벱니다. 체력이 3분의 1보다 적은 적은 3배, 보스는 2배로 다칩니다
-    - 늦게 떨어지는 송곳: 송곳을 높이 던집니다. 1.2초 뒤 겨눈 곳에 한꺼번에 떨어집니다
-  - R 키
-    - 헛것 남기기: 피해를 받지 않고 비켜납니다. 서 있던 자리에 나와 똑같이 생긴 헛것이 4초 남아, 다음에 쓰는 E나 T를 약하게 따라 합니다
-    - 자리 바꾸기: 겨눈 적과 자리를 맞바꾸고 그 적을 칩니다. 보스면 그 등 뒤로 가서 칩니다
-  - T 키
-    - 헛것 몰려들기: 헛것 여섯이 둘레 적의 등 뒤에 나타나 찌릅니다
-    - 자취 감추기: 둘레를 베고 2초 동안 사라집니다. 적은 멈춰 섭니다. 이때 때려도 다시 보이지 않습니다
-- 처음 하는 사람이 알아듣기 어렵던 글을 고쳤습니다
-  - 등불지기의 긴 등대는 이제 긴 등불입니다
+- 세 막 모두: 보스 앞 쉼터의 선반에서 금화로 살 수 있는 것이 둘 늘었습니다. 쉼터에 한 번 갈 때 둘 가운데 하나만 살 수 있습니다
+  - 마른 빵(금화 600): 체력이 40% 아래로 내려가면 한 번, 최대 체력의 20%를 회복합니다. 다음 보스를 잡으면 사라집니다
+  - 한 줄 더(금화 2,400): 끼고 있는 장비 하나에 옵션 한 줄이 더 붙습니다. 어느 장비에 무엇이 붙는지는 사기 전에 보입니다
+- 3막: 마그다의 사슬에 묶이면 어떻게 푸는지 알려 주는 말이 바로 뜹니다. 전에는 2.5초 늦게 떴습니다
+- 휴대폰과 작은 창: 글이 서로 겹쳐 안 읽히던 곳을 고쳤습니다
+  - 스킬의 남은 시간이 방의 안내나 요나의 말에 덮이지 않습니다
+  - 아주 작은 창에서 직업 카드의 긴 설명이 끝까지 보입니다
+- 울타리지기: 말뚝 벽 세우기, 사방 막기, 나라의 울타리가 몇 초 남았는지 화면에 나옵니다
+- 등불지기: 놓은 불이 없을 때 대신 꺼지기를 누르면 "놓인 불 없음"이라고 뜹니다
+- 울타리지기, 등불지기, 틈새꾼: 뜻이 헷갈리던 스킬 설명 여덟 개를 고쳤습니다. 하는 일은 그대로입니다
 
 ## English
 
@@ -138,7 +129,7 @@ Play on a PC in Chrome or Edge, or on a phone in Chrome or Safari. Open Play now
 
 If you want the game as a file, download it, unzip it and double-click `asciigard.html`. The browser version and the file save separately, so characters do not move between them.
 
-Current version: Act 1 `0.0.0-978a808a` (2026-12-25 12:53) · Act 2 `0.0.0-a2-5424d1f6` · Act 3 `0.0.0-a3-924a6485`
+Current version: Act 1 `0.0.0-6a7bf760` (2026-12-25 13:43) · Act 2 `0.0.0-a2-41b451b7` · Act 3 `0.0.0-a3-7f44bdc1`
 
 ### How the game goes
 
@@ -147,7 +138,7 @@ It is a free action RPG seen from above. You pick a character, enter dungeons, f
 1. **Start**: press [클릭하여 시작하기] (click to start) and you see three character cards. Pick one and you start in a village. The first time you play Act 1, talk to Odil by the village stone and get a bell. You need it to leave for the dungeon, and you only have to get it once. Then stand on the empty spot next to the bell tower to leave.
 2. **Dungeon**: beat every enemy in a room to open the door to the next one. The rooms change each time you enter a dungeon.
 3. **Combat**: the ground turns red where an enemy is about to attack. Move out of the red area. When the attack is over, hit back with your skills.
-4. **Growth**: enemies give you experience, and you find gear as you go through the dungeon. When you level up, you pick one of three cards to get a new skill or ability. The rest room before a boss has a shelf where you can pay gold to swap one learned skill for another on the same key.
+4. **Growth**: enemies give you experience, and you find gear as you go through the dungeon. When you level up, you pick one of three cards to get a new skill or ability. The rest room before a boss has a shelf where you can pay gold to swap one learned skill for another on the same key. You can also buy bread that heals you once when your health gets low, or one more bonus for a piece of gear you are wearing.
 5. **Boss**: there is a boss at the end of each dungeon. Each act has three dungeons and three bosses. Beat a boss to open the next dungeon. When you beat the last boss of Act 1, you get a link to Act 2 in the village.
 6. **Act 2**: a snowy mountain with four new classes, three of which come up as cards. The skills, enemies, gear and music are also new, and it is harder than Act 1. Open the link to play right away in a browser on a PC or a phone. On a PC you can also download it as a file. If you lose the link, you can get it again at the village stone.
 7. **Act 3**: a closed mine. You get the link when you beat the last boss of Act 2. Three of the seven classes from Acts 1 and 2 come up as cards.
@@ -234,21 +225,13 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 **All three acts are new files.** Friends who play with you need the new file too, or need to reload the page. Your characters carry over.
 
-- Act 3: there are now three dungeons. The Hoistway comes after Redpit. The boss at the end is Magda, who tends the lift's chains
-  - When Magda ties you with a chain, run all the way around a post. The chain winds around it and Magda gets stuck
-  - Characters that could already enter the Fourhand Forge still can. They can enter the Hoistway too
-  - Magda can drop the gear below
-  - Chain Coat: 20 more max health. For 2 seconds after a roll, hits don't push you back and you take 10% less damage
-  - Hook-Ring Necklace: the last hit of your combo does 25% more damage to stunned or rooted enemies
-- Acts 2 and 3: the Gapwalker has seven new skills. If you had an old one, it is now a similar new one
-  - E key
-    - Back Stab: stabs ahead. Hitting an enemy in the back does double damage
-    - Thin Out: slashes all around you. Enemies below a third of their health take triple damage; bosses take double
-    - Late Awls: throws awls high up. After 1.2 seconds they all drop on the spot you aimed at
-  - R key
-    - Leave a Double: you step away without taking damage. A double that looks like you stays for 4 seconds and copies your next E or T, softer
-    - Swap Places: you trade places with the enemy you aim at and hit it. Against a boss, you go behind it and hit it
-  - T key
-    - All Doubles: six doubles appear behind nearby enemies and stab them
-    - Go Unseen: slashes around you, then you vanish for 2 seconds. Enemies stop. Attacking does not reveal you
-- We rewrote in-game text that new players found hard to understand
+- All acts: the shelf in the rest room before a boss sells two new things for gold. You can buy only one of the two each time you visit
+  - Dry Bread (600 gold): the first time your health drops below 40%, you get back 20% of your max health. It is gone once you beat the next boss
+  - One More Line (2,400 gold): adds one more bonus to a piece of gear you are wearing. You see which piece and which bonus before you pay
+- Act 3: when Magda ties you with a chain, the hint on how to get free now shows right away. It used to come 2.5 seconds late
+- Phones and small windows: we fixed text that covered other text
+  - Room messages and Yona's hints no longer cover how long your skills have left
+  - In very small windows, long class cards now show their full text
+- Fencewarden: the screen now shows how many seconds are left on Raise Wall, All-Round and Land Fence
+- Lamplighter: if you use Burn for Me with no lamps placed, the game now tells you there are none
+- Fencewarden, Lamplighter and Gapwalker: we rewrote eight confusing skill descriptions. The skills work the same
