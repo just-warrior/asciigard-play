@@ -12,7 +12,7 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 
 파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. [바로 하기]와 파일은 저장이 따로라서, 하던 캐릭터가 서로 이어지지 않습니다.
 
-지금 버전: 1막 `0.0.0-6d1bf4af` (2026-12-25 11:44) · 2막 `0.0.0-a2-4b9712ff` · 3막 `0.0.0-a3-7a8f5922`
+지금 버전: 1막 `0.0.0-978a808a` (2026-12-25 12:53) · 2막 `0.0.0-a2-5424d1f6` · 3막 `0.0.0-a3-924a6485`
 
 ### 게임 진행 방법
 
@@ -22,7 +22,7 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 2. **던전**: 방에 있는 적을 모두 잡으면 다음 방으로 가는 문이 열립니다. 방은 던전에 들어갈 때마다 바뀝니다.
 3. **전투**: 적이 공격할 자리는 바닥에 빨갛게 표시됩니다. 빨간 자리에서 벗어나세요. 적의 공격이 끝나면 스킬로 공격하세요.
 4. **성장**: 적을 잡으면 경험치를 얻습니다. 던전에서는 장비도 나옵니다. 레벨이 오르면 카드가 세 장 나옵니다. 하나를 골라 새 스킬이나 능력을 얻습니다. 보스 앞의 쉼터에 있는 선반에서는 금화를 내고 배운 스킬 하나를 같은 키의 다른 스킬로 바꿉니다.
-5. **보스**: 던전 끝에는 보스가 있습니다. 1막은 던전이 셋, 보스가 셋이고, 2막은 던전이 셋, 보스가 셋이고, 3막은 던전이 둘, 보스가 둘입니다. 보스를 잡으면 다음 던전이 열립니다. 1막의 마지막 보스를 잡으면 마을에서 2막으로 가는 링크를 받습니다.
+5. **보스**: 던전 끝에는 보스가 있습니다. 막마다 던전이 셋, 보스가 셋입니다. 보스를 잡으면 다음 던전이 열립니다. 1막의 마지막 보스를 잡으면 마을에서 2막으로 가는 링크를 받습니다.
 6. **2막**: 눈 덮인 산입니다. 1막에 없던 직업 넷 가운데 셋이 카드로 나옵니다. 스킬, 적, 장비, 음악도 1막과 다르고 더 어렵습니다. 링크를 열면 PC나 휴대폰의 브라우저에서 바로 할 수 있습니다. PC에서는 파일로 받아도 됩니다. 링크를 잃어버리면 마을의 비석에서 다시 받습니다.
 7. **3막**: 문 닫은 광산입니다. 2막의 마지막 보스를 잡으면 링크를 받습니다. 1막과 2막의 직업 일곱 가운데 셋이 카드로 나옵니다.
 8. **막을 넘어갈 때**: 던전에서 찾은 이름(캐릭터에 붙이는 추가 능력), 비석에 고른 기록, 금화는 다음 막으로 가져갑니다. 기록은 막의 마지막 보스를 잡은 뒤 마을 비석에서 그 보스를 무엇이라고 적을지 고르는 것입니다. 한 번 고르면 바꿀 수 없고, 비석의 글과 마을 사람의 말이 달라집니다. 이름과 달리 능력은 붙지 않습니다. 캐릭터는 새로 고릅니다. 레벨, 장비, 스킬은 가져가지 않습니다.
@@ -43,7 +43,7 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 | **울타리지기** | 방패로 공격을 막습니다. 막거나 기본 공격의 두 번째 타를 맞히면 울타리가 1개 생깁니다. Q를 쓰면 모은 울타리를 모두 깨며 공격합니다. 많이 모을수록 셉니다 | 방패와 망치, 방패와 창 |
 | **틈새꾼** | 적 하나를 집중해서 공격합니다. Q를 쓰면 다음 스킬이 달라집니다. 쌍단검은 한 번 더 때리고, 석궁은 적의 발을 묶습니다 | 쌍단검, 석궁 |
 | **매듭꾼** | Q로 바닥에 매듭을 묶습니다. Q를 다시 누르면 매듭으로 돌아가면서 길에 있는 적을 치고 끌어옵니다. 다른 스킬로는 적을 줄로 묶거나 끌어옵니다 | 작살, 갈고리 밧줄 |
-| **등불지기** | Q로 바닥에 불을 놓습니다. 적이 밟으면 불이 붙습니다. 아군이 들어가면 체력이 회복됩니다 | 긴 등대, 손등불 |
+| **등불지기** | Q로 바닥에 불을 놓습니다. 적이 밟으면 불이 붙습니다. 아군이 들어가면 체력이 회복됩니다 | 긴 등불, 손등불 |
 
 3막에는 일곱 직업 가운데 셋이 카드로 나옵니다.
 
@@ -108,27 +108,25 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 **세 막이 모두 새 파일입니다.** 함께 할 친구도 새 파일을 받거나 페이지를 새로 고쳐야 합니다. 하던 캐릭터는 그대로 이어집니다.
 
-- 1막: 서기 팔크를 이기면 이제 장비가 나옵니다. 새 외투와 새 목걸이도 나올 수 있습니다
-  - 서기의 외투: 최대 체력이 20 늘어납니다. 맞으면 R 스킬의 남은 쿨타임이 1.5초 줄어듭니다
-  - 마른 펜촉 목걸이: 구르고 2초 안에 하는 첫 기본 공격이 연속 공격의 마지막 타가 됩니다
-- 2막: 던전이 셋이 됐습니다. 눈고개 다음에 얼어붙은 나루가 생겼습니다. 나루 끝의 보스는 뱃사공 군보르입니다. 군보르를 이기면 묻힌 벨로른이 열립니다
-  - 이미 벨로른에 갈 수 있던 캐릭터는 그대로 갈 수 있습니다. 나루에도 갈 수 있습니다
-  - 군보르를 이기면 아래 장비가 나올 수 있습니다
-  - 나루지기의 겉옷: 최대 체력이 20 늘어납니다. 구른 뒤 2초 동안 20% 빨리 걷습니다
-  - 닻 목걸이: 맞으면 3초 동안 피해를 20% 덜 받습니다
-- 2막: 울타리지기와 등불지기의 스킬이 3막과 같은 새 스킬로 바뀌었습니다. 쓰던 옛 스킬은 비슷한 새 스킬로 바뀌어 있습니다
-- 2막과 3막: 매듭꾼의 새 스킬이 여덟 개 생겼습니다. 쓰던 옛 스킬은 비슷한 새 스킬로 바뀌어 있습니다
+- 3막: 던전이 셋이 됐습니다. 붉은 돌 폐광 다음에 승강기 굴이 생겼습니다. 굴 끝의 보스는 사슬장이 마그다입니다
+  - 마그다가 사슬로 묶으면 기둥을 한 바퀴 도세요. 사슬이 기둥에 감겨 마그다가 멈춥니다
+  - 이미 넷손 대장간에 갈 수 있던 캐릭터는 그대로 갈 수 있습니다. 승강기 굴에도 갈 수 있습니다
+  - 마그다를 이기면 아래 장비가 나올 수 있습니다
+  - 사슬 외투: 최대 체력이 20 늘어납니다. 구르고 2초 동안 맞아도 밀려나지 않고 피해를 10% 덜 받습니다
+  - 고리 목걸이: 기절하거나 발이 묶인 적에게 연속 공격의 마지막 타가 25% 더 아픕니다
+- 2막과 3막: 틈새꾼의 새 스킬이 일곱 개 생겼습니다. 쓰던 옛 스킬은 비슷한 새 스킬로 바뀌어 있습니다
   - E 키
-    - 둘 묶기: 적 둘을 6초 동안 줄로 묶습니다. 하나가 맞으면 다른 하나도 절반만큼 다칩니다
-    - 갈고리 걸기: 앞의 먼 적들을 매듭과 나를 잇는 줄 위로 끌어옵니다. 매듭이 없으면 내 앞으로 끌어옵니다
-    - 구명줄 매기: 4초 안에 처음 맞을 때 50% 덜 아프고 바로 매듭으로 돌아갑니다
+    - 등 찌르기: 앞을 찌릅니다. 적의 등을 찌르면 피해가 2배입니다
+    - 솎아 내기: 둘레를 벱니다. 체력이 3분의 1보다 적은 적은 3배, 보스는 2배로 다칩니다
+    - 늦게 떨어지는 송곳: 송곳을 높이 던집니다. 1.2초 뒤 겨눈 곳에 한꺼번에 떨어집니다
   - R 키
-    - 크게 돌기: 매듭을 가운데 두고 반 바퀴 돕니다. 줄이 지나간 자리의 적이 다칩니다
-    - 줄 걸고 넘기: 적을 뛰어넘으며 줄을 겁니다. 3초 안에 매듭으로 돌아가면 그 적도 다칩니다
-    - 끝까지 풀기: 아주 멀리 달려갑니다. 그 뒤 매듭으로 돌아갈 때 멀리서 돌아갈수록 피해가 큽니다
+    - 헛것 남기기: 피해를 받지 않고 비켜납니다. 서 있던 자리에 나와 똑같이 생긴 헛것이 4초 남아, 다음에 쓰는 E나 T를 약하게 따라 합니다
+    - 자리 바꾸기: 겨눈 적과 자리를 맞바꾸고 그 적을 칩니다. 보스면 그 등 뒤로 가서 칩니다
   - T 키
-    - 쉬지 않고 오가기: 6초 동안 네 번까지, 매듭으로 돌아갈 때마다 떠난 자리에 새 매듭이 묶입니다
-    - 줄줄이 엮기: 둘레의 적 여섯까지 8초 동안 줄로 엮습니다. 하나가 맞으면 나머지도 4분의 1만큼 다칩니다
+    - 헛것 몰려들기: 헛것 여섯이 둘레 적의 등 뒤에 나타나 찌릅니다
+    - 자취 감추기: 둘레를 베고 2초 동안 사라집니다. 적은 멈춰 섭니다. 이때 때려도 다시 보이지 않습니다
+- 처음 하는 사람이 알아듣기 어렵던 글을 고쳤습니다
+  - 등불지기의 긴 등대는 이제 긴 등불입니다
 
 ## English
 
@@ -140,7 +138,7 @@ Play on a PC in Chrome or Edge, or on a phone in Chrome or Safari. Open Play now
 
 If you want the game as a file, download it, unzip it and double-click `asciigard.html`. The browser version and the file save separately, so characters do not move between them.
 
-Current version: Act 1 `0.0.0-6d1bf4af` (2026-12-25 11:44) · Act 2 `0.0.0-a2-4b9712ff` · Act 3 `0.0.0-a3-7a8f5922`
+Current version: Act 1 `0.0.0-978a808a` (2026-12-25 12:53) · Act 2 `0.0.0-a2-5424d1f6` · Act 3 `0.0.0-a3-924a6485`
 
 ### How the game goes
 
@@ -150,7 +148,7 @@ It is a free action RPG seen from above. You pick a character, enter dungeons, f
 2. **Dungeon**: beat every enemy in a room to open the door to the next one. The rooms change each time you enter a dungeon.
 3. **Combat**: the ground turns red where an enemy is about to attack. Move out of the red area. When the attack is over, hit back with your skills.
 4. **Growth**: enemies give you experience, and you find gear as you go through the dungeon. When you level up, you pick one of three cards to get a new skill or ability. The rest room before a boss has a shelf where you can pay gold to swap one learned skill for another on the same key.
-5. **Boss**: there is a boss at the end of each dungeon. Acts 1 and 2 have three dungeons and three bosses each, and Act 3 has two of each. Beat a boss to open the next dungeon. When you beat the last boss of Act 1, you get a link to Act 2 in the village.
+5. **Boss**: there is a boss at the end of each dungeon. Each act has three dungeons and three bosses. Beat a boss to open the next dungeon. When you beat the last boss of Act 1, you get a link to Act 2 in the village.
 6. **Act 2**: a snowy mountain with four new classes, three of which come up as cards. The skills, enemies, gear and music are also new, and it is harder than Act 1. Open the link to play right away in a browser on a PC or a phone. On a PC you can also download it as a file. If you lose the link, you can get it again at the village stone.
 7. **Act 3**: a closed mine. You get the link when you beat the last boss of Act 2. Three of the seven classes from Acts 1 and 2 come up as cards.
 8. **Moving to the next act**: you keep the names you found in dungeons (extra abilities for your character), the records you chose at the stone, and your gold. A record is what you choose to write about an act's last boss at the village stone after you beat it. You cannot change it later, and it changes the words on the stone and what villagers say. Unlike a name, it gives no ability. You pick a new character. Levels, gear and skills do not carry over.
@@ -236,24 +234,21 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 **All three acts are new files.** Friends who play with you need the new file too, or need to reload the page. Your characters carry over.
 
-- Act 1: beating Falk the clerk now gives you gear. He can also drop a new coat and a new necklace
-  - Clerk's Coat: 20 more max health. When you are hit, the cooldown left on your R skill drops by 1.5 seconds
-  - Dry Nib Necklace: your first basic attack within 2 seconds of a roll counts as the last hit of your combo
-- Act 2: there are now three dungeons. Stillferry comes after Snowpass. The boss at the end of Stillferry is Gunvor, the ferryman. Beat Gunvor to open Buried Belorn
-  - Characters that could already enter Buried Belorn still can. They can enter Stillferry too
-  - Gunvor can drop the gear below
-  - Ferryman's Coat: 20 more max health. You walk 20% faster for 2 seconds after a roll
-  - Anchor Necklace: after you are hit, you take 20% less damage for 3 seconds
-- Act 2: the Fencewarden and the Lamplighter now have the same new skills as in Act 3. If you had an old one, it is now a similar new one
-- Acts 2 and 3: the Knotter has eight new skills. If you had an old one, it is now a similar new one
+- Act 3: there are now three dungeons. The Hoistway comes after Redpit. The boss at the end is Magda, who tends the lift's chains
+  - When Magda ties you with a chain, run all the way around a post. The chain winds around it and Magda gets stuck
+  - Characters that could already enter the Fourhand Forge still can. They can enter the Hoistway too
+  - Magda can drop the gear below
+  - Chain Coat: 20 more max health. For 2 seconds after a roll, hits don't push you back and you take 10% less damage
+  - Hook-Ring Necklace: the last hit of your combo does 25% more damage to stunned or rooted enemies
+- Acts 2 and 3: the Gapwalker has seven new skills. If you had an old one, it is now a similar new one
   - E key
-    - Tie Two: ties two enemies together for 6 seconds. When one is hit, the other takes half the damage
-    - Hook In: drags far enemies ahead of you onto the line between you and your knot. With no knot, it drags them in front of you
-    - Life Line: for 4 seconds, the first hit you take hurts 50% less and pulls you back to your knot
+    - Back Stab: stabs ahead. Hitting an enemy in the back does double damage
+    - Thin Out: slashes all around you. Enemies below a third of their health take triple damage; bosses take double
+    - Late Awls: throws awls high up. After 1.2 seconds they all drop on the spot you aimed at
   - R key
-    - Swing Round: you go half a circle around your knot. Every enemy the rope sweeps over is hit
-    - Cross Over: you leap over an enemy and hook a rope to it. If you return to your knot within 3 seconds, that enemy is hit too
-    - Pay Out: a very long dash. The farther you then return to your knot from, the harder you hit
+    - Leave a Double: you step away without taking damage. A double that looks like you stays for 4 seconds and copies your next E or T, softer
+    - Swap Places: you trade places with the enemy you aim at and hit it. Against a boss, you go behind it and hit it
   - T key
-    - Back and Forth: for 6 seconds, up to four times, each return to your knot ties a new knot where you left
-    - String Up: ties up to six enemies around you together for 8 seconds. When one is hit, each of the others takes a quarter of the damage
+    - All Doubles: six doubles appear behind nearby enemies and stab them
+    - Go Unseen: slashes around you, then you vanish for 2 seconds. Enemies stop. Attacking does not reveal you
+- We rewrote in-game text that new players found hard to understand
