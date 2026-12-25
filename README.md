@@ -14,7 +14,7 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 
 파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. [바로 하기]와 파일은 저장이 따로라서, 하던 캐릭터가 서로 이어지지 않습니다.
 
-지금 버전: 1막 `0.0.0-cef5a2cd` (2026-12-26 01:57) · 2막 `0.0.0-a2-b34fbcb0` · 3막 `0.0.0-a3-a767ca4b`
+지금 버전: 1막 `0.0.0-da37ca4e` (2026-12-26 04:32) · 2막 `0.0.0-a2-80f1eece` · 3막 `0.0.0-a3-10e07bdf`
 
 ### 게임 진행 방법
 
@@ -27,8 +27,15 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 5. **보스**: 던전 끝에는 보스가 있습니다. 막마다 던전이 셋, 보스가 셋입니다. 보스를 잡으면 다음 던전이 열립니다. 1막의 마지막 보스를 잡으면 마을에서 2막으로 가는 링크를 받습니다.
 6. **2막**: 눈 덮인 산입니다. 1막에 없던 직업 넷 가운데 셋이 카드로 나옵니다. 스킬, 적, 장비, 음악도 1막과 다르고 더 어렵습니다. 링크를 열면 PC나 휴대폰의 브라우저에서 바로 할 수 있습니다. PC에서는 파일로 받아도 됩니다. 링크를 잃어버리면 마을의 비석에서 다시 받습니다.
 7. **3막**: 문 닫은 광산입니다. 2막의 마지막 보스를 잡으면 링크를 받습니다. 1막과 2막의 직업 일곱 가운데 셋이 카드로 나옵니다.
-8. **막을 넘어갈 때**: 던전에서 찾은 이름(캐릭터에 붙이는 추가 능력), 비석에 고른 기록, 금화는 다음 막으로 가져갑니다. 기록은 막의 마지막 보스를 잡은 뒤 마을 비석에서 그 보스를 무엇이라고 적을지 고르는 것입니다. 한 번 고르면 바꿀 수 없고, 비석의 글과 마을 사람의 말이 달라집니다. 이름과 달리 능력은 붙지 않습니다. 캐릭터는 새로 고릅니다. 레벨, 장비, 스킬은 가져가지 않습니다.
+8. **막을 넘어갈 때**: 던전에서 찾은 이름(캐릭터에 붙이는 추가 능력), 비석에 고른 기록, 금화는 다음 막으로 가져갑니다. 기록은 막의 마지막 보스를 잡은 뒤 마을 비석에서 그 보스를 무엇이라고 적을지 고르는 것입니다. 한 번 고르면 바꿀 수 없고, 비석의 글과 마을 사람의 말이 달라집니다. 이름과 달리 능력은 붙지 않습니다. 캐릭터는 새로 고릅니다. 레벨, 장비, 스킬은 가져가지 않습니다. 함께 하기에서는 방장이 다음 막으로 가면 친구도 함께 갑니다.
 9. **쓰러짐과 죽음**: 체력이 다하면 쓰러집니다. 혼자 할 때는 던전마다 한 번 자동으로 되살아납니다. 그 뒤에 또 쓰러지면 죽습니다. 둘이 할 때는 친구가 곁에서 일으켜 줍니다. 둘 다 쓰러지면 둘 다 죽습니다. 죽으면 그 캐릭터의 레벨, 장비, 스킬이 사라집니다. 새 캐릭터를 골라 그 막의 첫 던전부터 다시 합니다. 던전에서 찾은 이름과 금화는 남습니다.
+
+### 장비와 대장장이
+
+- 장비 등급은 노말, 레어, 에픽, 전설 순서로 좋습니다. 레어, 에픽, 전설의 무기는 피해가 12%, 25%, 40% 늘어납니다. 옷은 최대 체력이 60, 130, 220 늘어납니다. 장신구는 치명타 확률이 4%, 8%, 12% 늘어납니다. 전설은 효과가 하나 더 있습니다.
+- 레어 무기는 날 가운데가 초록으로 빛납니다. 에픽 무기는 보라색으로 빛납니다. 전설 무기는 날 전체가 빛나고 무기 이름이 새겨집니다. 전설 무기를 들면 스킬 색도 바뀝니다. 옷은 깃과 밑단이 등급 색이 됩니다.
+- 던전마다 셋째 방에 대장장이 토바가 있습니다. 토바에게서 장비 하나를 바탕으로, 같은 등급의 다른 하나를 재료로 고릅니다. 재료는 늘 없어집니다. 등급이 그대로면 바탕이 그대로 돌아옵니다. 등급이 오르거나 내려가면 바탕과 같은 부위의 새 장비가 나옵니다. 그 등급에 같은 부위의 장비가 없으면 다른 부위가 나옵니다.
+- 노말 둘을 넣으면 레어가 나올 확률이 90%, 바탕이 그대로 돌아올 확률이 10%입니다. 레어 둘을 넣으면 에픽이 나올 확률이 50%, 바탕이 그대로 돌아올 확률이 35%, 노말이 나올 확률이 15%입니다. 에픽 둘을 넣으면 전설이 나올 확률이 25%, 바탕이 그대로 돌아올 확률이 50%, 레어가 나올 확률이 25%입니다. 던전 한 판에 세 번까지 됩니다. 여기서 나오는 전설은 이겨 본 보스의 것뿐입니다. 전설을 주는 보스를 아직 못 이겼으면 에픽 둘은 넣을 수 없습니다.
 
 ### 직업
 
@@ -108,9 +115,13 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### 이번에 바뀐 것
 
-- 친구와 하기: 함께 하다가 방장이 다음 막으로 가면 친구도 저절로 따라가고, 새 막에서 같은 방으로 이어집니다. 2막과 3막 모두 됩니다.
-- 친구와 하기: 친구가 먼저 다음 막으로 가려고 하면 방장에게 함께 가자고 알립니다.
-- 캐릭터가 쓰러진 뒤 새로 시작하면 "가방이 가득 차 팔았습니다"가 잘못 뜨던 것을 고쳤습니다.
+- 장비: 등급(노말, 레어, 에픽, 전설)이 하나 오를 때 늘어나는 피해, 체력, 치명타 확률이 전보다 훨씬 커졌습니다.
+- 장비: 레어 무기는 초록, 에픽 무기는 보라로 빛납니다. 전설 무기는 가장 밝게 빛나고 무기에 제 이름이 적혀 있으며, 들고 있으면 스킬 색도 바뀝니다.
+- 대장장이: 모든 던전의 셋째 방에 대장장이 토바가 있습니다. 같은 등급의 장비 둘을 주면 하나를 돌려받습니다. 등급은 오를 수도, 그대로일 수도, 내려갈 수도 있습니다. 던전 한 판에 세 번까지 됩니다.
+- 던전의 싸움 방에서 장비가 하나가 아니라 둘 나옵니다.
+- 친구와 하기: 친구가 대장장이에게서 전설 장비를 얻으면 내 화면에도 알림이 뜹니다.
+- 휴대폰: 친구와 할 때 뜨는 창이 잘려 [함께 가기] 단추가 안 보이던 것을 고쳤습니다.
+- 보스: 장비가 세진 만큼 보스의 체력도 올랐습니다. 장비를 바꿔 끼지 않으면 막의 뒤쪽 보스가 버겁습니다.
 
 ## English
 
@@ -124,7 +135,7 @@ You can play in Korean or English. Change it on the title screen or in the setti
 
 If you want the game as a file, download it, unzip it and double-click `asciigard.html`. The browser version and the file save separately, so characters do not move between them.
 
-Current version: Act 1 `0.0.0-cef5a2cd` (2026-12-26 01:57) · Act 2 `0.0.0-a2-b34fbcb0` · Act 3 `0.0.0-a3-a767ca4b`
+Current version: Act 1 `0.0.0-da37ca4e` (2026-12-26 04:32) · Act 2 `0.0.0-a2-80f1eece` · Act 3 `0.0.0-a3-10e07bdf`
 
 ### How the game goes
 
@@ -137,8 +148,15 @@ It is a free action RPG seen from above. You pick a character, enter dungeons, f
 5. **Boss**: there is a boss at the end of each dungeon. Each act has three dungeons and three bosses. Beat a boss to open the next dungeon. When you beat the last boss of Act 1, you get a link to Act 2 in the village.
 6. **Act 2**: a snowy mountain with four new classes, three of which come up as cards. The skills, enemies, gear and music are also new, and it is harder than Act 1. Open the link to play right away in a browser on a PC or a phone. On a PC you can also download it as a file. If you lose the link, you can get it again at the village stone.
 7. **Act 3**: a closed mine. You get the link when you beat the last boss of Act 2. Three of the seven classes from Acts 1 and 2 come up as cards.
-8. **Moving to the next act**: you keep the names you found in dungeons (extra abilities for your character), the records you chose at the stone, and your gold. A record is what you choose to write about an act's last boss at the village stone after you beat it. You cannot change it later, and it changes the words on the stone and what villagers say. Unlike a name, it gives no ability. You pick a new character. Levels, gear and skills do not carry over.
+8. **Moving to the next act**: you keep the names you found in dungeons (extra abilities for your character), the records you chose at the stone, and your gold. A record is what you choose to write about an act's last boss at the village stone after you beat it. You cannot change it later, and it changes the words on the stone and what villagers say. Unlike a name, it gives no ability. You pick a new character. Levels, gear and skills do not carry over. When the host goes on to the next act, the friend goes too.
 9. **Falling and death**: When your health runs out, you fall. Playing alone, you get up again on your own once per dungeon, and if you fall again after that, you die. Playing with a friend, your friend can get you up. If you both fall, you both die. When you die, you lose that character's levels, gear and skills. You pick a new character and start again from the first dungeon of that act. You keep your gold and the names you found.
+
+### Gear and the smith
+
+- Gear grades from lowest to highest are Normal, Rare, Epic and Legendary. Rare, Epic and Legendary weapons add 12%, 25% and 40% damage. Armor adds 60, 130 and 220 max health. Trinkets add 4%, 8% and 12% critical chance. Legendary gear has one extra effect.
+- A Rare weapon glows green along the middle of the blade. An Epic weapon glows purple. A Legendary weapon glows over the whole blade and has its name written on it. It also changes the color of your skills. On armor, the collar and hem take the grade color.
+- Tova the smith is in the third room of every dungeon. With Tova, pick one piece as the base and another of the same grade as the material. The material is always lost. If the grade stays the same, you get your base piece back as it was. If the grade goes up or down, you get a new piece for the same slot as the base. If that grade has nothing for that slot, you get a different slot.
+- Two Normal pieces: 90% Rare, 10% your base piece back. Two Rare pieces: 50% Epic, 35% your base piece back, 15% Normal. Two Epic pieces: 25% Legendary, 50% your base piece back, 25% Rare. You can do this three times per dungeon run. The only Legendaries you can get here are from bosses you have beaten. If you have not beaten a boss that drops a Legendary, you cannot put in two Epic pieces.
 
 ### Classes
 
@@ -218,6 +236,10 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### What's new
 
-- Playing with a friend: when the host moves on to the next act, the friend follows and you land in the same room there. Works for Act 2 and Act 3.
-- Playing with a friend: if the friend wants to move on first, the host is asked to go together.
-- Fixed a false "bag is full, sold" message after a character fell and you started a new one.
+- Gear: going up one grade (Normal, Rare, Epic, Legendary) now adds much more damage, health or critical chance than before.
+- Gear: Rare weapons glow green and Epic weapons glow purple. A Legendary weapon glows the brightest, has its name written on it, and changes the color of your skills while you hold it.
+- Smith: Tova the smith is now in the third room of every dungeon. Hand over two pieces of the same grade and you get one back. Its grade can go up, stay the same or go down. You can do this three times per dungeon run.
+- Fight rooms in dungeons now drop two pieces of gear instead of one.
+- Playing with a friend: when your friend gets a Legendary from the smith, you see a notice too.
+- Phone: the box shown while you play with a friend was cut off and hid the [Go together] button. It now fits.
+- Bosses: boss health went up along with gear power. If you never change your gear, the later bosses of an act will be tough.
