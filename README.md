@@ -14,7 +14,7 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 
 파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. [바로 하기]와 파일은 저장이 따로라서, 하던 캐릭터가 서로 이어지지 않습니다.
 
-지금 버전: 1막 `0.0.0-2ad7f51a` (2026-12-26 11:04) · 2막 `0.0.0-a2-58924733` · 3막 `0.0.0-a3-681a452c`
+지금 버전: 1막 `0.0.0-48e01bb9` (2026-12-26 12:25) · 2막 `0.0.0-a2-902463d8` · 3막 `0.0.0-a3-a7b58345`
 
 ### 게임 진행 방법
 
@@ -28,7 +28,7 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 6. **2막**: 눈 덮인 산입니다. 1막에 없던 직업 넷 가운데 셋이 카드로 나옵니다. 스킬, 적, 장비, 음악도 1막과 다르고 더 어렵습니다. 링크를 열면 PC나 휴대폰의 브라우저에서 바로 할 수 있습니다. PC에서는 파일로 받아도 됩니다. 링크를 잃어버리면 마을의 비석에서 다시 받습니다.
 7. **3막**: 문 닫은 광산입니다. 2막의 마지막 보스를 잡으면 링크를 받습니다. 1막과 2막의 직업 일곱 가운데 셋이 카드로 나옵니다.
 8. **막을 넘어갈 때**: 던전에서 찾은 이름(캐릭터에 붙이는 추가 능력), 비석에 고른 기록, 금화는 다음 막으로 가져갑니다. 기록은 막의 마지막 보스를 잡은 뒤 마을 비석에서 그 보스를 무엇이라고 적을지 고르는 것입니다. 한 번 고르면 바꿀 수 없고, 비석의 글과 마을 사람의 말이 달라집니다. 이름과 달리 능력은 붙지 않습니다. 캐릭터는 새로 고릅니다. 레벨, 장비, 스킬은 가져가지 않습니다. 함께 하기에서는 방장이 다음 막으로 가면 친구도 함께 갑니다.
-9. **쓰러짐과 죽음**: 체력이 다하면 쓰러집니다. 혼자 할 때는 던전마다 한 번 자동으로 되살아납니다. 그 뒤에 또 쓰러지면 죽습니다. 둘이 할 때는 친구가 곁에서 일으켜 줍니다. 둘 다 쓰러지면 둘 다 죽습니다. 죽으면 그 캐릭터의 레벨, 장비, 스킬이 사라집니다. 새 캐릭터를 골라 그 막의 첫 던전부터 다시 합니다. 던전에서 찾은 이름과 금화는 남습니다.
+9. **쓰러짐과 죽음**: 체력이 다하면 쓰러집니다. 혼자 할 때는 던전마다 한 번 자동으로 되살아납니다. 그 뒤에 또 쓰러지면 죽습니다. 둘이 할 때는 친구가 곁에서 일으켜 줍니다. 둘 다 쓰러지면 둘 다 죽습니다. 죽으면 그 캐릭터의 레벨, 장비, 스킬이 사라집니다. 새 캐릭터를 골라 그 막의 첫 던전부터 다시 합니다. 그 막의 첫 보스를 이긴 적이 있으면, 마을의 종탑에서 금화 2,000을 내고 첫 던전을 건너뛰어 레벨 5로 시작할 수 있습니다. 던전에서 찾은 이름과 금화는 남습니다.
 
 ### 글자판: 더 어려운 판
 
@@ -126,12 +126,12 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### 이번에 바뀐 것
 
-- 둘이 같은 직업으로 할 때 보스가 너무 어렵던 것을 고쳤습니다. 직업에 따라 보스의 체력이 줄어듭니다. 예를 들어 대검사 둘이 하는 팔크는 체력이 30% 줄었습니다.
-- 혼자 할 때, 둘이 다른 직업으로 할 때는 그대로입니다.
-- 같은 종지기 둘, 같은 활자술사 둘도 그대로입니다. 이 두 직업은 둘이 해도 지나치게 어렵지 않았습니다.
-- 전설 무기: 무기 위로 흐르는 이름의 글자가 섞이거나 겹치던 것을 고쳤습니다.
-- 마을: 레벨 카드를 고르는 동안 다음 막을 받는 단추가 카드와 겹치지 않습니다. 카드를 고르고 나면 같은 자리에 나옵니다.
-- 글자판: 아직 못 쓰는 자리의 글이 물건을 파는 말처럼 읽혀서 "아직 쓸 수 없는 홈입니다"로 바꿨습니다.
+- 금화로 첫 던전을 건너뛸 수 있습니다. 쓰러져서 레벨 1로 다시 시작할 때, 마을의 종탑에서 금화 2,000을 내면 됩니다. 레벨 5가 되고, 스킬 카드 넷을 고른 뒤 둘째 던전부터 시작합니다.
+- 이 선택지는 그 막의 첫 보스를 한 번이라도 이긴 뒤에 보입니다. 무기와 장비는 처음 것 그대로이고, 건너뛴 던전의 장비는 얻지 못합니다.
+- 친구와 할 때는 저마다 자기 금화로 냅니다. 어느 던전으로 갈지는 방을 만든 사람이 고릅니다.
+- 장비 칸이 비어 있는데 새 장비에 "지금 것과 같습니다"라고 나오던 것을 고쳤습니다. 가방과 대장장이 화면 모두입니다.
+- 레벨 업 카드를 고르는 동안 주운 장비 알림이 카드를 가리지 않습니다. 카드를 고르고 나면 나옵니다.
+- 어색한 글 몇 곳을 고쳤습니다.
 
 ## English
 
@@ -145,7 +145,7 @@ You can play in Korean or English. Change it on the title screen or in the setti
 
 If you want the game as a file, download it, unzip it and double-click `asciigard.html`. The browser version and the file save separately, so characters do not move between them.
 
-Current version: Act 1 `0.0.0-2ad7f51a` (2026-12-26 11:04) · Act 2 `0.0.0-a2-58924733` · Act 3 `0.0.0-a3-681a452c`
+Current version: Act 1 `0.0.0-48e01bb9` (2026-12-26 12:25) · Act 2 `0.0.0-a2-902463d8` · Act 3 `0.0.0-a3-a7b58345`
 
 ### How the game goes
 
@@ -159,7 +159,7 @@ It is a free action RPG seen from above. You pick a character, enter dungeons, f
 6. **Act 2**: a snowy mountain with four new classes, three of which come up as cards. The skills, enemies, gear and music are also new, and it is harder than Act 1. Open the link to play right away in a browser on a PC or a phone. On a PC you can also download it as a file. If you lose the link, you can get it again at the village stone.
 7. **Act 3**: a closed mine. You get the link when you beat the last boss of Act 2. Three of the seven classes from Acts 1 and 2 come up as cards.
 8. **Moving to the next act**: you keep the names you found in dungeons (extra abilities for your character), the records you chose at the stone, and your gold. A record is what you choose to write about an act's last boss at the village stone after you beat it. You cannot change it later, and it changes the words on the stone and what villagers say. Unlike a name, it gives no ability. You pick a new character. Levels, gear and skills do not carry over. When the host goes on to the next act, the friend goes too.
-9. **Falling and death**: When your health runs out, you fall. Playing alone, you get up again on your own once per dungeon, and if you fall again after that, you die. Playing with a friend, your friend can get you up. If you both fall, you both die. When you die, you lose that character's levels, gear and skills. You pick a new character and start again from the first dungeon of that act. You keep your gold and the names you found.
+9. **Falling and death**: When your health runs out, you fall. Playing alone, you get up again on your own once per dungeon, and if you fall again after that, you die. Playing with a friend, your friend can get you up. If you both fall, you both die. When you die, you lose that character's levels, gear and skills. You pick a new character and start again from the first dungeon of that act. If you have beaten that act's first boss before, you can pay 2,000 gold at the bell tower in the village to skip the first dungeon and start at level 5. You keep your gold and the names you found.
 
 ### Letter Board: harder runs
 
@@ -257,9 +257,9 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### What's new
 
-- Co-op: bosses were far too hard when both players picked the same class. For most classes, those bosses now have less health. For example, Falk has 30% less health against two Greatblades.
-- Solo play and co-op with two different classes are unchanged.
-- Two Bellringers or two Typemages are also unchanged. Those pairs were not struggling.
-- Legendary weapons: the letters of the name flowing along the weapon no longer get mixed up or pile on top of each other.
-- Village: the button for getting the next act no longer overlaps the level-up cards. It shows up in the same place once you have picked.
-- Letter board: clearer text on the spots you can't use yet.
+- You can now skip the first dungeon with gold. When you die and start over at level 1, pay 2,000 gold at the bell tower in the village. You become level 5, pick four skill cards, and start from the second dungeon.
+- You see this option once you have beaten the first boss of that act. You keep your starting weapon and gear, and you miss the gear from the dungeon you skip.
+- In co-op, each player pays with their own gold. The player who made the room picks which dungeon to enter.
+- New gear no longer says "Same as current" when that slot is empty. This is fixed in both the bag and the blacksmith window.
+- Messages about gear you picked up no longer cover the level-up cards. They show up after you pick.
+- Fixed a few awkward lines of text.
