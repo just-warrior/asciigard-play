@@ -101,12 +101,30 @@
   }
   const fr = v => v - Math.floor(v);
   /** 제 이름이 손에서 끝으로 흘러 오르고 끝에 불티가 선다(src/view/grade-fx.ts의 drawWeapon과 같은 식) */
+  const flows = new WeakMap(); // 그림판 → 칸의 수 n, 막내 칸의 차례 k, 그 칸이 난 때 t
+  /** 무기의 길이에 겹치지 않고 들어가는 만큼의 칸(grade-fx.ts의 slots와 같은 규칙) */
+  function slots(key, dx, dy, s, wide, cap, clock) {
+    const len = Math.hypot(dx, dy), apart = .8 * Math.min((wide ? .9 : .55) * s * len / (Math.abs(dx) || 1e-9), s * len / (Math.abs(dy) || 1e-9));
+    const room = 1.05 * len / (apart || 1), was = flows.get(key), fit = v => Math.max(1, Math.min(cap, Math.floor(v)));
+    const n = !was ? fit(room) : room >= was.n + 1.15 ? fit(room - .15) : room < was.n - .15 ? fit(room + .15) : Math.min(was.n, cap);
+    let now = was;
+    if (!now || clock < now.t || (clock - now.t) * .45 > 1) { const at = Math.floor(clock * .45 * n); now = { n, k: at, t: at / (.45 * n) }; }
+    const born = Math.floor((clock - now.t) * .45 * now.n + 1e-9);
+    now.k += born; now.t += born / (.45 * now.n);
+    if (now.n !== n) { now.t = clock - (clock - now.t) * now.n / n; now.n = n; }
+    flows.set(key, now);
+    return { n, k: now.k, u: (clock - now.t) * .45 };
+  }
   function inscribe(x, set, frame, k, name, clock) {
-    const L = set.legend, letters = [...name].filter(c => c !== ' '), n = Math.min(4, Math.max(3, letters.length));
+    const L = set.legend, letters = [...name].filter(c => c !== ' ');
     const [bx, by, tx, ty] = L.name[frame], [sx, sy, ssize] = L.spark, s = L.size * k;
     x.save(); x.textAlign = 'center'; x.textBaseline = 'middle'; x.lineJoin = 'round';
-    for (let i = 0; i < n; i++) {
-      const u = fr(clock * .45 + i / n), ch = letters[(i + Math.floor(clock * .45 * n)) % letters.length], v = .05 + u * 1.05;
+    // 칸마다 제 글자를 들고 흐르고, 읽는 차례는 왼쪽에서 오른쪽(가파르게 선 무기는 위에서 아래)이다
+    const at = slots(x, (tx - bx) * k, (ty - by) * k, s, letters.some(c => c.charCodeAt(0) >= 0x2e80), Math.min(4, Math.max(3, letters.length)), clock);
+    const n = at.n, ring = letters.length + 1, step = (tx - bx) + .8 * (ty - by) >= 0 ? -1 : 1;
+    for (let j = 0; j < n; j++) {
+      const u = at.u + j / n, ch = letters[((step * (at.k - j)) % ring + ring) % ring], v = .05 + u * 1.05;
+      if (ch === undefined) continue;
       const X = (bx + (tx - bx) * v) * k, Y = (by + (ty - by) * v) * k;
       x.globalAlpha = Math.max(0, Math.min(1, 5 * u, 5 * (1 - u)));
       x.font = `900 ${s * (ch.charCodeAt(0) >= 0x2e80 ? .9 : .85)}px ${FONT}`;

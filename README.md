@@ -14,7 +14,7 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 
 파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. [바로 하기]와 파일은 저장이 따로라서, 하던 캐릭터가 서로 이어지지 않습니다.
 
-지금 버전: 1막 `0.0.0-a72833e8` (2026-12-26 09:31) · 2막 `0.0.0-a2-caa64709` · 3막 `0.0.0-a3-319f4c84`
+지금 버전: 1막 `0.0.0-2ad7f51a` (2026-12-26 11:04) · 2막 `0.0.0-a2-58924733` · 3막 `0.0.0-a3-681a452c`
 
 ### 게임 진행 방법
 
@@ -126,11 +126,12 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### 이번에 바뀐 것
 
-- 이긴 화면: 작은 화면에서 레벨 카드 안내가 보스의 마지막 대사를 가리지 않습니다.
-- 휴대폰: 작은 화면에서 마을에서 카드를 고를 때, 뒤에 있던 글의 조각이 카드 화면에 남던 것을 고쳤습니다.
-- 눈삽 방패와 창: 빛이 너무 밝아 안 보이던 무기 이름이 이제 읽힙니다.
-- 홈페이지의 도감: 전설 무기가 게임처럼 빛나고 이름이 보입니다.
-- 홈페이지의 도감: 종망치, 큰도끼, 활자첩의 그림이 다른 무기로 나오던 것을 고쳤습니다.
+- 둘이 같은 직업으로 할 때 보스가 너무 어렵던 것을 고쳤습니다. 직업에 따라 보스의 체력이 줄어듭니다. 예를 들어 대검사 둘이 하는 팔크는 체력이 30% 줄었습니다.
+- 혼자 할 때, 둘이 다른 직업으로 할 때는 그대로입니다.
+- 같은 종지기 둘, 같은 활자술사 둘도 그대로입니다. 이 두 직업은 둘이 해도 지나치게 어렵지 않았습니다.
+- 전설 무기: 무기 위로 흐르는 이름의 글자가 섞이거나 겹치던 것을 고쳤습니다.
+- 마을: 레벨 카드를 고르는 동안 다음 막을 받는 단추가 카드와 겹치지 않습니다. 카드를 고르고 나면 같은 자리에 나옵니다.
+- 글자판: 아직 못 쓰는 자리의 글이 물건을 파는 말처럼 읽혀서 "아직 쓸 수 없는 홈입니다"로 바꿨습니다.
 
 ## English
 
@@ -144,7 +145,7 @@ You can play in Korean or English. Change it on the title screen or in the setti
 
 If you want the game as a file, download it, unzip it and double-click `asciigard.html`. The browser version and the file save separately, so characters do not move between them.
 
-Current version: Act 1 `0.0.0-a72833e8` (2026-12-26 09:31) · Act 2 `0.0.0-a2-caa64709` · Act 3 `0.0.0-a3-319f4c84`
+Current version: Act 1 `0.0.0-2ad7f51a` (2026-12-26 11:04) · Act 2 `0.0.0-a2-58924733` · Act 3 `0.0.0-a3-681a452c`
 
 ### How the game goes
 
@@ -256,8 +257,9 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### What's new
 
-- Victory screen: on small screens, the level-up card notice no longer covers the boss's last words.
-- Phones: on small screens, bits of text from behind no longer show through when you pick a card in the village.
-- Snow Shovel Shield and Spear: the weapon's name was lost in its own glow. You can read it now.
-- Codex on the website: Legendary weapons now glow and show their names, just like in the game.
-- Codex on the website: bell hammers, greataxes and type folios were shown with the wrong picture. Fixed.
+- Co-op: bosses were far too hard when both players picked the same class. For most classes, those bosses now have less health. For example, Falk has 30% less health against two Greatblades.
+- Solo play and co-op with two different classes are unchanged.
+- Two Bellringers or two Typemages are also unchanged. Those pairs were not struggling.
+- Legendary weapons: the letters of the name flowing along the weapon no longer get mixed up or pile on top of each other.
+- Village: the button for getting the next act no longer overlaps the level-up cards. It shows up in the same place once you have picked.
+- Letter board: clearer text on the spots you can't use yet.
