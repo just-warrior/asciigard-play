@@ -14,7 +14,7 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 
 파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. [바로 하기]와 파일은 저장이 따로라서, 하던 캐릭터가 서로 이어지지 않습니다.
 
-지금 버전: 1막 `0.0.0-a72833e8` (2026-12-26 08:14) · 2막 `0.0.0-a2-caa64709` · 3막 `0.0.0-a3-319f4c84`
+지금 버전: 1막 `0.0.0-a72833e8` (2026-12-26 09:31) · 2막 `0.0.0-a2-caa64709` · 3막 `0.0.0-a3-319f4c84`
 
 ### 게임 진행 방법
 
@@ -126,16 +126,11 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### 이번에 바뀐 것
 
-- 둘이 할 때 보스가 대체로 더 어려워졌습니다. 장비가 강해진 뒤로 보스 여럿이 혼자 할 때보다 둘이 할 때 더 쉬웠습니다.
-- 둘이 할 때 모든 보스의 체력이 18% 늘었습니다. 혼자 할 때는 그대로입니다.
-- 대신 볼마르는 둘이 할 때 너무 어려웠기 때문에, 회복 구슬이 체력을 두 배로 채워 줘서 전보다 쉬워졌습니다.
-- 브람, 팔크, 이젤, 한드릭도 둘이 할 때 회복 구슬이 체력을 조금 더 채워 줍니다.
-- 마그다와 오토르는 둘이 할 때 회복 구슬이 체력을 조금 덜 채워 줍니다.
-- 빨래 장부 활자첩: 빛과 이름이 머리 위가 아니라 책 위에 보입니다.
-- 다른 전설 무기들도 빛과 이름이 무기에 더 가까이 붙습니다.
-- 대장장이: 전설 무기를 받으면 결과 창에 그 무기의 특별한 효과도 나옵니다.
-- 이긴 화면: 처음 보는 유물의 설명을 레벨 카드 안내가 가리지 않습니다.
-- 휴대폰: 게임을 영어로 할 때 작은 화면의 가방에서 장비 이름의 끝이 잘리던 것을 고쳤습니다.
+- 이긴 화면: 작은 화면에서 레벨 카드 안내가 보스의 마지막 대사를 가리지 않습니다.
+- 휴대폰: 작은 화면에서 마을에서 카드를 고를 때, 뒤에 있던 글의 조각이 카드 화면에 남던 것을 고쳤습니다.
+- 눈삽 방패와 창: 빛이 너무 밝아 안 보이던 무기 이름이 이제 읽힙니다.
+- 홈페이지의 도감: 전설 무기가 게임처럼 빛나고 이름이 보입니다.
+- 홈페이지의 도감: 종망치, 큰도끼, 활자첩의 그림이 다른 무기로 나오던 것을 고쳤습니다.
 
 ## English
 
@@ -149,7 +144,7 @@ You can play in Korean or English. Change it on the title screen or in the setti
 
 If you want the game as a file, download it, unzip it and double-click `asciigard.html`. The browser version and the file save separately, so characters do not move between them.
 
-Current version: Act 1 `0.0.0-a72833e8` (2026-12-26 08:14) · Act 2 `0.0.0-a2-caa64709` · Act 3 `0.0.0-a3-319f4c84`
+Current version: Act 1 `0.0.0-a72833e8` (2026-12-26 09:31) · Act 2 `0.0.0-a2-caa64709` · Act 3 `0.0.0-a3-319f4c84`
 
 ### How the game goes
 
@@ -261,13 +256,8 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### What's new
 
-- Most bosses are harder with two players. Since gear got stronger, several bosses had become easier with a friend than alone.
-- With two players, every boss has 18% more health. Nothing changes when you play alone.
-- Volmar is the exception. He was too hard for two players, so healing orbs in that fight now restore twice as much health, and the fight is easier than before.
-- With two players, healing orbs from Bram, Falk, Isel and Handrik also restore a little more health.
-- With two players, healing orbs from Magda and Ottor restore a little less health.
-- Laundry Book Type Folio: its glow and name now sit on the book, not above your head.
-- Other Legendary weapons: the glow and name stay closer to the weapon.
-- Smith: when you get a Legendary weapon, the result window now also shows its special effect.
-- Victory screen: the level-up card notice no longer covers the description of a relic you see for the first time.
-- Phones: fixed gear names being cut off in the bag on small screens when playing in English.
+- Victory screen: on small screens, the level-up card notice no longer covers the boss's last words.
+- Phones: on small screens, bits of text from behind no longer show through when you pick a card in the village.
+- Snow Shovel Shield and Spear: the weapon's name was lost in its own glow. You can read it now.
+- Codex on the website: Legendary weapons now glow and show their names, just like in the game.
+- Codex on the website: bell hammers, greataxes and type folios were shown with the wrong picture. Fixed.

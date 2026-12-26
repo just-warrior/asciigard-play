@@ -66,12 +66,12 @@
         const list = [];
         for (let r = 0; r < L.rows; r++) for (let c = 0; c < L.cols; c++) {
           const i = r * L.cols + c;
-          if (d[i]) list.push([c * L.cw - ((r + L.par) & 1) * (L.cw >> 1), (L.rows - 1 - r) * L.ch, d[i], d[n + i]]);
+          if (d[i]) list.push([c * L.cw - ((r + L.par) & 1) * (L.cw >> 1), (L.rows - 1 - r) * L.ch, d[i], d[n + i], L.name && d[2 * n + i]]);
         }
         frames.push(list);
       }
-      const colors = [null, ...data.pal.match(/.{6}/g).map(h => `#${h}`)];
-      return { frames, colors, cw: L.cw, ch: L.ch, w: L.cols * L.cw + (L.cw >> 1), h: L.rows * L.ch };
+      const colors = [null, ...(L.pal ?? data.pal).match(/.{6}/g).map(h => `#${h}`)];
+      return { frames, colors, legend: L.name && L, cw: L.cw, ch: L.ch, w: L.cols * L.cw + (L.cw >> 1), h: L.rows * L.ch };
     })());
     return sets.get(key);
   }
@@ -84,7 +84,42 @@
       const text = String.fromCharCode(32 + g), X = (x + (cw >> 1) + cw / 2) * k, Y = (y + ch * .54) * k;
       p.fillText(text, X, Y); p.fillText(text, X + k / 4, Y);
     }
+    if (set.legend) bloom(page, set, frame, k);
     return page;
+  }
+
+  // ───────── 전설 무기 ─────────
+  /** 게임처럼 빛 칸의 둘레가 번진다: 작은 판에 빛 칸만 칠해 늘려 얹는다(ctx.filter가 없는 브라우저도 같다) */
+  function bloom(page, set, frame, k) {
+    const p = page.getContext('2d');
+    for (const [shrink, strength] of [[5, .5], [14, .55]]) {
+      const small = Object.assign(document.createElement('canvas'), { width: Math.ceil(page.width / shrink), height: Math.ceil(page.height / shrink) }), q = small.getContext('2d');
+      for (const [x, y, , c, hot] of set.frames[frame]) if (hot) { q.fillStyle = set.colors[c]; q.fillRect((x + (set.cw >> 1)) * k / shrink, y * k / shrink, set.cw * k / shrink, set.ch * k / shrink); }
+      p.save(); p.globalCompositeOperation = 'lighter'; p.globalAlpha = strength; p.imageSmoothingQuality = 'high';
+      p.drawImage(small, 0, 0, small.width * shrink, small.height * shrink); p.restore();
+    }
+  }
+  const fr = v => v - Math.floor(v);
+  /** 제 이름이 손에서 끝으로 흘러 오르고 끝에 불티가 선다(src/view/grade-fx.ts의 drawWeapon과 같은 식) */
+  function inscribe(x, set, frame, k, name, clock) {
+    const L = set.legend, letters = [...name].filter(c => c !== ' '), n = Math.min(4, Math.max(3, letters.length));
+    const [bx, by, tx, ty] = L.name[frame], [sx, sy, ssize] = L.spark, s = L.size * k;
+    x.save(); x.textAlign = 'center'; x.textBaseline = 'middle'; x.lineJoin = 'round';
+    for (let i = 0; i < n; i++) {
+      const u = fr(clock * .45 + i / n), ch = letters[(i + Math.floor(clock * .45 * n)) % letters.length], v = .05 + u * 1.05;
+      const X = (bx + (tx - bx) * v) * k, Y = (by + (ty - by) * v) * k;
+      x.globalAlpha = Math.max(0, Math.min(1, 5 * u, 5 * (1 - u)));
+      x.font = `900 ${s * (ch.charCodeAt(0) >= 0x2e80 ? .9 : .85)}px ${FONT}`;
+      x.strokeStyle = '#000'; x.lineWidth = s * .2; x.shadowBlur = 0; x.strokeText(ch, X, Y);
+      x.shadowColor = L.c; x.shadowBlur = s * .35; x.fillStyle = L.c; x.fillText(ch, X, Y); x.shadowBlur = 0; x.fillText(ch, X, Y);
+    }
+    x.shadowColor = L.sc; x.shadowBlur = ssize * k * .3; x.fillStyle = L.sc; x.font = `bold ${ssize * k}px ${FONT}`;
+    for (let i = 0; i < 4; i++) {
+      const u = fr(clock * 1.3 + i * .27);
+      x.globalAlpha = (1 - u) * .9;
+      x.fillText(i % 2 ? '*' : "'", (tx + Math.sin(i * 2.4 + clock * 2) * sx) * k, (ty - u * sy) * k);
+    }
+    x.restore();
   }
 
   // 모드: still 그대로, spin 저절로 돈다, turn 돌고 끌면 손으로, breathe 숨 쉰다, hover 가리키면 돈다, foe 숨 쉬고 가리키면 공격
@@ -107,6 +142,9 @@
       if (this.cv.width !== page.width || this.cv.height !== page.height) { this.cv.width = page.width; this.cv.height = page.height; }
       else x.clearRect(0, 0, page.width, page.height);
       x.drawImage(page, 0, 0);
+      this.legend = !!set.legend;
+      // 움직임을 줄인 화면에서는 흐르지 않고 한 자리에 적혀 있다
+      if (set.legend) inscribe(x, set, frame, k, this.cv.dataset.name ?? this.cv.getAttribute('aria-label'), still.matches ? .3 : performance.now() / 1000);
     }
     moving() {
       if (!this.seen || still.matches || this.held) return false;
@@ -164,6 +202,11 @@
     }
   }
 
+  // 이름은 그림이 돌지 않아도 흐른다
+  setInterval(() => {
+    if (document.hidden || still.matches) return;
+    for (const f of figures) if (f.legend && f.seen) f.paint();
+  }, 66);
   setInterval(() => {
     if (document.hidden) return;
     const now = performance.now();
