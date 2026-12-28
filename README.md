@@ -14,7 +14,7 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 
 파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. [바로 하기]와 파일은 저장이 따로라서, 하던 캐릭터가 서로 이어지지 않습니다.
 
-지금 버전: 1막 `0.0.0-48e01bb9` (2026-12-26 12:25) · 2막 `0.0.0-a2-902463d8` · 3막 `0.0.0-a3-a7b58345`
+지금 버전: 1막 `0.0.0-48e01bb9` (2026-12-26 12:25) · 2막 `0.0.0-a2-902463d8` · 3막 `0.0.0-a3-29592fa4`
 
 ### 게임 진행 방법
 
@@ -126,12 +126,10 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### 이번에 바뀐 것
 
-- 금화로 첫 던전을 건너뛸 수 있습니다. 쓰러져서 레벨 1로 다시 시작할 때, 마을의 종탑에서 금화 2,000을 내면 됩니다. 레벨 5가 되고, 스킬 카드 넷을 고른 뒤 둘째 던전부터 시작합니다.
-- 이 선택지는 그 막의 첫 보스를 한 번이라도 이긴 뒤에 보입니다. 무기와 장비는 처음 것 그대로이고, 건너뛴 던전의 장비는 얻지 못합니다.
-- 친구와 할 때는 저마다 자기 금화로 냅니다. 어느 던전으로 갈지는 방을 만든 사람이 고릅니다.
-- 장비 칸이 비어 있는데 새 장비에 "지금 것과 같습니다"라고 나오던 것을 고쳤습니다. 가방과 대장장이 화면 모두입니다.
-- 레벨 업 카드를 고르는 동안 주운 장비 알림이 카드를 가리지 않습니다. 카드를 고르고 나면 나옵니다.
-- 어색한 글 몇 곳을 고쳤습니다.
+- 3막의 보스 "사슬장이 마그다"를 고쳤습니다. 때리면 거의 매번 "막힘"이 떠서 싸움이 답답했습니다. 이제 마그다는 공격을 막지 않습니다. 언제 때려도 피해가 다 들어갑니다.
+- 마그다의 사슬에 묶였을 때 기둥을 한 바퀴 돌면 마그다가 넘어지는 것은 그대로입니다. 넘어져 있는 5초쯤은 평소의 두 배 가까운 피해를 줍니다. 이제 기둥을 돌지 않아도 이길 수 있고, 돌면 더 빨리 이깁니다.
+- 마그다의 체력을 40%쯤 줄였습니다. 사슬 내려치기와, 제 둘레를 휩쓰는 공격의 피해도 줄였습니다.
+- 사슬에 묶였는데 기둥을 못 도는 일이 두 번 이어지면, 요나가 어떻게 하는지 다시 알려 줍니다.
 
 ## English
 
@@ -145,7 +143,7 @@ You can play in Korean or English. Change it on the title screen or in the setti
 
 If you want the game as a file, download it, unzip it and double-click `asciigard.html`. The browser version and the file save separately, so characters do not move between them.
 
-Current version: Act 1 `0.0.0-48e01bb9` (2026-12-26 12:25) · Act 2 `0.0.0-a2-902463d8` · Act 3 `0.0.0-a3-a7b58345`
+Current version: Act 1 `0.0.0-48e01bb9` (2026-12-26 12:25) · Act 2 `0.0.0-a2-902463d8` · Act 3 `0.0.0-a3-29592fa4`
 
 ### How the game goes
 
@@ -257,9 +255,7 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### What's new
 
-- You can now skip the first dungeon with gold. When you die and start over at level 1, pay 2,000 gold at the bell tower in the village. You become level 5, pick four skill cards, and start from the second dungeon.
-- You see this option once you have beaten the first boss of that act. You keep your starting weapon and gear, and you miss the gear from the dungeon you skip.
-- In co-op, each player pays with their own gold. The player who made the room picks which dungeon to enter.
-- New gear no longer says "Same as current" when that slot is empty. This is fixed in both the bag and the blacksmith window.
-- Messages about gear you picked up no longer cover the level-up cards. They show up after you pick.
-- Fixed a few awkward lines of text.
+- We changed Magda the Chain Mender, a boss in Act 3. Almost every hit on her used to show "blocked", and the fight felt stuck. She no longer blocks. Every hit now does full damage.
+- You can still make her fall. When her chain has you, run a full circle around a post. While she is down, for about 5 seconds, your hits do almost double damage. You can now win without running the circle, but it is faster if you do.
+- Magda has about 40% less health. Her chain slam and her wide sweep also do less damage.
+- If her chain has you and you fail to circle the post twice in a row, Yona tells you how to do it again.
