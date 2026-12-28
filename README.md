@@ -14,7 +14,7 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 
 파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. [바로 하기]와 파일은 저장이 따로라서, 하던 캐릭터가 서로 이어지지 않습니다.
 
-지금 버전: 1막 `0.0.0-48e01bb9` (2026-12-26 12:25) · 2막 `0.0.0-a2-902463d8` · 3막 `0.0.0-a3-29592fa4`
+지금 버전: 1막 `0.0.0-48e01bb9` (2026-12-26 12:25) · 2막 `0.0.0-a2-e5005a39` · 3막 `0.0.0-a3-33f42558`
 
 ### 게임 진행 방법
 
@@ -126,10 +126,10 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### 이번에 바뀐 것
 
-- 3막의 보스 "사슬장이 마그다"를 고쳤습니다. 때리면 거의 매번 "막힘"이 떠서 싸움이 답답했습니다. 이제 마그다는 공격을 막지 않습니다. 언제 때려도 피해가 다 들어갑니다.
-- 마그다의 사슬에 묶였을 때 기둥을 한 바퀴 돌면 마그다가 넘어지는 것은 그대로입니다. 넘어져 있는 5초쯤은 평소의 두 배 가까운 피해를 줍니다. 이제 기둥을 돌지 않아도 이길 수 있고, 돌면 더 빨리 이깁니다.
-- 마그다의 체력을 40%쯤 줄였습니다. 사슬 내려치기와, 제 둘레를 휩쓰는 공격의 피해도 줄였습니다.
-- 사슬에 묶였는데 기둥을 못 도는 일이 두 번 이어지면, 요나가 어떻게 하는지 다시 알려 줍니다.
+- 보스 둘을 고쳤습니다. 2막의 "뱃사공 군보르"와 3막의 "넷손의 감독 한드릭"입니다. 전에는 두 보스를 때리면 피해 숫자에 거의 매번 "막힘"이 뜨고 피해가 절반도 안 들어가서 답답했습니다. 이제 막지 않습니다. 언제 때려도 피해가 줄지 않습니다.
+- 군보르: 배는 사람이 선 쪽으로 기웁니다. 군보르의 맞은편에 서서 배가 평평해지면 군보르가 노를 놓치는 것은 그대로입니다. 노를 놓친 4초 동안 때리면 평소의 두 배 가까운 피해를 줍니다. 이제 이렇게 하지 않아도 이길 수 있고, 하면 덜 맞습니다.
+- 한드릭: 레일 위의 수레를 때리면 굴러갑니다. 그 수레에 맞으면 한드릭의 갑옷이 6초 동안 벌어지는 것은 그대로입니다. 그동안 때리면 평소보다 더 큰 피해를 줍니다. 이제 수레를 쓰지 않아도 이길 수 있습니다.
+- 두 보스가 주는 피해를 절반 가까이 줄였습니다. 군보르는 체력을 30%쯤 늘렸고, 한드릭의 체력은 그대로입니다.
 
 ## English
 
@@ -143,7 +143,7 @@ You can play in Korean or English. Change it on the title screen or in the setti
 
 If you want the game as a file, download it, unzip it and double-click `asciigard.html`. The browser version and the file save separately, so characters do not move between them.
 
-Current version: Act 1 `0.0.0-48e01bb9` (2026-12-26 12:25) · Act 2 `0.0.0-a2-902463d8` · Act 3 `0.0.0-a3-29592fa4`
+Current version: Act 1 `0.0.0-48e01bb9` (2026-12-26 12:25) · Act 2 `0.0.0-a2-e5005a39` · Act 3 `0.0.0-a3-33f42558`
 
 ### How the game goes
 
@@ -255,7 +255,7 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### What's new
 
-- We changed Magda the Chain Mender, a boss in Act 3. Almost every hit on her used to show "blocked", and the fight felt stuck. She no longer blocks. Every hit now does full damage.
-- You can still make her fall. When her chain has you, run a full circle around a post. While she is down, for about 5 seconds, your hits do almost double damage. You can now win without running the circle, but it is faster if you do.
-- Magda has about 40% less health. Her chain slam and her wide sweep also do less damage.
-- If her chain has you and you fail to circle the post twice in a row, Yona tells you how to do it again.
+- We changed two bosses: Gunvor the Ferryman in Act 2, and Handrik, Overseer of the Four Hands, in Act 3. Almost every hit on them used to show "blocked" and did less than half its damage, and the fights felt stuck. They no longer block. Your hits are never reduced now.
+- Gunvor: the boat tilts toward whoever stands on it. If you stand across from him until the boat is level, he still drops his oar. For the 4 seconds he is without it, your hits do almost double damage. You can now win without doing this, but you will be hit less if you do.
+- Handrik: hit a cart on the rails and it rolls. If it runs into him, his armor still opens for 6 seconds, and your hits do more damage during that time. You can now win without the carts.
+- Both bosses do a little over half the damage they did before. Gunvor has about 30% more health. Handrik's health is the same.
