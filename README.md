@@ -14,7 +14,7 @@ PC의 Chrome이나 Edge, 휴대폰의 Chrome이나 Safari에서 합니다. [바�
 
 파일로 하고 싶으면 [내려받기]로 받아 압축을 풀고 `asciigard.html`을 더블클릭하세요. [바로 하기]와 파일은 저장이 따로라서, 하던 캐릭터가 서로 이어지지 않습니다.
 
-지금 버전: 1막 `0.0.0-48e01bb9` (2026-12-26 12:25) · 2막 `0.0.0-a2-e5005a39` · 3막 `0.0.0-a3-e639d086`
+지금 버전: 1막 `0.0.0-0b7486d4` (2026-12-29 18:07) · 2막 `0.0.0-a2-755281ff` · 3막 `0.0.0-a3-2b745500`
 
 ### 게임 진행 방법
 
@@ -126,9 +126,8 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### 이번에 바뀐 것
 
-- 3막의 적 "쇠병사"를 바꿨습니다. 대장간 방들과, 마지막 보스 "넷손의 감독 한드릭"의 싸움에 나오는 적입니다. 전에는 쇠병사를 때리면 절반 넘게 "막힘"이 뜨고 피해가 줄었습니다. 뒤로 돌아가서 때려도 마찬가지였습니다. 이제 쇠병사는 막지 않습니다. 어느 쪽에서 때려도 피해가 줄지 않습니다.
-- 막지 않는 만큼 쇠병사의 체력을 600에서 900으로 늘렸습니다. 쓰러뜨리는 데 걸리는 시간은 전과 비슷합니다.
-- 한드릭이 수레에 맞으면 갑옷이 열려 6초 동안 더 큰 피해를 받습니다. 그때 요나가 하는 말을 알아듣기 쉽게 바꿨습니다. "갑옷이 벌어졌어요! 지금 때리면 더 아파해요!"
+- 방에 있는 마지막 적을 쓰러뜨릴 때 나가는 문 바로 앞에 서 있으면, 문이 열려도 다음 방으로 넘어가지 않았습니다. 한 걸음 물러났다가 다시 와야 했습니다. 이제 그 자리에 가만히 서 있어도 다음 방으로 넘어갑니다. 1막, 2막, 3막 모두 고쳤습니다.
+- 2막의 적 "눈덩이꾼"과 "다릿목지기"는 앞에서 때리면 눈덩이에 막혀 피해가 줄어듭니다. 전에는 어떻게 해야 하는지 알려 주지 않았습니다. 이제 내 공격이 처음 막혔을 때 요나가 알려 줍니다. "눈덩이가 앞을 막아요. 굴리는 동안은 못 돌아봐요. 그때 뒤로 가서 때려요!"
 
 ## English
 
@@ -142,7 +141,7 @@ You can play in Korean or English. Change it on the title screen or in the setti
 
 If you want the game as a file, download it, unzip it and double-click `asciigard.html`. The browser version and the file save separately, so characters do not move between them.
 
-Current version: Act 1 `0.0.0-48e01bb9` (2026-12-26 12:25) · Act 2 `0.0.0-a2-e5005a39` · Act 3 `0.0.0-a3-e639d086`
+Current version: Act 1 `0.0.0-0b7486d4` (2026-12-29 18:07) · Act 2 `0.0.0-a2-755281ff` · Act 3 `0.0.0-a3-2b745500`
 
 ### How the game goes
 
@@ -254,6 +253,5 @@ Copyright (c) Asciigard contributors. [CC BY-NC 4.0](LICENSE)
 
 ### What's new
 
-- We changed the Iron Soldiers in Act 3. They appear in the forge rooms and in the last boss fight, against Handrik, Overseer of the Four Hands. More than half of your hits on them used to show "blocked" and do less damage, even from behind. They no longer block. Your hits do full damage from any side.
-- Because they no longer block, Iron Soldiers now have 900 health instead of 600. They take about as long to beat as before.
-- When a cart hits Handrik, his armor opens and he takes more damage for 6 seconds. We made Yona's line at that moment clearer: "His armor split open! Hit him now! It hurts him more."
+- If you were standing right in front of the exit when the last enemy in a room fell, the door opened but you did not go through. You had to step back and walk up to it again. Now you go through even if you just stay where you are. This is fixed in Acts 1, 2 and 3.
+- Two enemies in Act 2, the Snowroller and the Bridge Keeper, use their snowballs to block attacks from the front, so you do less damage. Before, the game did not tell you what to do about it. Now Yona tells you the first time your hit is blocked: "Its snowball blocks the front. When it rolls it, it can't turn. Get behind it and hit!"
