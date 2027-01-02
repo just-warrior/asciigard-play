@@ -187,7 +187,7 @@ Each class has two weapons. You start with the one on your card. If you pick the
 
 | Act 2 class | How it fights | Weapons |
 |---|---|---|
-| **Fencewarden** | Blocks attacks with a shield. Blocking, or landing the second hit of your basic attack, builds up power. Q uses all of it for a stronger attack | Shield and hammer, shield and spear |
+| **Fencewarden** | Blocks attacks with a shield. Blocking, or landing the second hit of your basic attack, builds up power. Q uses all of it for a stronger attack | Shield and maul, shield and spear |
 | **Gapwalker** | Focuses on one enemy at a time. Q changes your next skill: with twin daggers it hits one more time, with the crossbow it pins enemies in place | Twin daggers, crossbow |
 | **Knotter** | Q ties a knot on the ground. Press Q again to go back to the knot, hitting and pulling the enemies on the way. Other skills tie enemies with rope or drag them in | Harpoon, hook and rope |
 | **Lamplighter** | Q puts a fire on the ground. Enemies that step on it burn. Allies that step in are healed | Long lamp, hand lamp |
